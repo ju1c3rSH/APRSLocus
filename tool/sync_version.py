@@ -1,4 +1,4 @@
-"""同步版本号到 state.dart / pubspec.yaml / android/local.properties
+"""同步版本号到 lib/model/app_info.dart / pubspec.yaml / android/local.properties
 
 用法：
   python tool/sync_version.py 1.4.5
@@ -51,15 +51,15 @@ def main():
     vc = int(parts[0]) * 10000 + int(parts[1]) * 100 + int(parts[2])
     version_code = str(vc)
 
-    # 1) lib/state.dart
-    state_path = os.path.join(ROOT, "lib", "state.dart")
-    text = read(state_path)
+    # 1) lib/model/app_info.dart
+    app_info_path = os.path.join(ROOT, "lib", "model", "app_info.dart")
+    text = read(app_info_path)
     text = re.sub(
-        r"static const appVersion = '[^']*';",
-        "static const appVersion = '%s';" % new,
+        r"static const String version = '[^']*';",
+        "static const String version = '%s';" % new,
         text,
     )
-    write(state_path, text)
+    write(app_info_path, text)
 
     # 2) pubspec.yaml：build 号用 versionCode（Flutter 构建 APK 时用它作为 versionCode）
     text = read(os.path.join(ROOT, "pubspec.yaml"))
@@ -87,6 +87,16 @@ def main():
             text,
         )
         write(lp_path, text)
+
+    # 3) README 的版本徽章（此前没人管，一直停在 1.6.18）
+    for rel in ("README.md", "README.en.md", "README.zh-TW.md"):
+        path = os.path.join(ROOT, rel)
+        text = read(path)
+        new_text, n = re.subn(r"(badge/Version-)[0-9]+\.[0-9]+\.[0-9]+",
+                              r"\g<1>" + new, text)
+        if n:
+            write(path, new_text)
+            print("  %s: Version-%s x%d" % (rel, new, n))
 
     print("version synced: %s+%s (versionCode %s)" % (new, build, version_code))
 

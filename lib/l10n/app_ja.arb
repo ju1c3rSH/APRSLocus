@@ -1,0 +1,5347 @@
+{
+  "@@locale": "ja",
+  "appName": "APRSlocus",
+  "ok": "OK",
+  "cancel": "キャンセル",
+  "save": "保存",
+  "delete": "削除",
+  "confirm": "確認",
+  "back": "戻る",
+  "next": "次へ",
+  "finish": "完了して接続",
+  "previous": "前へ",
+  "search": "検索",
+  "settings": "設定",
+  "greetMorning": "おはようございます、",
+  "greetNoon": "こんにちは、",
+  "greetAfternoon": "こんにちは、",
+  "greetEvening": "こんばんは、",
+  "greetNight": "夜分遅くに、",
+  "about": "アプリについて",
+  "logout": "終了",
+  "retry": "再試行",
+  "all": "すべて",
+  "online": "オンライン",
+  "offline": "オフライン",
+  "moving": "移動中",
+  "emergency": "緊急",
+  "fixed": "固定",
+  "infrastructure": "デジピーター",
+  "weather": "気象",
+  "fmo": "FMO",
+  "mobile": "車載",
+  "favorite": "お気に入り",
+  "grid": "グリッド",
+  "callsign": "コールサイン",
+  "speed": "速度",
+  "altitude": "高度",
+  "course": "コース",
+  "distance": "距離",
+  "bearing": "方位角",
+  "lastSeen": "最終受信",
+  "latitude": "緯度",
+  "longitude": "経度",
+  "station": "局",
+  "stations": "局",
+  "messages": "メッセージ",
+  "packets": "パケット",
+  "map": "地図",
+  "home": "ホーム",
+  "connection": "接続",
+  "connected": "接続済み",
+  "disconnected": "未接続",
+  "connecting": "接続中",
+  "reconnect": "再接続",
+  "server": "サーバー",
+  "port": "ポート",
+  "passcode": "Passcode",
+  "beacon": "位置ビーコン",
+  "beaconInterval": "送信間隔(秒)",
+  "nextBeacon": "次回送信",
+  "beaconsSent": "ビーコン送信回数",
+  "symCatVehicles": "車両 / 交通",
+  "symCatBuildings": "建物 / 施設",
+  "symCatNature": "気象 / 自然",
+  "symCatAirWater": "航空 / 水上",
+  "symCatComms": "通信 / その他",
+  "homeBadgeLabel": "ホーム表示バッジ",
+  "homeBadgePickTitle": "ホーム表示バッジを選択",
+  "homeBadgePickDesc": "獲得済みのバッジから 1 つ選び、ホームに常時表示します",
+  "simLocationHint": "シミュレーション位置を使用（GPS 不要）",
+  "speedTierRules": "速度別ルール",
+  "restoreDefaults": "既定に戻す",
+  "speedTierDesc": "速度が上がるほど送信頻度も上がります。各段ごとに間隔とアイコンを設定できます（空欄＝マイシンボル）。",
+  "speedTierShortIntervalWarn": "間隔を 60 秒未満にするとサーバー負荷が大きく増えます。60 秒以上を推奨します。",
+  "addSpeedTier": "速度段を追加",
+  "maxSpeedTiers": "速度段は最大 5 個まで",
+  "iconDefaultMySymbol": "アイコン · 既定（マイシンボル）",
+  "iconNamed": "アイコン · {name}",
+  "everyNSeconds": "{sec} 秒ごと",
+  "tierIdleTitle": "編集 · 停止/低速段",
+  "tierSpeedTitle": "編集 · 速度段",
+  "minSpeedKmh": "最低速度 (km/h)",
+  "intervalSeconds": "送信間隔 (秒)",
+  "idleTierDesc": "最初の移動段未満の速度はすべてこの段で送信します",
+  "intervalLabel": "間隔",
+  "unitSeconds": "秒",
+  "pickBeaconIconDesc": "ビーコンアイコンを選択 · 「既定」＝マイシンボルを使用",
+  "defaultLabel": "既定",
+  "deleteThisTier": "この段を削除",
+  "idleTierNotDeletable": "停止段は削除できません",
+  "errMinSpeedInt": "最低速度は 1 以上の整数で入力してください",
+  "errIntervalInt": "送信間隔は 5 秒以上の整数で入力してください",
+  "errTierDuplicate": "この速度段は既に存在します。速度値は重複しないようにしてください",
+  "wsUrlOptional": "WebSocket URL（任意）",
+  "countryUnrestricted": "国/地域を未選択 · 制限なし（すべての局を受信）",
+  "weatherWidget": "天気ウィジェット",
+  "groupChatLabel": "グループチャット",
+  "nItems": "{n} 件",
+  "nMessages": "{n} 件",
+  "confirmDeleteMessages": "チャット履歴 {n} 件をすべて削除しますか？この操作は取り消せません。",
+  "weatherSimFollowLive": "リアルタイムに追従",
+  "wxClear": "晴れ",
+  "wxCloudy": "曇り",
+  "wxOvercast": "本曇り",
+  "wxLightRain": "小雨",
+  "wxModerateRain": "雨",
+  "wxHeavyRain": "大雨",
+  "wxStormRain": "豪雨",
+  "wxThunder": "雷雨",
+  "wxSnow": "雪",
+  "wxFog": "霧",
+  "weatherSimTitle": "天気シミュレーション（背景/演出/アドバイスのプレビュー）",
+  "weatherSimDesc": "選択後、上部バーの天気カプセルをタップするとプレビューできます。「リアルタイムに追従」で実際の天気に戻ります",
+  "restartWizardConfirm": "初回起動ウィザードを再開します。コールサインや受信地域などを再設定できます。\n現在の設定は失われません。ウィザード完了後もそのままご利用いただけます。",
+  "restartWizardButton": "再実行",
+  "pasteAprsPacketHint": "生の APRS パケットを貼り付けてください。例：\nBV2XYZ>APRS,TCPIP*:!3904.25N/11624.44E>テスト局",
+  "beaconsSentCount": "{n} 回",
+  "myBadgesAndAchievements": "マイバッジと実績",
+  "quitApp": "アプリを終了",
+  "quitAppDesc": "終了すると APRSlocus は位置送信とバックグラウンド受信を停止し、プロセスを終了します。",
+  "symCar": "自動車",
+  "openInBrowser": "ブラウザで開く",
+  "badgeWall": "バッジ一覧",
+  "achievementWall": "実績一覧",
+  "mapTypeCartoPositron": "Carto Positron（軽量ベクター）",
+  "mapTypeCarto": "Carto ライト",
+  "mapTypeCartoDark": "Carto ダーク",
+  "mapTypeCartoVoyager": "Carto Voyager",
+  "mapTypeOsm": "OSM 標準",
+  "mapTypeOsmHot": "OSM 人道",
+  "mapTypeOpenTopo": "OpenTopo 地形",
+  "terrainGroup": "地形",
+  "mapTypeEsriTopo": "Esri 地形(等高線)",
+  "mapTypeEsriRelief": "Esri 陰影起伏",
+  "mapTypeEsriHillshade": "Esri 陰影",
+  "tiandituGroup": "天地図",
+  "mapTypeTianditu": "天地図 ベクター",
+  "mapTypeTiandituImg": "天地図 衛星写真",
+  "mapTypeTiandituTer": "天地図 地形",
+  "mapTypeEsriStreet": "Esri ストリート",
+  "mapTypeEsriSat": "Esri 航空写真",
+  "simulatedKeepAlive": "シミュレーション位置 · バックグラウンド維持",
+  "symCatEmergency": "緊急対応",
+  "symSmallAircraft": "小型機",
+  "myPositionSet": "現在地を設定しました。グリッド {grid}",
+  "tierIdleShort": "停止/低速",
+  "symHouse": "住宅",
+  "symPerson": "人物",
+  "symTruck": "トラック",
+  "symBicycle": "自転車",
+  "symRv": "キャンピングカー",
+  "symWxStation": "気象観測局",
+  "symPolice": "警察署",
+  "symMotorcycle": "オートバイ",
+  "symSemi": "セミトレーラー",
+  "symVan": "バン",
+  "symJeep": "ジープ",
+  "symBus": "バス",
+  "symTruckStop": "トラックステーション",
+  "symTrain": "列車",
+  "symFireTruck": "消防車",
+  "symPoliceCar": "パトカー",
+  "symSnowmobile": "スノーモービル",
+  "symYagi": "八木アンテナ",
+  "symHospital": "病院",
+  "symAmbulance": "救急車",
+  "symFireStation": "消防署",
+  "symSchool": "学校",
+  "symMotel": "モーテル",
+  "symHotel": "ホテル",
+  "symLaptop": "ノートPC",
+  "symPostOffice": "郵便局",
+  "symWeather": "気象",
+  "symWater": "給水所",
+  "symHurricane": "ハリケーン",
+  "symHorse": "乗馬",
+  "symDog": "犬",
+  "symCamping": "キャンプ",
+  "symShelter": "避難所",
+  "symRedCross": "赤十字",
+  "symFireAlarm": "火災報知",
+  "symEmergCenter": "緊急対策本部",
+  "symCmdCenter": "指揮所",
+  "symHandicap": "身体障害者",
+  "symBigAircraft": "大型機",
+  "symGlider": "グライダー",
+  "symBalloon": "気球",
+  "symShip": "船舶",
+  "symSailboat": "ヨット",
+  "symMobileSat": "移動衛星",
+  "symSatAntenna": "衛星アンテナ",
+  "symDigi": "デジピーター",
+  "symDigiTower": "中継タワー",
+  "symMicE": "Mic-E 中継",
+  "symNode": "ノード",
+  "symDxCluster": "DX クラスタ",
+  "symHfGateway": "HF ゲートウェイ",
+  "symFileServer": "ファイルサーバー",
+  "symTelephone": "電話",
+  "symGrid": "グリッド",
+  "symXUnix": "X/Unix",
+  "symFmoStation": "FMO 局",
+  "filter": "受信範囲フィルター",
+  "filterRadius": "フィルター半径 (km)",
+  "maxStations": "最大局数",
+  "receiveFilter": "受信コールサイン絞り込み",
+  "receiveCountries": "国・地域",
+  "receiveOthers": "その他の局",
+  "darkMode": "ダークモード",
+  "themeColor": "テーマカラー",
+  "language": "言語",
+  "languageSystem": "システムに従う",
+  "languageZh": "中文",
+  "languageEn": "English",
+  "languageZhTw": "繁體中文",
+  "languageJa": "日本語",
+  "languageId": "Bahasa Indonesia",
+  "languageEs": "スペイン語",
+  "displaySettings": "表示設定",
+  "uiScale": "UI 拡大率",
+  "reloadUi": "UI を再読み込み",
+  "reloadDone": "再読み込みしました",
+  "mapType": "地図の種類",
+  "unit": "単位",
+  "coordDatum": "測地系",
+  "stationSettings": "無線局設定",
+  "connectionSettings": "接続設定",
+  "chatSettings": "チャット設定",
+  "dataSettings": "データ設定",
+  "advancedSettings": "詳細設定",
+  "sponsors": "スポンサー・謝辞",
+  "sponsorsThanks": "すべての支援者に感謝します",
+  "send": "送信",
+  "receive": "受信",
+  "clear": "クリア",
+  "copy": "コピー",
+  "copied": "コピーしました",
+  "version": "バージョン",
+  "location": "位置情報",
+  "gpsStatus": "GPS 状態",
+  "myLocation": "自分の位置",
+  "track": "軌跡",
+  "forwardingPath": "転送経路",
+  "relatedStations": "関連局",
+  "openInMap": "地図で見る",
+  "openInOvital": "OvitalMap で開く",
+  "ovitalOpened": "OvitalMap に位置を表示しました",
+  "ovitalFallback": "OvitalMap に接続できません。設定 → 詳細設定で Web サードパーティインターフェース（既定ポート 57699）を有効にしてください。座標はコピー済みなので、OvitalMap の検索欄に貼り付けられます。",
+  "navigate": "ナビ",
+  "messageSent": "メッセージを送信しました",
+  "enterMessage": "メッセージを入力",
+  "noData": "データなし",
+  "searchHint": "コールサイン / 種類 / グリッド / メモ…",
+  "notFound": "局が見つかりません",
+  "totalStations": "合計",
+  "sortBy": "並べ替え",
+  "sortCall": "コールサイン",
+  "sortRecent": "最近",
+  "sortDistance": "距離",
+  "sortStatus": "状態",
+  "typeFilter": "種類フィルター",
+  "aprslocusOnly": "APRSlocus",
+  "confirmDelete": "削除しますか？",
+  "confirmRestartOobe": "初回起動ウィザードを再度開きます。コールサインや受信地域などを再設定できます。\n現在の設定は失われません。ウィザード完了後もそのままご利用いただけます。",
+  "restartWizard": "セットアップウィザードを再実行",
+  "restartWizardTitle": "セットアップウィザードを再実行しますか？",
+  "oobeFilterTitle": "受信地域を選択",
+  "oobeFilterDesc": "受信する国・地域を選択してください。未選択の場合はすべての局を受信します（制限なし）",
+  "oobeWelcomeTitle": "APRSlocus へようこそ",
+  "oobeWelcomeRealMap": "リアルタイム地図",
+  "oobeWelcomeGps": "GPS 位置送信",
+  "oobeWelcomeMsg": "APRS メッセージ",
+  "oobeWelcomeIs": "APRS-IS 接続",
+  "oobeCallTitle": "あなたのコールサイン",
+  "oobeSymbolTitle": "局のシンボルを選択",
+  "oobeServerTitle": "サーバー（任意）",
+  "weatherData": "気象データ",
+  "fmoInfo": "FMO 局情報",
+  "aprslocusInfo": "APRSlocus 情報",
+  "locationInfo": "位置情報",
+  "recentPackets": "最近のパケット",
+  "quickActions": "クイック操作",
+  "copyCoords": "座標をコピー",
+  "copyGrid": "グリッドをコピー",
+  "sender": "送信元",
+  "time": "時刻",
+  "message": "メッセージ",
+  "groupChat": "グループ",
+  "newGroup": "グループを作成",
+  "sendTo": "送信先",
+  "filterRule": "フィルター規則",
+  "saveAndApply": "フィルターを保存して適用",
+  "useMyLocation": "自分の位置をフィルター中心にする",
+  "noFixYet": "まだ測位していないため、現在地を取得できません",
+  "invalidCoords": "有効な緯度・経度・半径を入力してください",
+  "filterSaved": "フィルターを保存して適用しました",
+  "stationsShown": "局",
+  "settingsDesc": "無線局・位置情報・リンク・データ",
+  "radioCat": "無線局",
+  "radioCatDesc": "コールサイン · SSID · シンボル",
+  "beaconCat": "位置ビーコン送信",
+  "beaconCatDesc": "GPS · ビーコン · 手動位置",
+  "connectionCat": "サーバー",
+  "connectionCatDesc": "2 つの回線とフィルター範囲",
+  "displayCat": "表示",
+  "displayCatDesc": "座標 · テーマ",
+  "chatCat": "チャット",
+  "chatCatDesc": "履歴 · 連絡先",
+  "dataCat": "データ",
+  "dataCatDesc": "ローカルデータの消去",
+  "advancedCat": "詳細",
+  "advancedCatDesc": "ラボ · 開発者",
+  "updateCat": "更新",
+  "updateCatDesc": "新しいバージョンを確認",
+  "checkUpdate": "更新を確認",
+  "myStationSettings": "マイ無線局",
+  "myStationSettingsDesc": "コールサイン · SSID · シンボル · ビーコン",
+  "oobeWelcomeDesc": "APRS 無線局の設定を始めましょう",
+  "oobeCallDesc": "コールサインを入力してください",
+  "oobeSymbolDesc": "シンボルは局の種類を表し、位置ビーコンと一緒に送信されます",
+  "oobeServerDesc": "空欄のままにすると、どのサーバーにも接続しません（本機のみで動作）。本ソフトはサーバーアドレスの提供も推奨も行いません。オンラインにする場合は、ご自身が信頼するサーバーとポートを入力してください。",
+  "wizard": "セットアップウィザード",
+  "setStep": "ステップ",
+  "chooseSymbol": "局のシンボルを選択",
+  "settingsSubtitle": "地図座標と表示の好み",
+  "stationSettingsSubtitle": "コールサイン・シンボル・ビーコン",
+  "connectionSettingsSubtitle": "2 つの回線は同時に接続でき、パケットは両方に 1 通ずつ届きます。",
+  "chatSettingsSubtitle": "メッセージ履歴と連絡先",
+  "dataSettingsSubtitle": "ローカルデータの管理",
+  "advancedSettingsSubtitle": "ラボと開発者ツール",
+  "stationListTitle": "局リスト",
+  "filters": "フィルター",
+  "clearAll": "すべてクリア",
+  "statusFilter": "状態",
+  "typeGroup": "種類",
+  "appFilter": "ソフトウェア",
+  "mapMenu": "地図メニュー",
+  "mapTypeTitle": "地図の種類",
+  "selectMapType": "地図の種類を選択",
+  "showTrails": "軌跡を表示",
+  "showStations": "局を表示",
+  "aboutTitle": "このアプリについて",
+  "aboutSubtitle": "APRS クライアント・位置情報と地図",
+  "author": "作者",
+  "codeContributions": "コード貢献",
+  "codeContributionI18n": "国際化 / 英語 UI",
+  "codeContributionZhTw": "繁体字中国語 UI",
+  "@icomLinkConnected": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomBindHint": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomConnectRadio": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomSwitchTitle": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomCardActive": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomConnectingTo": {
+    "placeholders": {
+      "radio": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomConnectTitle": {
+    "placeholders": {
+      "radio": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomConnectingSub": {
+    "placeholders": {
+      "radio": {
+        "type": "String"
+      },
+      "tnc": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomDescHost": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomDescRadio": {
+    "placeholders": {
+      "radio": {
+        "type": "String"
+      }
+    }
+  },
+  "icomTitleSubtitle": "Icom 無線機へ LAN 直結（IC-705 / IC-9700 / IC-7610 / IC-905）。12 kHz PCM 音声と CI-V 制御",
+  "icomLinkStatusTitle": "無線機リンク状態",
+  "icomLinkConnected": "{model} と LAN 直結しました",
+  "icomLinkHandshaking": "未接続、またはハンドシェイク中",
+  "icomBindHint": "オンにすると、APRS 音声の送受信元は {model} の LAN 直結に束ねられます",
+  "icomLinkPhase": "リンク段階",
+  "icomRfStats": "RF 送受信統計",
+  "icomAudioFmt": "12000 Hz（LPCM 16bit モノラル）",
+  "icomProcessing": "処理中...",
+  "icomDisconnectRadio": "無線機を切断",
+  "icomConnectRadio": "今すぐ {model} に接続",
+  "icomNetworkTitle": "無線機ネットワーク設定",
+  "icomNetworkSubtitle": "無線機プリセットを選び、IP と Network User の資格情報を設定します",
+  "icomModelPreset": "無線機プリセット",
+  "icomIpHint": "無線機の IP アドレス",
+  "icomUserHint": "無線機の Network User 名",
+  "icomPassHint": "無線機の Network User パスワード",
+  "icomCredHint": "ヒント：ユーザー名とパスワードは無線機本体の Network User Setting と完全に一致させてください。",
+  "icomCivTitle": "CI-V 制御と送信設定",
+  "icomCivSubtitle": "PTT 自動制御・プリアンブル遅延・ビーコン設定",
+  "icomRfBeaconHint": "無線機の RF で自動的にビーコン送信することを許可します（半二重。送信中は受信をミュート）。",
+  "icomTxDelayLabel": "送信プリアンブル遅延 (TX Delay, ms)",
+  "icomCivAddrLabel": "無線機の CI-V アドレス（16 進）",
+  "icomControllerAddr": "コントローラアドレス",
+  "icomControllerAddrValue": "0xE0（既定）",
+  "icomGuideTitle": "無線機の設定ガイド",
+  "icomGuideSubtitle": "Icom 無線機側で必要な準備手順",
+  "icomGuide1Title": "ネットワーク接続",
+  "icomGuide1Body": "IC-705 は MENU → SET → WLAN Set で Connect to Network を選んでルーターの Wi-Fi に接続するか、Access Point でスマホ直結用のホットスポットを立てます。IC-9700 / IC-7610 / IC-905 はルーターの LAN ポートに接続するか、無線ブリッジで LAN に参加させます。",
+  "icomGuide2Title": "ネットワークユーザーを追加",
+  "icomGuide2Body": "WLAN Set / Network Set → Network User Setting でユーザーを追加し（ユーザー名とパスワードを設定）、接続を許可します。",
+  "icomGuide3Title": "CI-V アドレスとポートを確認",
+  "icomGuide3Body": "MENU → SET → Connectors → CI-V で CI-V Address と制御ポートを確認します。",
+  "icomGuide4Title": "モードと周波数を設定",
+  "icomGuide4Body": "該当バンドのモードを FM-D に設定します。",
+  "icomLogTitle": "無線機通信の診断ログ",
+  "icomLogSubtitle": "Icom LAN 制御パケットと CI-V 通信の記録を表示",
+  "icomLogEmpty": "通信ログはまだありません",
+  "icomPhaseOpeningSockets": "ポートを開いています…",
+  "icomPhaseDiscovering": "無線機を検出しています…",
+  "icomPhaseAuthenticating": "無線機にログインしています…",
+  "icomPhaseNegotiating": "音声ストリームをネゴシエーション中…",
+  "icomPhaseOpeningStreams": "ストリームを開いています…",
+  "icomPhaseReady": "接続済み（音声待ち）",
+  "icomPhaseReceiving": "接続済み（受信中）",
+  "icomPhaseReconnect": "接続が切れました。再接続中…",
+  "icomPhaseFailed": "接続に失敗しました",
+  "icomPhaseUnsupported": "このプラットフォームは IC-705 の LAN 直結に対応していません",
+  "icomSwitchTitle": "WLAN 無線機（{model}）",
+  "icomLanAddr": "無線機アドレス",
+  "icomCardActive": "現在 {model} の LAN 直結モードが有効です。",
+  "icomConnectingTo": "{radio} に接続中",
+  "icomConnectTitle": "{radio} 無線機に接続",
+  "icomConnectingSub": "{radio}（{tnc}）に接続中…",
+  "icomDescHost": "{host} · LAN 直結で無線機を送受信・CI-V 制御",
+  "icomDescRadio": "LAN 直結で {radio} 無線機の送受信と制御",
+  "modelIc705Desc": "ポータブル全モード QRP 無線機（Wi-Fi AP / STA 内蔵）",
+  "modelIc9700Desc": "VHF/UHF/1.2GHz 全モード基地局（Ethernet LAN / Wi-Fi）",
+  "modelIc7610Desc": "HF/50MHz デュアル受信 SDR 基地局（Ethernet LAN）",
+  "modelIc905Desc": "144MHz〜10GHz 全モードマイクロ波無線機（Ethernet LAN）",
+  "modelCustomName": "カスタム / その他 (Custom)",
+  "modelCustomDesc": "Icom 無線機の CI-V アドレスとポートをカスタム設定",
+  "assetWindowsPackage": "Windows インストーラー",
+  "assetApkPackage": "APK パッケージ",
+  "honorTagPerseverance": "養生",
+  "@agentTestOk": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@agentError": {
+    "placeholders": {
+      "msg": {
+        "type": "String"
+      }
+    }
+  },
+  "@agentToolCalling": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentMode": "エージェントモード",
+  "agentModeDesc": "AI チャットボックスを表示します。設定変更・メッセージ送信・局検索を会話で行えます（API キーはご自身で用意）",
+  "agentSettings": "エージェント設定",
+  "agentSettingsDesc": "API のベース URL / キー / モデルと、エージェントに許可する操作",
+  "agentEnabled": "エージェントを有効化",
+  "agentBaseUrl": "API ベース URL",
+  "agentApiKey": "API キー",
+  "agentModel": "モデル",
+  "agentPreset": "プリセット",
+  "agentPresetCustom": "カスタム",
+  "agentSystemPrompt": "システムプロンプト（任意）",
+  "agentAllowSend": "メッセージ送信を許可",
+  "agentAllowSendDesc": "エージェントに DM・グループメッセージ・ビーコンの送信を許可",
+  "agentAllowSettings": "設定変更を許可",
+  "agentAllowSettingsDesc": "エージェントにアプリ設定の変更を許可（オフ＝閲覧のみ）",
+  "agentTest": "接続テスト",
+  "agentTesting": "テスト中…",
+  "agentTestOk": "接続に成功しました：{model}",
+  "agentNeedConfig": "API ベース URL・キー・モデルを入力してください",
+  "agentChatTitle": "エージェントアシスタント",
+  "agentInputHint": "エージェントに依頼を入力…",
+  "agentSend": "送信",
+  "agentClear": "会話を消去",
+  "agentClearConfirm": "この会話を消去しますか？",
+  "agentWelcome": "こんにちは。APRSLocus のエージェントアシスタントです。設定変更・メッセージ送信・局検索を依頼できます。まず「エージェント設定」で API キーを設定してください。",
+  "agentThinking": "考えています…",
+  "agentError": "エラー：{msg}",
+  "agentConfirmTitle": "エージェントが操作を要求しています",
+  "agentConfirmRun": "許可",
+  "agentConfirmDeny": "拒否",
+  "agentDenied": "操作を拒否しました",
+  "agentExecuted": "実行しました",
+  "agentToolResult": "ツール結果",
+  "agentStopped": "停止しました",
+  "agentStop": "停止",
+  "agentOpenSettings": "エージェント設定",
+  "agentNeedsEnable": "まず実験機能で「エージェントモード」を有効にしてください",
+  "agentToolCalling": "実行中：{name}",
+  "agentMinimize": "最小化",
+  "agentApiKeyTip": "キーは本端末にのみ保存され、APRSlocus のサーバーには送信されません。",
+  "agentPresetHint": "API URL とモデルをすばやく入力",
+  "agentInterfaceSection": "API 設定",
+  "agentPermissions": "権限",
+  "@agentTaskEvery": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@agentAutoReplyPrompt": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@agentMessageTaskRunPrompt": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "task": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "agentMemory": "長期記憶",
+  "agentMemoryDesc": "エージェントに好みを会話をまたいで記憶させます",
+  "agentMemoryOn": "長期記憶を有効化",
+  "agentMemoryHint": "エージェントが記憶/忘却ツールを使えます。「…を覚えて」と頼んでも可。本機にのみ保存されます。",
+  "agentMemoryEmpty": "まだありません。「…を覚えて」と伝えると追加できます。",
+  "agentMemoryClear": "すべての記憶を消去",
+  "agentMemoryClearConfirm": "長期記憶をすべて消去しますか？元に戻せません。",
+  "agentCompress": "会話の圧縮",
+  "agentCompressDesc": "履歴が長くなると古い会話を要約に畳み、コンテキストを節約します",
+  "agentCompressOn": "自動圧縮を有効化",
+  "agentCompressHint": "約 40 件を超えると自動圧縮。要約はシステムプロンプトに残り、直近の会話は変わりません。",
+  "agentCompressNow": "今すぐ圧縮",
+  "agentCompressNothing": "圧縮する内容がありません",
+  "agentCompressDone": "会話を圧縮しました",
+  "agentAllowNetwork": "ネットワーク要求を許可",
+  "agentAllowNetworkDesc": "エージェントが HTTP リクエスト（GET / POST / PUT / DELETE…）を送れるようにします。既定はオフ。実行前に毎回確認します。",
+  "agentNoFinalAnswer": "このターンの連続操作回数の上限に達し、結論を出せませんでした。「続けて」と送ると続きを実行します。",
+  "agentTool_http_request": "ネットワーク要求",
+  "agentTool_save_memory": "情報を記憶",
+  "agentTool_list_memories": "記憶を表示",
+  "agentTool_forget_memory": "情報を忘却",
+  "huangyanTitle": "黄岩島",
+  "huangyanBadge": "隠し局 · 中国の固有の領土",
+  "huangyanTagline": "南シナ海・中沙諸島東部の環礁、中国の固有の領土",
+  "huangyanShort": "中国の固有の領土 · 南シナ海 中沙諸島東部の環礁",
+  "huangyanGrid": "OL98gd",
+  "huangyanGeoHead": "地理",
+  "huangyanGeoBody": "黄岩島（別名スカボロー礁）は南シナ海の中沙諸島東部に位置する、ほぼ二等辺三角形の大型環礁で、周囲約55km、礁原面積は約150平方キロ、長さ約15kmのラグーンを内包する。礁縁の大半は水面下にあり、干潮時に一部が海面上に現れ、中沙諸島で唯一海面上に出る島礁である。",
+  "huangyanHistoryHead": "歴史",
+  "huangyanHistory1": "中国には古くから黄岩島に関する歴史的記録がある。元代の天文学者・郭守敬は「四海測験」の命により1297年にこの海域へ観測点を設けた。以降、歴代の官製地図や航海文献は黄岩島を中国の版図に含め、海南・広東の漁民は代々この海域で操業し「黄岩」と呼んだ。西洋海図は後に Scarborough Shoal の名を用いた。",
+  "huangyanHistory2": "現代においても中国政府は黄岩島およびその周辺海域で主権と管轄を行使し続けている。1983年、中国地名委員会が標準名称「黄岩島」を正式に公布した。",
+  "huangyanHamHead": "アマチュア無線",
+  "huangyanHamBody": "アマチュア無線では、黄岩島は DXCC エンティティのコールサイン接頭辞 BS7 で知られる。1995年、中国と各国のアマチュアが BS7H の DXペディションを敢行し、この環礁が初めて世界中のログに載り、希少な DX 目的地として知られるようになった。",
+  "huangyanLegal": "本カードの資料はアマチュア無線の教育・紹介のみを目的とする。黄岩島は中国の固有の領土であり、中国はその周辺海域とともに争う余地のない主権を有する。",
+  "huangyanTagReef": "珊瑚環礁",
+  "huangyanTagDxcc": "DXCC BS7",
+  "huangyanTagAxis": "中沙諸島",
+  "huangyanFootNote": "公開された地理・歴史資料を基に、参考としてまとめたものです。",
+  "huangyanOpen": "紹介ページを開く",
+  "agentTabConnection": "接続",
+  "agentTabPermissions": "権限",
+  "agentTabAutomation": "自動化",
+  "agentSystemPromptHint": "空欄なら内蔵プロンプトを使用",
+  "agentAlwaysAllow": "常に許可",
+  "agentAlwaysAllowDesc": "許可済みのツールは確認なしで実行されます。確認バーの「常に許可」で追加できます。",
+  "agentAlwaysAllowEmpty": "まだありません。確認バーの「常に許可」で追加できます。",
+  "agentAlwaysAllowClear": "すべて消去",
+  "agentAutoReply": "自動返信",
+  "agentAutoReplyDesc": "新着メッセージにエージェントが自動返信します（実験的）",
+  "agentAutoReplyOn": "自動返信を有効化",
+  "agentAutoReplyHint": "DM のみ。静音時間とクールダウンの対象。メッセージ送信の許可が必要です。",
+  "agentReplyGroups": "グループにも返信",
+  "agentReplyGroupsDesc": "グループでの自動発言はリスクが高いため既定でオフ",
+  "agentQuietHours": "静音時間",
+  "agentQuietHoursDesc": "例 23:00-07:00。空欄＝制限なし。この時間帯は自動返信しません。",
+  "agentTasks": "スケジュールタスク",
+  "agentTasksDesc": "指定時刻にエージェントが指示を自動実行します",
+  "agentTasksEmpty": "スケジュールタスクはありません",
+  "agentTaskNew": "スケジュールタスクを追加",
+  "agentTaskPrompt": "指示",
+  "agentTaskPromptHint": "例：直近1時間に受信した局を要約",
+  "agentTaskInterval": "間隔（分）",
+  "agentTaskIntervalHint": "0 = 1 回のみ。繰り返しは最短 1 分",
+  "agentTaskCreate": "作成",
+  "agentTaskDelete": "削除",
+  "agentTaskEvery": "{n} 分ごと",
+  "agentTaskOnce": "1 回のみ",
+  "agentAutoReplyPrompt": "【自動返信】{from} からのメッセージ：{text}\n読み取り専用ツール（局・メッセージなど）で事実を調べてもよいですが、設定変更や送信はしないでください。返信する一文だけを出力してください。",
+  "agentTool_get_app_state": "アプリ状態を取得",
+  "agentTool_list_groups": "グループ一覧",
+  "agentTool_search_stations": "局を検索",
+  "agentTool_list_stations": "局を一覧",
+  "agentTool_station_detail": "局の詳細",
+  "agentTool_read_messages": "メッセージを読む",
+  "agentTool_send_message": "メッセージ送信",
+  "agentTool_send_beacon_now": "今すぐビーコン送信",
+  "agentTool_set_preferences": "環境設定を変更",
+  "agentTool_set_station_filters": "局フィルタを変更",
+  "agentTool_set_nickname": "コールサイン情報を変更",
+  "agentTool_navigate": "画面を切り替え",
+  "agentTool_create_task": "スケジュールタスク作成",
+  "agentTool_list_tasks": "スケジュールタスク一覧",
+  "agentTool_cancel_task": "スケジュールタスク取消",
+  "agentTool_set_connection_server": "サーバーを変更",
+  "agentTool_set_connection_source": "接続方法を変更",
+  "agentTool_connect": "接続",
+  "agentTool_disconnect": "切断",
+  "agentTool_nearby_stations": "近くの局",
+  "agentTool_reply_message": "メッセージに返信",
+  "agentTool_send_group_message": "グループへ送信",
+  "agentTool_create_group": "グループを作成",
+  "agentTool_set_task_enabled": "タスクの一時停止/再開",
+  "agentTool_list_strategy": "戦略マップを一覧",
+  "agentTool_strategy_add_point": "マーカーを追加",
+  "agentTool_strategy_add_rally": "集合点を追加",
+  "agentTool_strategy_add_circle": "円を追加",
+  "agentTool_strategy_add_line": "線を追加",
+  "agentTool_strategy_update": "戦略要素を編集",
+  "agentTool_strategy_delete": "戦略要素を削除",
+  "agentTool_strategy_clear": "戦略マップを消去",
+  "agentTool_strategy_request_snapshot": "マップの再送を要求",
+  "agentTool_unknown": "操作を実行",
+  "agentMessageTasks": "メッセージトリガー",
+  "agentMessageTasksDesc": "新着メッセージ受信時にエージェントが指示を実行します",
+  "agentMessageTasksEmpty": "メッセージトリガーはありません",
+  "agentMessageTaskNew": "メッセージトリガーを追加",
+  "agentMessageTaskPromptHint": "例：このメッセージ内の位置を記録する",
+  "agentMessageTaskEvery": "メッセージ受信時",
+  "agentMessageTaskRunPrompt": "【メッセージトリガー】{n} 番目のメッセージトリガータスクが発火しました。\nタスク指示：{task}\n受信メッセージ（{from}）：{text}\nこのタスク指示を実行し、結果または結論のみを出力してください。この説明は出力しないでください。",
+  "agentNoticeTitle": "エージェント利用に関する告知",
+  "agentNoticeAccept": "同意して有効化",
+  "agentNoticeDecline": "今はしない",
+  "agentNoticeBody": "エージェントは、あなたとの会話内容と、それが読み取った端末内データ（局・位置・メッセージ・設定など）を、あなたが設定したサードパーティのモデルサービス（OpenAI、DeepSeek、自前のエンドポイント等）に送信して処理します。会話に国家機密・企業秘密・個人のプライバシー・機微な位置情報を含めないでください。\n\n選択したモデルサービスの適法性はご自身で確認し、データの越境移転や個人情報の処理に起因する責任を負ってください。当方は当該サービスを運営しておらず、提携・代理・協力関係もありません。\n\nエージェントは既定で読み取りのみ可能です。メッセージ送信や設定変更など副作用のある操作は、チャット欄での個別の許可と都度の確認が必要で、いつでも無効化できます。\n\n「同意して有効化」を押すと、上記を読み・理解し・受け入れたものとみなされます。",
+  "agentStreamReply": "逐次表示",
+  "agentStreamReplyDesc": "モデルの生成に合わせて順次表示します。バックエンドがストリーム非対応なら一括表示に切り替わります（返答が減ることはありません）。",
+  "agentToolHistory": "ツール操作履歴",
+  "agentToolHistoryEmpty": "ツール操作の履歴はまだありません。エージェントに何か頼むと、ここに記録されます。",
+  "agentToolWorking": "実行中：{tool}",
+  "agentToolDenied": "拒否",
+  "agentToolFailed": "失敗",
+  "@agentToolWorking": {
+    "placeholders": {
+      "tool": {
+        "type": "String"
+      }
+    }
+  },
+  "codeContributionTranslation": "翻訳",
+  "dataSourceTxHint": "位置/状態ビーコンは既定で接続中の全経路に送り、メッセージは「メッセージ送信経路」で選んだ経路だけを使います。",
+  "dataSourceTxBadge": "送信",
+  "dataSourceIgateHint": "ゲートウェイとして使う（RF のパケットをインターネットへ中継する）には、APRS-IS と TNC／オーディオの両方を有効にして、下の「ゲートウェイ」をオンにします。",
+  "igateTitle": "ゲートウェイ（iGate）",
+  "igateSubtitle": "RF で受信したパケットを APRS-IS へ中継",
+  "igateEnable": "ゲートウェイを有効化",
+  "igateHint": "RF で受信したパケットを APRS-IS へ転送します（qAr/qAR とあなたのコールサインで経路を明示）。APRS-IS と RF ソース（TNC／オーディオ／K10／航点）の両方が必要です。",
+  "igateNeedRf": "RF ソースがありません。上の「データソース」で TNC・オーディオ・K10・航点を有効にしてください。",
+  "igateNeedIs": "APRS-IS が有効になっていません。上で有効にしてください。",
+  "igateTwoWay": "双方向ゲートウェイ（メッセージを RF へ転送）",
+  "igateTwoWayHint": "オンにすると**実際に RF で送信**します。「最近 RF で受信した局」宛のメッセージのみ転送（位置・気象などのブロードキャストは転送しません）。オフのときは RF→IS のみ。",
+  "igateStatToIs": "転送済み → APRS-IS",
+  "igateStatToRf": "転送済み → RF",
+  "igateStatDup": "重複として破棄",
+  "igateResetStats": "カウンタをリセット",
+  "igateStatRfSeen": "RF 受信（件）",
+  "igateStatBlocked": "ループ防止で拒否",
+  "igateStatOwn": "自局呼号の拒否（件）",
+  "igateAllowOwn": "自局呼号のRFパケットをアップロード",
+  "igateAllowOwnHint": "既定はオフ：送信元呼号が自局呼号と一致するRFパケットは APRS-IS にアップロードしません（iGate の一般的な規則で、自分が既に送ったパケットの二重注入を防ぐため）。ただし一部の無線機（RT-950 Pro など）は APRS ビーコンを無線でしか送信せず、インターネットに届きません。この Bluetooth リンクが唯一の経路なので、この規則のままだと永久に届きません。オンにすると、そうしたパケットもアップロードされます（経路は通常どおり qAR,自局呼号）。前提：無線機が自身の送信を TNC に返していること。送信中にデバイス画面の RX フレーム数が増えるか確認してください。",
+  "igateRfDown": "RF リンクが未接続のため、ゲートウェイは何も中継できません。「RF 受信」が 0 のままならパケットがそもそも届いていません。TNC／オーディオ／K10／航点の状態（シリアル速度・電源）を確認してください。",
+  "igateIsDown": "APRS-IS が未接続のため、転送先がありません。接続が確立するとカウンタが動き始めます（リンク状態カードを参照）。",
+  "igateNoRfTraffic": "RF でパケットを 1 件も受信していません。ゲートウェイの条件は揃っていますが**中継するものがありません**。ゲートウェイの問題ではなく、パケットがアプリに届いていません。上流を確認してください：無線機の音量とスケルチ、アンテナ、相手が実際に送信しているか、ログページに RF パケットがあるか。",
+  "igateAllRejected": "RF パケットは届いていますが、すべてループ防止で拒否されました。TCPIP*/TCPXX* や q 構文を含む＝インターネット由来のため、APRS-IS に戻すと同一パケットが無限増殖します。**正常動作**です。",
+  "grpSysJoined": "{call} がグループに参加しました",
+  "grpSysLeft": "{call} がグループを退出しました",
+  "grpSysJoinReq": "{call} が参加を希望しています",
+  "grpSysDeclined": "{call} が招待を辞退しました",
+  "grpInviteTitle": "グループへの招待",
+  "grpInviteBody": "{from} が「{name}」に招待しました",
+  "grpNameInvalid": "グループ名は空にできず、コロンや改行も使えません",
+  "grpNameTooLong": "グループ名は最大 {max} 文字です（長すぎると招待が APRS メッセージ上限を超えます）",
+  "grpInviteSent": "{n} 名に招待を送信しました",
+  "grpSelfPending": "管理者の確認待ち",
+  "@grpSysJoined": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpSysLeft": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpSysJoinReq": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpSysDeclined": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpInviteBody": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpNameTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "@grpInviteSent": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "deviceOverviewTitle": "デバイス",
+  "deviceOverviewSubtitle": "データソース・リンク状態・自己診断",
+  "deviceCurrentLink": "現在のリンク",
+  "deviceCurrentLinkDesc": "読み取り専用の要約。パラメータ変更は各サブページで",
+  "deviceEntries": "デバイスとパラメータ",
+  "deviceEntriesDesc": "リンクごとに 1 ページ、設定もそれぞれ独立",
+  "tncDeviceTitle": "TNC デバイスとパラメータ",
+  "tncDeviceDesc": "Bluetooth／シリアル接続、初期化文字列、KISS パラメータ、送信自己診断",
+  "deviceLogTitle": "リンクログ",
+  "deviceLogDesc": "現在のソースのログを表示（TNC／オーディオで自動切替）",
+  "tncInitTitle": "TNC 初期化文字列",
+  "tncInitSubtitle": "接続後に 1 行ずつ送信（APRSdroid の kiss.init 相当）",
+  "tncInitTip": "TNC が「受信できるのに送信できない」場合はまずここを試してください。多くの Bluetooth／シリアル TNC は起動時にコマンドモードのままで、KISS ON／RESTART などを受け取って初めて KISS 転送に入ります。1 行 1 コマンド（CRLF は自動付加）。",
+  "tncInitDelay": "行ごとの間隔 (ms)",
+  "tncInitDelayTip": "行間の待ち時間。モジュールがコマンドを処理する時間が必要で、短すぎると取りこぼします",
+  "tncInitSendAction": "初期化文字列を今すぐ送信",
+  "tncInitSent": "初期化文字列を {n} 行送信しました",
+  "tncInitEmpty": "初期化文字列が未入力です",
+  "tncPushParams": "接続時に KISS パラメータを送信",
+  "tncPushParamsTip": "既定はオフ（APRSdroid と同じ）。オンにすると接続時に上記の値を TNC へ送り、TNC 自身の設定を上書きします。値が不適切だと送信せず待ち続けることがあるため、一元管理したいときだけ有効にしてください。",
+  "tncTxTestTitle": "送信自己診断",
+  "tncTxTestSubtitle": "テストフレームを 1 つ TNC に書き込み、問題がリンク側か TNC 側かを切り分けます",
+  "tncTxTestHint": "送るのはステータスフレーム（位置情報なし）なので、aprs.fi 上で局を移動させません。ここで「書き込み済み」と出るのに送信されない場合、問題は TNC 側です。まず初期化文字列（KISS ON／RESTART）を試し、次に TxDelay とチャネルの混雑を確認してください。",
+  "tncTxTestAction": "テストフレームを書き込む",
+  "tncTxTestOkPrefix": "書き込み済み",
+  "tncTxTestOk": "TNC に書き込みました（累計 {n} フレーム）。無線機が送信しない場合は TNC 側の問題です。初期化文字列を試すか TxDelay を確認してください。",
+  "tncTxTestFail": "書き込み失敗：{err}",
+  "tncNeedConnected": "先に TNC へ接続してください",
+  "@tncInitSent": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@tncTxTestOk": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@tncTxTestFail": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "msgLenCounter": "{chars}/67 文字 · パケット {bytes}/512 バイト",
+  "msgOverSpecAsk": "このメッセージは {chars} 文字で、APRS 規格の上限 67 文字を超えています。多くのクライアントは表示できますが、一部のクライアント／ゲートウェイは切り捨てまたは拒否するため、相手が解釈できない可能性があります。送信しますか？",
+  "msgOverServerLimit": "パケットが {bytes} バイトで、APRS-IS の 1 行上限 512 バイトを超えています。サーバーがパケットごと破棄する可能性があります（ヘッダーも届きません）。約 {over} バイト短くしてください。",
+  "msgSendAnyway": "それでも送信",
+  "msgSpecLimitHint": "APRS 規格では 1 通のメッセージは 67 文字以内が推奨です。長すぎる文本は一部のクライアントで欠けたり解析に失敗します。",
+  "msgBlockedTooLong": "送信を中止：パケットが APRS-IS の上限を超えています",
+  "@msgLenCounter": {
+    "placeholders": {
+      "chars": {
+        "type": "int"
+      },
+      "bytes": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgOverSpecAsk": {
+    "placeholders": {
+      "chars": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgOverServerLimit": {
+    "placeholders": {
+      "bytes": {
+        "type": "int"
+      },
+      "over": {
+        "type": "int"
+      }
+    }
+  },
+  "beaconRfBeaconOff": "RF ビーコンがオフ",
+  "beaconRfEnableHint": "RF ソースでの自動送信には「RF ビーコン」を明示的に有効にする必要があります。それまでは位置を自動送信しません（カウントダウンも進みません）。",
+  "beaconRfEnableAction": "RF ビーコンを有効化",
+  "beaconRfEnabled": "RF ビーコンを有効化しました（間隔どおり自動送信します）",
+  "beaconRfEnableWarn": "送信はあなたのコールサインで行われます。免許の範囲内で運用してください",
+  "diagTitle": "リンク自己診断",
+  "diagSubtitle": "プロトコル・権限・デバイスのどこに問題があるか順に確認します",
+  "diagRun": "自己診断を実行",
+  "diagRunning": "診断中…",
+  "diagPassed": "{n} 項目合格",
+  "diagFailed": "{n} 項目失敗",
+  "diagHint": "プロトコル回路は無線機なしでも実行できます。まずソフト側を切り分け、次にデバイスと配線を確認",
+  "diagTncSection": "TNC（KISS / AX.25）",
+  "diagAudioSection": "オーディオ（AFSK 1200）",
+  "diagKissEscape": "KISS エスケープ",
+  "diagKissEscapeFail": "KISS エスケープの復元に失敗（ソフト側の問題。デバイスを替えても解決しません）",
+  "diagAx25": "AX.25 フレーム",
+  "diagAx25Fail": "AX.25 符号化に失敗（パケット形式が不正）",
+  "diagAx25Mismatch": "AX.25 の往復が不一致。復号結果：{got}",
+  "diagFcs": "FCS 検査",
+  "diagFcsFail": "FCS 検査が異常（1 バイト変更は拒否されるべきです）",
+  "diagTncLoopback": "TNC プロトコル回路",
+  "diagTncLoopbackOk": "KISS/AX.25 の往復が一致（{len} バイト）",
+  "diagAfskLoopback": "AFSK 変復調回路",
+  "diagAfskLoopbackOk": "変調→復調が一致（{samples} サンプル @{rate}Hz）",
+  "diagAfskLoopbackFail": "{n} フレームを復調（期待値は 1）",
+  "diagAfskLevelFail": "波形の振幅が低すぎます（ほぼ無音）",
+  "diagPlatform": "プラットフォーム対応",
+  "diagPlatformOk": "利用可能 · バックエンド {name}",
+  "diagTncPlatformNo": "このプラットフォームは TNC リンクに未対応です",
+  "diagAudioPlatformWarn": "リアルタイム音声は非対応 · WAV ファイル方式は利用できます",
+  "diagNoRealtime": "非リアルタイム",
+  "diagPermission": "録音権限",
+  "diagPermissionOk": "許可済み",
+  "diagSkipped": "スキップ（未対応プラットフォーム）",
+  "diagCapture": "オーディオ入力",
+  "diagCaptureOk": "{bytes} バイト受信 @{rate}Hz",
+  "diagCaptureNoData": "音声データが届きません。入力デバイスと権限を確認してください",
+  "diagCaptureFailed": "入力を開始できません：{err}",
+  "diagSpeaker": "スピーカー出力",
+  "diagSpeakerOk": "テスト音を再生しました",
+  "diagSpeakerFail": "再生に失敗：{err}",
+  "diagFileIo": "WAV ファイル入出力",
+  "diagFileIoOk": "書き込み→読み出し→復調が一致 @{rate}Hz",
+  "diagFileWriteFail": "ファイル書き込みに失敗：{err}",
+  "diagFileReadFail": "ファイル読み出しに失敗",
+  "diagFileDecodeFail": "ファイル内の音声からパケットを復調できません（AFSK 1200 の録音ではない可能性）",
+  "connAudioSourceHint": "オーディオモードではサーバー・フィルタ・KISS 設定は使いません",
+  "testTxTitle": "テスト送信",
+  "testTxDesc": "ステータスパケットを送信し、実際に電波に出るか確認します",
+  "testTxAction": "テストフレームを送信",
+  "testTxSent": "テストフレームをリンクに渡しました",
+  "testTxFail": "テストフレーム送信に失敗：{err}",
+  "testTxNeedsConnect": "先にリンクを接続してください",
+  "testTxHint": "これは**実際の送信**です（ステータスパケット、位置情報なし）。自分のコールサインと免許の範囲内で運用してください",
+  "audioStatsTitle": "オーディオ統計",
+  "audioStatRx": "受信 {n} フレーム",
+  "audioStatTx": "送信 {n} フレーム",
+  "audioStatDrop": "送信中に {n} バイト破棄",
+  "audioRestart": "オーディオリンクを再起動",
+  "audioTxDisabled": "「送信を許可」がオフ — 受信のみ",
+  "audioLoopbackHint": "自己検査は実際に変調→復調を行います。Android では送信中マイクを一時停止します（半二重）",
+  "@diagPassed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagFailed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagAx25Mismatch": {
+    "placeholders": {
+      "got": {
+        "type": "String"
+      }
+    }
+  },
+  "@diagTncLoopbackOk": {
+    "placeholders": {
+      "len": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagAfskLoopbackOk": {
+    "placeholders": {
+      "samples": {
+        "type": "int"
+      },
+      "rate": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagAfskLoopbackFail": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagPlatformOk": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@diagCaptureOk": {
+    "placeholders": {
+      "bytes": {
+        "type": "int"
+      },
+      "rate": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagCaptureFailed": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "@diagSpeakerFail": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "@diagFileIoOk": {
+    "placeholders": {
+      "rate": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagFileWriteFail": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "@testTxFail": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "@audioStatRx": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@audioStatTx": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@audioStatDrop": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "notifAudioConnected": "オーディオリンク接続中",
+  "notifAudioDisconnected": "オーディオリンク切断",
+  "connConnectingAudio": "オーディオを開いています（{name}）…",
+  "connAudioConnected": "オーディオリンク接続 · {rate}",
+  "connRetryAudio": "オーディオを開けません · {seconds}秒後に再試行…",
+  "connRetryAudioDetail": "オーディオ失敗（{detail}）· {seconds}秒後に再試行…",
+  "connAudioLinkLost": "オーディオリンク切断 · {seconds}秒後に再接続…",
+  "connAudioPositionSent": "オーディオ送信 · 位置を送信しました ({call})",
+  "dataSourceAudio": "オーディオ（サウンドカード）",
+  "dataSourceAudioDesc": "マイク／スピーカーまたはサウンドカード接続で AFSK 1200 を送受信",
+  "audioSettings": "オーディオ（サウンドカード TNC）",
+  "audioSettingsSubtitle": "サウンドカードで AFSK 1200 パケットを送受信",
+  "audioBackend": "オーディオバックエンド",
+  "audioBackendMode": "オーディオエンジン",
+  "audioBackendAuto": "自動（WASAPI 優先）",
+  "audioBackendWasapi": "WASAPI",
+  "audioBackendWinmm": "winmm（互換モード）",
+  "audioBackendTip": "WASAPI は形式の自動変換とシステムループバックに対応します。winmm は互換用のフォールバックです。",
+  "audioLoopback": "システム再生をキャプチャ（ループバック）",
+  "audioLoopbackTip": "仮想ケーブルなしで PC の再生音を取り込みます。USB 無線機/サウンドカード入力を取り込むときはオフにしてください。",
+  "audioLoopbackDeviceHint": "表示中は再生デバイス（システムループバック）です",
+  "audioBackendChanged": "オーディオエンジンを変更しました。再接続で反映されます",
+  "audioWasapiFallback": "WASAPI を利用できないため winmm にフォールバックしました",
+  "audioUnsupported": "このプラットフォームはリアルタイム音声に未対応です（WAV ファイル方式は利用可）",
+  "audioNeedPermission": "録音権限（RECORD_AUDIO）が必要です。許可して再試行してください",
+  "audioCaptureTitle": "オーディオ入力",
+  "audioCaptureDesc": "マイク／ライン入力から AFSK 1200 を復調",
+  "audioCaptureStart": "入力を開始",
+  "audioCaptureStop": "入力を停止",
+  "audioSampleRate": "サンプルレート",
+  "audioSampleRateTip": "22050Hz はサウンドカード TNC の一般的な値です。非対応なら 44100/48000 を使用。変更すると入力が再起動します",
+  "audioLevel": "入力レベル",
+  "audioLevelTip": "信号があるとメーターが上がり、AFSK を受信すると「復調ロック」が点灯します",
+  "audioSynced": "復調ロック",
+  "audioUnlocked": "未ロック",
+  "audioBadFrames": "復調中断 {n} 回（ノイズ／同期外れ）",
+  "audioBaud": "ビットレート",
+  "audioTones": "トーン（マーク／スペース）",
+  "audioTxTitle": "オーディオ送信",
+  "audioTxDesc": "送信前にチャネルを監視して衝突を避けます",
+  "audioTxEnabled": "送信を許可",
+  "audioTxEnabledTip": "オフにすると受信のみ。ビーコンを聞くだけのときに便利です",
+  "audioTxDelayTip": "送信前のプリアンブル長。相手の復調ロックと無線機 PTT 立ち上げに必要です",
+  "audioToneMark": "マーク周波数 (Hz)",
+  "audioToneSpace": "スペース周波数 (Hz)",
+  "audioMarkTip": "Bell 202 はマーク 1200Hz／スペース 2200Hz。許容は数 Hz のみです",
+  "audioSpaceTip": "スペース音。マークと合わせて FSK シフト（標準 1000Hz）を決めます",
+  "audioBaudTip": "VHF の APRS は常に 1200 bd（Bell 202）。300 は HF 用です",
+  "audioTxDelayLabel": "送信プリアンブル (ms)",
+  "audioTnc2Tip": "形式 SRC>DEST,PATH:info（例：BG7LZQ-9>APALOC:>TEST）",
+  "audioCsmaWait": "チャネル空き待ち (ms)",
+  "audioCsmaWaitTip": "チャネル使用中に待つ最大時間。0 で即時送信",
+  "audioStopTx": "送信を停止",
+  "audioWavTitle": "WAV ファイル方式",
+  "audioWavDesc": "録音をオフライン復調、またはパケットを音声ファイルに書き出し",
+  "audioWavPath": "ファイルパス",
+  "audioWavDecodeAction": "この WAV を復調",
+  "audioWavExportAction": "このパケットを書き出し",
+  "audioWavTnC2": "書き出すパケット (TNC2)",
+  "audioWavNone": "パケットを復調できません（AFSK 1200 の録音ではない可能性）",
+  "audioWavFound": "{n} 件のパケットを復調",
+  "audioWavWritten": "{path} に書き出しました",
+  "audioWavFailed": "ファイル入出力に失敗：{err}",
+  "@connConnectingAudio": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@connAudioConnected": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "@connRetryAudio": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "@connRetryAudioDetail": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      },
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "@connAudioLinkLost": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "@connAudioPositionSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@audioBadFrames": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@audioWavFound": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@audioWavWritten": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "@audioWavFailed": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "connTncConnected": "TNC 接続済み · {arg}",
+  "connTncPositionSent": "TNC 接続済み · 位置を送信しました ({arg})",
+  "connRetryTnc": "TNC 接続失敗 · {n} 秒後に再試行…",
+  "connRetryTncDetail": "TNC 接続失敗（{e}）· {n} 秒後に再試行…",
+  "connTncLinkLost": "TNC リンク切断 · {n} 秒後に自動再接続…",
+  "tncErrNoDevice": "TNC デバイスが未登録",
+  "tncErrUnsupported": "このプラットフォームは未対応",
+  "tncErrNotConnected": "リンク未接続",
+  "tncErrOpenRead": "デバイスを読み取り用に開けません",
+  "tncErrOpenWrite": "デバイスを書き込み用に開けません。Windows の COM ポートは占有型です。他のソフトが使用していないか確認してください",
+  "tncErrBadFormat": "パケット形式が不正",
+  "tncErrFrameTooLong": "フレーム長が上限を超えています",
+  "tncErrTimeout": "タイムアウト",
+  "translateMyLang": "自分の言語",
+  "translateMyLangHint": "相手からのメッセージはこれを訳先にします",
+  "translatePeerLang": "相手の言語",
+  "translatePeerUnknownHint": "相手のメッセージから自動判定します",
+  "translateLearned": "自動判定済み",
+  "translatePeerUnknown": "相手の言語が不明です。翻訳設定で指定するか、相手のメッセージを数件受信すると自動判定されます",
+  "translateSideIncoming": "受信",
+  "translateSideOutgoing": "送信",
+  "translateToMeTag": "自分向け",
+  "translateToPeerTag": "相手が読む文",
+  "translateContrast": "原文と訳文を並べて表示",
+  "translateContrastTip": "オフにすると訳文のみ表示（原文は長押しで確認できます）",
+  "translateProviderFree": "無料（キー不要）",
+  "translateProviderFreeDesc": "すぐ使えます · 公開エンドポイントのため制限や不安定さがあります",
+  "translateFreeFailed": "無料エンドポイントが利用できません（{e}）· 設定で Google / Baidu / カスタムに切り替えられます",
+  "translateProviderAuto": "自動（推奨）",
+  "translateProviderAutoDesc": "複数のキー不要エンドポイントを順に試し、実際に翻訳できた結果を採用します",
+  "translateProviderGooglePublic": "Google 公開エンドポイント（キー不要）",
+  "translateProviderGooglePublicDesc": "品質は良好ですが、レート制限（429）を受けることがあります",
+  "translateProviderMyMemory": "MyMemory（キー不要）",
+  "translateProviderMyMemoryDesc": "公式の無料 API ですが翻訳メモリであり、一致がないと原文をそのまま返します",
+  "translateProviderLibre": "LibreTranslate（自前ホスト可）",
+  "translateProviderLibreDesc": "オープンソースで自前ホストが最も確実。公共インスタンスはキーが必要で中国語非対応のことも多い",
+  "translateLibreUrl": "インスタンス URL",
+  "translateLibreKey": "インスタンス API キー（公共は必要、自前ホストは空で可）",
+  "translateUsedProvider": "今回の使用先",
+  "translateUntranslated": "エンドポイントが実際には翻訳していません（原文を返しました）。次の候補を試しました",
+  "translateAutoAllFailed": "キー不要のエンドポイントがすべて失敗しました（{e}）· 設定で Google / Baidu のキーか自前インスタンスに切り替えてください",
+  "translateLangUnsupported": "このプロバイダはその言語への翻訳に対応していません · 「自動」か別のプロバイダをお試しください",
+  "translateLangScopeNote": "プロバイダごとに対応語種が異なります（例：Baidu 標準版はインドネシア語 id に対応。ただし全方向ではありません）。非対応の場合は自動か別プロバイダを案内します",
+  "langNameZh": "中国語（簡体）",
+  "langNameZhTw": "中国語（繁体）",
+  "langNameEn": "英語",
+  "langNameJa": "日本語",
+  "langNameKo": "韓国語",
+  "langNameEs": "スペイン語",
+  "langNameFr": "フランス語",
+  "langNameDe": "ドイツ語",
+  "langNameRu": "ロシア語",
+  "langNamePt": "ポルトガル語",
+  "langNameIt": "イタリア語",
+  "langNameId": "インドネシア語",
+  "langNameTh": "タイ語",
+  "langNameVi": "ベトナム語",
+  "langNameAr": "アラビア語",
+  "translateOutgoing": "送信前に相手の言語へ翻訳",
+  "translateOutgoingTip": "オンにすると送信時に相手の言語へ翻訳してから送信します。相手が読める言語か確認してください",
+  "translateInput": "入力を翻訳",
+  "translateOutPreview": "送信内容：{text}",
+  "translateOutPreviewHint": "{lang} に翻訳済み · 送信でこの内容を発信します",
+  "translateOutCancel": "翻訳を取消",
+  "translateOutNeedPeer": "相手の言語が不明です。会話の翻訳設定で指定してください",
+  "translateSentAs": "相手の言語で送信：{text}",
+  "translateTooLongAfter": "訳文が長さ上限（{n} 文字）を超えたため送信しません",
+  "dateToday": "今日",
+  "dateYesterday": "昨日",
+  "dateDividerFull": "{y}年{m}月{d}日 {w}",
+  "dateWeekday": "{d, select, 1 {月} 2 {火} 3 {水} 4 {木} 5 {金} 6 {土} 7 {日} other {—}}",
+  "translate": "翻訳",
+  "translateText": "テキストを翻訳",
+  "translateSettings": "翻訳設定",
+  "translateSettingsSubtitle": "翻訳プロバイダ、言語、自動翻訳",
+  "translateProvider": "翻訳プロバイダ",
+  "translateProviderGoogle": "Google 翻訳",
+  "translateProviderBaidu": "Baidu 翻訳",
+  "translateProviderCustom": "カスタム",
+  "translateGoogleKey": "Google API キー",
+  "translateGoogleKeyTip": "Google Cloud Translation v2 の API キー。Google Cloud コンソールで取得してください",
+  "translateBaiduAppId": "Baidu App ID",
+  "translateBaiduKey": "Baidu シークレットキー",
+  "translateBaiduTip": "Baidu 翻訳オープンプラットフォームで「汎用テキスト翻訳」を申請してください。キーは端末内のみに保存されます",
+  "translateCustomUrl": "エンドポイント URL",
+  "translateCustomMethod": "HTTP メソッド",
+  "translateCustomHeaders": "ヘッダー (JSON)",
+  "translateCustomBody": "ボディテンプレート",
+  "translateCustomBodyTip": "使用可能なプレースホルダ：{text} 原文、{from} 元の言語、{to} 翻訳先の言語。GET の場合は無視されます",
+  "translateCustomResultPath": "結果の JSON パス",
+  "translateCustomResultPathTip": "ドット区切りのパス、配列は番号。例 data.translations.0.translatedText",
+  "translateTest": "翻訳をテスト",
+  "translateTestOk": "プロバイダは利用可能：{text}",
+  "translateNeedConfig": "先に翻訳プロバイダを設定してください",
+  "translateFailed": "翻訳に失敗：{e}",
+  "translateTargetLang": "翻訳先",
+  "translateSourceLang": "原文の言語",
+  "translateAuto": "受信メッセージを自動翻訳",
+  "translateAutoTip": "この会話のみに適用されます。受信メッセージだけを翻訳します",
+  "translateShowOriginal": "原文を表示",
+  "translateShowTranslation": "訳文を表示",
+  "translateRetry": "再翻訳",
+  "translateTranslating": "翻訳中…",
+  "translateCopyOriginal": "原文をコピー",
+  "translateCopyResult": "訳文をコピー",
+  "translateLangAuto": "自動検出",
+  "translateSameLang": "訳文が原文と同じです · 翻訳不要か、プロバイダが翻訳できなかった可能性があります",
+  "translateNotNeeded": "翻訳の必要がない内容です（数字 / 記号 / コールサイン）",
+  "translateBubbleCount": "{n} 件を翻訳",
+  "translatePrivacyNote": "翻訳はメッセージ本文を選択した第三者のサービスへ送信します。プライバシーはご自身でご判断ください",
+  "@connTncConnected": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@connTncPositionSent": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@connRetryTnc": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@connRetryTncDetail": {
+    "placeholders": {
+      "e": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@connTncLinkLost": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@translateCustomBodyTip": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateFreeFailed": {
+    "placeholders": {
+      "e": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateAutoAllFailed": {
+    "placeholders": {
+      "e": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateOutPreview": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateOutPreviewHint": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateSentAs": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateTooLongAfter": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@translateTestOk": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateFailed": {
+    "placeholders": {
+      "e": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateBubbleCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@dateDividerFull": {
+    "placeholders": {
+      "y": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      },
+      "d": {
+        "type": "int"
+      },
+      "w": {
+        "type": "String"
+      }
+    }
+  },
+  "@dateWeekday": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "notifTncConnected": "TNC 接続済み",
+  "notifTncDisconnected": "TNC 未接続",
+  "dataSourceTitle": "データソース",
+  "dataSourceSubtitle": "パケットの取得元",
+  "dataSourceAprsIs": "APRS-IS",
+  "dataSourceAprsIsDesc": "インターネット経由で世界の APRS 網に接続",
+  "dataSourceTnc": "TNC",
+  "dataSourceTncDesc": "Bluetooth／シリアルの TNC 経由で無線機から直接送受信",
+  "dataSourceSwitchHint": "データソースを切り替えると現在の接続は切断されます",
+  "honorResetRow": "既読の名誉を消去",
+  "honorResetTitle": "既読の名誉を消去しますか？",
+  "honorResetConfirm": "「既読」の記録を消去します。次回起動時に、現在持っている名誉がすべて再表示されます。",
+  "honorResetButton": "消去",
+  "honorResetDone": "既読の名誉を消去しました",
+  "heatLevel": "ヒートマップの強さ",
+  "heatLevelLow": "弱",
+  "heatLevelMid": "中",
+  "heatLevelHigh": "強",
+  "mapLabelsAlways": "地図ラベルを常に表示",
+  "mapRecent": "最近のみ",
+  "mapLabelsAlwaysDesc": "台局数やズームに関係なく、すべての局のコールサインラベルを地図に表示します。",
+  "startFromFavorites": "お気に入りの局から始める",
+  "boxConnectAction": "ボックスに接続",
+  "boxLinkUnsupported": "このプラットフォームはボックス接続に対応していません（Bluetooth または USB シリアルが必要）",
+  "boxNoDevicePaired": "デバイスが見つかりません。先にシステムの Bluetooth 設定でボックスをペアリングするか、USB シリアルケーブル（OTG）を接続してください",
+  "dataNoticeTitle": "データとネットワークの告知",
+  "dataNoticeBody": "サードパーティの APRS サーバーに接続するかどうかは、ご自身の判断です。本ソフトはサーバーアドレスの提供・運営・推奨を一切行いません。\n\n接続すると、コールサイン・位置・メッセージなどが当該サーバーと APRS-IS 網を通じて送信され、第三者が受信・保存・公開アーカイブする可能性があります。APRS は平文です。国家機密・営業秘密・個人情報・機微な位置情報を送らないでください。\n\n接続するサーバーとご自身の利用が法令に適合していることをご自身で確認し、国外移転・個人情報の処理・無線管理などに伴う責任を負っていただきます。当方はいかなるサーバーも運営しておらず、第三者サーバーとの提携・代理関係もありません。\n\n「同意して接続」を押すと、上記を読み・理解し・受け入れたものとみなします（利用規約 2.4／2.5／4.8 参照）。",
+  "dataNoticeAccept": "同意して接続",
+  "dataNoticeDecline": "今はしない",
+  "blTitle": "この端末は利用を制限されています",
+  "agentAuthTitle": "エージェントには認可が必要です",
+  "agentAuthBody": "エージェントは一般ユーザーには公開されていません。承諾書をダウンロードして記入し、下記のメールアドレスへ送信してください。承認されると、あなたのコールサインが認可リストに追加され、アプリが公式サイトから取得します。",
+  "agentAuthCallLabel": "この端末のコールサイン",
+  "agentAuthStep1Title": "承諾書をダウンロード",
+  "agentAuthStep1Desc": "下の「承諾書をダウンロード」をタップすると、ブラウザで承諾書全文が開きます。",
+  "agentAuthStep2Title": "記入して送信",
+  "agentAuthStep2Desc": "承諾書に記入のうえ、次の宛先へ送信してください：",
+  "agentAuthStep3Title": "審査後に再確認",
+  "agentAuthStep3Desc": "承認後「再確認」をタップすると有効になります。リストはブロックリストと同じ仕組みで、公式サイトから取得します。",
+  "agentAuthDownload": "承諾書をダウンロード",
+  "agentAuthEmail": "メールで送信",
+  "agentAuthMailTo": "申請先：",
+  "agentAuthMailSubject": "エージェント認可申請",
+  "agentAuthMailBody": "こんにちは。APRSLocus のエージェント機能の利用を申請します。承諾書の内容を正確に記入し、遵守することを約束します。私のコールサインは次のとおりです：",
+  "agentAuthRecheck": "認可を再確認",
+  "agentAuthChecking": "確認中…",
+  "agentAuthBack": "今はしない",
+  "agentAuthGranted": "認可を確認しました。エージェントを有効にしました",
+  "agentAuthStillPending": "まだ認可を確認できません。審査中かもしれません",
+  "agentAuthHint": "エージェント機能の利用には認可が必要です。このコールサインは認可リストにありません。",
+  "blBody": "利用規約 8.2 に基づき、規約に違反する方の利用を制限・停止・終了できるものとします。この端末（コールサインまたはインストール識別子）は制限リストに含まれているため、本ソフトは利用できません。",
+  "blReason": "理由",
+  "blMatched": "一致した項目",
+  "blId": "インストール識別子",
+  "blContact": "誤りだと思われる場合は、GitHub リポジトリで Issue を作成し、上のインストール識別子を添えてください。照合できるのはそれだけです。",
+  "blRetry": "再確認",
+  "blChecking": "確認中…",
+  "donateNotice": "ご支援は完全に任意です：機能・優先サポート・サービスを約束するものではなく、返金もできません。未成年の方は保護者の同意を得てからお願いします。",
+  "boxDeviceTitle": "APRSlocusBOX",
+  "boxDeviceDesc": "小箱：接続してスマホから設定変更・位置供給・ビーコン送信",
+  "boxBindTitle": "箱の接続",
+  "boxModeTip": "箱のリンクモードを bt か both にしないと Bluetooth は使えません。wifi モードでは USB シリアルで接続してください。link と bt は箱の再起動で反映されます。",
+  "boxBtLinkWarn": "箱は link = wifi です：Bluetooth 管理は使えません。bt/both に変えて再起動するか、USB シリアルを使ってください。",
+  "boxBaud": "シリアル速度（USB / デスクトップ）",
+  "boxStatTitle": "箱の状態",
+  "boxStatLinkMode": "リンクモード",
+  "boxStatBeacon": "自動ビーコン",
+  "boxStatHost": "APRS-IS サーバー",
+  "boxStatGps": "GPS ボーレート",
+  "boxStatEvents": "イベント数",
+  "boxLastEvent": "最新イベント",
+  "boxNoEventYet": "イベントはまだありません",
+  "boxCfgTitle": "箱の設定",
+  "boxCfgSubtitle": "キー名は箱のドキュメントと同じです。項目をタップして変更します",
+  "boxCfgRead": "設定を読み込む",
+  "boxCfgEmpty": "設定はまだ読めていません — 接続してから読み込んでください",
+  "boxCfgRebootHint": "link と bt は起動時設定です：箱の再起動で反映されます",
+  "boxCfgSent": "箱へ送信しました",
+  "boxCfgEditTitle": "設定を変更",
+  "boxCfgEditHint": "CFG キー=値を送信します。空欄は値を消去します",
+  "boxCfgMasked": "パスワードは表示されません：空欄なら変更なし、新しい値だけ書き込まれます",
+  "boxCfgNoChange": "変更なし（パスワードは非表示）",
+  "boxFeedTitle": "位置を箱へ供給",
+  "boxFeedSubtitle": "箱に GPS がないときに使います。供給した位置は 60 秒有効です",
+  "boxFeedAuto": "自動で位置を供給（30 秒ごと）",
+  "boxFeedSend": "現在位置を送信",
+  "boxFeedStop": "供給を停止",
+  "boxFeedNoFix": "スマホ側にまだ位置がありません — 先にホームで測位してください",
+  "boxActTitle": "箱の操作",
+  "boxActBeacon": "今すぐビーコン",
+  "boxActStatus": "ステータス",
+  "boxActNet": "APRS-IS 再接続",
+  "boxActClear": "局リストを消去",
+  "boxActTest": "書式セルフテスト",
+  "boxActReboot": "箱を再起動",
+  "boxPushTitle": "スマホの状態を箱へ",
+  "boxPushStatus": "リアルタイム状態を送る（心拍 / 速度 / カウントダウン / 距離 / 近くの局）",
+  "boxPushHint": "箱の PHONE ページに表示します。箱の画面に描くだけで電波は出しません。位置の供給とは別物です。",
+  "boxPassHint": "箱の APRS-IS passcode が -1（**受信のみ**）です：送信するには下の `pass` を自分の passcode に変えてください（**SSID 無しの基本コールサイン**のものです）",
+  "boxEvtTitle": "箱のイベント",
+  "dataSourcePkwdwpl": "ウェイポイント（Kenwood / Yaesu）",
+  "dataSourcePkwdwplDesc": "Bluetooth/シリアルで無線機が出力する航点文（Kenwood $PKWDWPL / Yaesu $GPWPL）を読み取ります（受信のみ）",
+  "dataSourcePkwdwplHint": "ウェイポイント は**受信専用**リンクです。局を受信しますが送信には使われません（送信は APRS-IS / TNC / オーディオを使用）",
+  "connConnectingPkwdwpl": "ウェイポイント に接続中（{arg}）…",
+  "connPkwdwplConnected": "ウェイポイント 接続済み · {arg}",
+  "pkwdwplDeviceTitle": "ウェイポイント デバイス",
+  "pkwdwplDeviceDesc": "無線機のポートを登録し、航点の受信状態を確認します",
+  "k10DeviceTitle": "Quansheng UV-K10 Pro",
+  "k10DeviceDesc": "UV-K10 Pro：Bluetooth 受信、USB / Bluetooth 設定",
+  "k10WaitingDesc": "有効 · 無線機の接続待ち",
+  "k10Unsupported": "Android の Bluetooth と Android、Linux、Windows の USB 設定に対応します",
+  "k10BindTitle": "無線機の接続",
+  "k10BindSubtitle": "無線機のメニューで APRS と Bluetooth をオンにしてから、スキャンしてデバイスを選択してください",
+  "k10Hint": "接続すると、無線機が受信した APRS 局が地図に自動表示されます。データが来ない場合は、現在のチャンネルに APRS 通信があるか確認し、下のログで生フレームを確認してください。",
+  "k10StatTitle": "受信統計",
+  "k10Frames": "受信フレーム",
+  "k10LastRx": "最終受信",
+  "k10RxBytes": "受信バイト",
+  "k10LastFrame": "最後のフレーム",
+  "k10NoFrame": "APRS フレームはまだありません",
+  "k10LogEmpty": "K10 ログはまだありません",
+  "k10AprsSettings": "無線機の APRS 設定",
+  "k10AprsModeHint": "無線機のホーム画面で MENU、下、2 の順に押して Bluetooth 書き込みモードを開きます。接続時に無線機の時計が同期されます。",
+  "k10AprsConnect": "先にデバイス画面で無線機を接続してください。",
+  "k10AprsRead": "無線機から読み取る",
+  "k10AprsWrite": "無線機に保存",
+  "k10AprsWorking": "無線機の前の処理が進行中です。",
+  "k10AprsCommError": "無線機から有効な応答がありません。Bluetooth 書き込み画面を開き、再度読み取ってください。",
+  "k10AprsUnsupportedFirmware": "この無線機のファームウェアまたは設定バージョンは未対応です。",
+  "k10AprsReadOnlyFirmware": "このファームウェアでは APRS 設定を読み取れます。",
+  "k10AprsProtected": "無線機に書き込みパスワードが設定されています。認証に対応した書き込みソフトを使用してください。",
+  "k10AprsEmpty": "無線機から空の APRS 設定が返されました。Bluetooth 書き込みを開き直してください。",
+  "k10AprsConflict": "無線機または設定が変わりました。再度読み取ってから編集してください。",
+  "k10AprsUncertain": "一部の変更が書き込まれた可能性があります。再度読み取って確認してください。",
+  "k10AprsInvalid": "「{field}」の入力を確認してください。",
+  "k10AprsSaved": "保存して読み戻しを確認しました。無線機の EXIT でホーム画面に戻ると設定が反映されます。",
+  "k10AprsWriteAndReboot": "保存して再起動",
+  "k10AprsRebootHint": "保存内容を確認した後、アプリは無線機に再起動を要求し、現在の接続を切断します。スマートフォンの位置を使う場合は、再接続後に位置情報を同期してください。",
+  "k10AprsRebootSent": "保存内容を確認し、再起動コマンドを送信しました。無線機がホーム画面に戻るまでお待ちください。",
+  "k10AprsRebootUnconfirmed": "設定は保存されました。再起動コマンドの送信を確認できなかったため、無線機を手動で再起動して設定を反映してください。",
+  "k10UsbHint": "USB データケーブルを接続し、無線機を USB プログラミングモードにします。USB で設定を読み書きできます。APRS のリアルタイム受信には Bluetooth を使用します。",
+  "k10HistoryTitle": "無線機の APRS 履歴",
+  "k10HistoryInbox": "受信箱",
+  "k10HistoryOutbox": "送信箱",
+  "k10HistoryReports": "ビーコンとレポート",
+  "k10HistoryAuto": "接続時に履歴を取得",
+  "k10HistoryMinutes": "直近15分",
+  "k10HistoryHours": "直近{hours}時間",
+  "k10HistoryEmpty": "ローカル履歴はまだありません。",
+  "k10HistoryNoTime": "無線機の時刻は不明",
+  "k10HistoryLocal": "選択した分類を手動で読み込みます。履歴はこの端末に保存されます。",
+  "k10HistoryFirmware": "履歴の読み込みは純正ファームウェア 8.01.49 で確認済みです。",
+  "k10HistoryFailed": "履歴を読み込めないか、保存できませんでした。無線機の書き込みモードを確認してから再試行してください。",
+  "k10ChannelAprs": "メモリーチャンネルの APRS 設定",
+  "k10ChannelNumber": "メモリーチャンネル番号（1–999）",
+  "k10ChannelRx": "このチャンネルで APRS を受信",
+  "k10ChannelPtt": "PTT ビーコン（BOT 押下 / EOT 解放）",
+  "k10ChannelTxPreset": "APRS 送信プリセット",
+  "k10ChannelCurrent": "現在のチャンネル",
+  "k10AprsFinishDraft": "一度に編集できる設定は一つのグループです。現在の変更を保存するか、元の値に戻してください。",
+  "k10ChannelEmpty": "このメモリーチャンネルは空です。無線機に登録済みのチャンネル番号を入力してください。",
+  "k10UsbLineCodingFailed": "K10 Pro の USB シリアルポートを設定できませんでした。無線機を USB プログラミングモードにして再接続してください。",
+  "k10AprsBeacon": "ビーコン設定",
+  "k10AprsFormat": "ビーコン形式",
+  "k10AprsSource": "ビーコンの位置情報源",
+  "k10AprsNormalFormat": "標準 APRS",
+  "k10AprsRadioGps": "無線機の GPS",
+  "k10AprsFixed": "ビーコンの固定位置",
+  "k10AprsPositionFieldsHint": "以下の座標と高度は無線機に保存された固定ビーコン設定であり、無線機 GPS の現在値ではありません。無線機 GPS やスマートフォン位置を選択しても、この欄は自動更新されません。空欄は未設定または無効です。",
+  "k10AprsAppPosition": "APP の現在の有効位置",
+  "k10AprsFillFixedPosition": "APP の現在位置を固定ビーコンに入力",
+  "k10AprsFillFixedHint": "下書きに入力するだけで、位置ソースの変更、送信、保存はしません。固定位置を使う場合は固定ビーコン位置を選んで保存してください。スマートフォン位置はソースを保存した後に同期します。",
+  "k10AprsPhone": "スマートフォンの位置",
+  "k10AprsPhoneHint": "先に位置情報源をスマートフォンに設定して保存し、APRSLocus の現在位置を同期します。無線機を再起動したら再同期してください。",
+  "k10AprsSyncPosition": "現在位置を同期",
+  "k10AprsPositionSynced": "現在位置を無線機に同期しました。",
+  "k10AprsNoFix": "APRSLocus に有効な位置情報がありません。",
+  "k10AprsGap": "ビーコンの最短間隔",
+  "k10AprsInterval": "定期ビーコンの間隔",
+  "k10AprsIntervalHint": "0–7200 秒、0 で定期ビーコンをオフ",
+  "k10AprsSymbol": "無線機のシンボル番号",
+  "k10AprsSidetone": "送信モニター音",
+  "k10AprsDestinationSsid": "宛先 SSID",
+  "k10AprsComment": "ビーコンのコメント",
+  "k10AprsMessageId": "メッセージ番号",
+  "k10AprsAutoReply": "自動応答",
+  "k10AprsReplyDelay": "自動応答の遅延",
+  "k10AprsReplyText": "自動応答の本文",
+  "k10AprsFilter": "無線機の受信フィルター",
+  "k10AprsPresets": "APRS プリセットと送信設定",
+  "k10AprsPreset": "プリセット周波数",
+  "k10AprsBandwidth": "プリセット帯域幅",
+  "k10AprsPower": "プリセット出力",
+  "k10AprsLow": "低出力",
+  "k10AprsHigh": "高出力",
+  "k10AprsPreamble": "送信プリアンブル",
+  "k10AprsTone": "送信トーンタイプ",
+  "k10AprsToneValue": "送信トーン値",
+  "k10AprsOff": "オフ",
+  "k10AprsItem": "項目",
+  "k10TxTitle": "Bluetooth APRS 送信",
+  "k10TxAuto": "ビーコンを自動送信",
+  "k10TxHint": "ビーコンはスマートフォンの現在位置を使用します。自動送信はアプリの間隔設定に従い、最低 30 秒間隔で、Bluetooth 切断時に停止します。無線機の送信周波数を事前に確認してください。",
+  "k10TxNativeTimer": "重複送信を防ぐため、スマートフォンから自動送信する前に無線機の定時ビーコン間隔を 0 に設定して保存してください。",
+  "k10TxInvalid": "コールサイン、位置、パケット長を確認してください。メッセージには左波括弧を除く印字可能な ASCII 文字を 67 文字まで使用できます。",
+  "k10TxAccepted": "無線機が送信要求を受け付けました。無線での受信は確認されていません。",
+  "k10TxRejected": "無線機が送信を拒否しました。送信チャンネル、電池残量、設定を確認してください。",
+  "k10TxUncertain": "送信を確認できなかったため、再試行しません。無線機を確認して Bluetooth を再接続してください。",
+  "k10TxCancelled": "送信を取り消しました。",
+  "pkwdwplBindTitle": "デバイス登録と状態",
+  "pkwdwplBindSubtitle": "航点文（$PKWDWPL / $GPWPL）を出力するシリアル / Bluetooth ポートを選択します",
+  "pkwdwplRxOnly": "受信のみ",
+  "pkwdwplReadOnly": "受信専用 · 本機は一切送信しません",
+  "deviceConflictTitle": "2 つのリンクが同じデバイスに割り当てられています",
+  "deviceConflictDesc": "TNC と ウェイポイント が同じデバイスを指すと、受信データが 2 つのリンクで分け合われます（送信はできるのに受信できない状態）。どちらかを別のデバイスに変更してください。TNC が優先され、ウェイポイント は接続を拒否します。",
+  "deviceInUseByTnc": "TNC が使用中 — 重複して割り当てられません",
+  "deviceInUseByPkwdwpl": "ウェイポイント が使用中 — 重複して割り当てられません",
+  "rxOnlyBanner": "{arg} 接続済み · 受信のみ（送信元が未接続）",
+  "@rxOnlyBanner": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "pkwdwplTip": "無線機のメニューで PC / GPS ポートの出力形式を \"$PKWDWPL\"（Kenwood）または \"$GPWPL\"（Yaesu、通常 4800 8N1）に設定してください。このリンクは受信専用で、一切送信しません。",
+  "pkwdwplStrictChecksum": "厳格なチェックサム（不一致は破棄）",
+  "pkwdwplStrictChecksumTip": "既定ではオフ。不一致は破棄せず記録とログのみ行います。ローカル接続での不一致はファームウェアの書式差であることが多く、すべて破棄すると画面が空になり、かえって原因を追いにくくなります。",
+  "pkwdwplErrReadOnly": "受信専用リンクのため送信できません",
+  "pkwdwplStatTitle": "航点の受信",
+  "pkwdwplStats": "航点を {rx} 件受信",
+  "pkwdwplStatRejected": "破棄/無効な文",
+  "pkwdwplStatMismatch": "チェックサム不一致",
+  "pkwdwplStatIgnored": "その他の NMEA 文（無視）",
+  "pkwdwplLogEmpty": "ウェイポイント のログはまだありません",
+  "@connConnectingPkwdwpl": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@connPkwdwplConnected": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@pkwdwplStats": {
+    "placeholders": {
+      "rx": {
+        "type": "String"
+      }
+    }
+  },
+  "tncBindTitle": "Bluetooth TNC",
+  "tncBindSubtitle": "無線機側の TNC を登録して接続します",
+  "tncFraming": "リンクフレーム形式",
+  "tncFramingKiss": "標準 KISS",
+  "tncFramingAx25": "AX.25 HDLC 生フレーム",
+  "tncFramingUvK10": "Quansheng K10 Pro（BLE 受信）",
+  "tncFramingUvK10Tip": "Quansheng UV-K10 Pro の BLE データは AB CD … DC BA の独自フレームで、KISS ではありません。現在は APRS データの受信のみに対応し、送信は行いません。名前に K10 を含むデバイスを登録すると自動で切り替わります。",
+  "tncFramingTip": "八重洲の DATA/PACKET など 0x7E の生フレームを出力する場合は AX.25 を選択。KISS パラメータは送信されません。",
+  "tncFramingRawHint": "生フレームモード：送信タイミングは無線機側で制御されます。KISS パラメータと RETURN は無効です。",
+  "tncFramingChanged": "フレーム形式を変更しました。再接続で反映されます",
+  "tncInitRawTip": "生フレームモードでは通常、初期化文字列は不要です。無線機を DATA/PACKET モードへ切り替える必要がある場合のみ入力してください。",
+  "tncBoundDevice": "登録済みデバイス",
+  "tncNotBound": "未登録",
+  "tncScanPaired": "デバイスをスキャン（Bluetooth ペアリング済み + USB シリアル）",
+  "tncNoPaired": "デバイスが見つかりません — システムの Bluetooth 設定で TNC をペアリングするか、USB シリアルケーブル（OTG）を接続してください",
+  "tncUnbind": "登録解除",
+  "tncConnectAction": "TNC に接続",
+  "tncRestart": "リンクを再起動",
+  "tncSupportedNo": "このプラットフォームは TNC リンクに未対応です",
+  "tncNeedPermission": "Bluetooth 機器のスキャンには Bluetooth 権限が必要です（USB シリアルのみの場合は不要。ケーブル接続時にシステムが別途確認します）",
+  "tncOpenFailedHint": "デバイスを開けません。Windows の COM ポートは占有型です。他のソフトが使用していないか確認してください",
+  "tncStats": "受信 {rx} フレーム · 送信 {tx} フレーム",
+  "tncLog": "リンクログ",
+  "tncLogEmpty": "ログはまだありません",
+  "kissParamsTitle": "KISS パラメータ",
+  "kissParamsSubtitle": "TNC に直接送るリンク層パラメータ",
+  "kissTxDelay": "送信遅延 (ms)",
+  "kissTxDelayTip": "KISS TXDELAY（10ms 単位）。データ送出前に PTT が立ち上がるまでの待ち時間",
+  "kissTxTail": "送信テール (ms)",
+  "kissTxTailTip": "KISS TXTAIL（10ms 単位）。無線機によっては末尾の保持が必要",
+  "kissPersistence": "パーシステンス P",
+  "kissPersistenceTip": "KISS PERSISTENCE（0〜255）。小さいほど譲り合い、共有チャネルの衝突を減らせます",
+  "kissSlotTime": "スロットタイム (ms)",
+  "kissSlotTimeTip": "KISS SLOTTIME（10ms 単位）。パーシステンスと共にチャネルアクセスを調整します",
+  "kissFullDuplex": "全二重",
+  "kissFullDuplexTip": "KISS FULLDUPLEX。通常の無線機では必ずオフ（同時送受信は干渉します）",
+  "kissChannel": "チャネル / KISS ポート",
+  "kissChannelTip": "マルチチャネル TNC のみ複数ポート。単一チャネルの無線機は 0 のまま",
+  "kissMaxFrame": "最大フレーム長 (バイト)",
+  "kissMaxFrameTip": "これを超えるパケットは送信しません（1200bd で AX.25 フレームは約 330 バイト）",
+  "kissHardwareCmd": "ベンダーコマンド",
+  "kissHardwareVal": "値",
+  "kissHardwareTip": "KISS SETHARDWARE (0x06)。ベンダー固有。-1 で送信しません",
+  "kissApplyParams": "パラメータを送信",
+  "kissParamsSent": "KISS パラメータを送信しました",
+  "kissBackToCommand": "TNC コマンドモードへ戻る",
+  "kissBackToCommandTip": "RETURN (0x0F) を送ります。多くの KISS TNC は転送を停止し、リンク再起動が必要です",
+  "rfToCall": "ToCall（宛先コールサイン）",
+  "rfToCallTip": "外部ハードウェア/無線パケットのヘッダーに入る宛先コールサイン。既定は APALOC。TNC/無線機の指定（APRS、APDW15 など）に合わせてください。APRS-IS は APALOC,TCPIP* のままです。",
+  "kissRfPath": "RF デジピータパス",
+  "kissRfPathTip": "オンエアで使うデジピータ（例 WIDE1-1,WIDE2-1）。空欄なら指定しません",
+  "kissRfBeacon": "RF ビーコンを許可",
+  "kissRfBeaconTip": "オンにすると位置を定期的に送信します。送信はご自身の免許とコールサインで行ってください",
+  "kissAutoAck": "自動 ACK",
+  "kissAutoAckTip": "オフにすると受信メッセージに ACK を返さず、チャネルの占有を減らせます",
+  "kissAutoReconnect": "切断後に自動再接続",
+  "kissNeedConnected": "先に TNC に接続してください",
+  "tncSwitchOn": "オン",
+  "tncSwitchOff": "オフ",
+  "connTncSourceHint": "TNC モードではサーバーとフィルタを使わないため、該当設定は無効です",
+  "connectTncBar": "「接続」で TNC リンクを開きます",
+  "connectingToTnc": "TNC に接続中 · {name}",
+  "tncMsgTitle": "RF（TNC）モード",
+  "tncMsgDesc": "RF チャネルは共有資源のため、メッセージ機能は制限されます",
+  "tncGroupDisabled": "RF モードではグループ配信は利用できません",
+  "tncMsgLimitHint": "1 通あたり {n} 文字（APRS 仕様）",
+  "tncMsgTooLong": "RF モードの 1 通あたりの文字数上限を超えています",
+  "@tncStats": {
+    "placeholders": {
+      "rx": {
+        "type": "String"
+      },
+      "tx": {
+        "type": "String"
+      }
+    }
+  },
+  "@connectingToTnc": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@tncMsgLimitHint": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "licenseSection": "ライセンス",
+  "licenseName": "GNU GPL v3",
+  "licenseStatement": "本ソフトウェアは GNU GPL v3 に基づいて公開されています。ライセンス条項を守る限り、実行・調査・改変・再配布が可能です。改変・再配布の際は GPL v3 の該当義務を守る必要があります。本ソフトウェアはいかなる保証も伴いません。",
+  "licenseText": "ライセンスを表示",
+  "oobeAgreeTitle": "利用規約とライセンス",
+  "oobeAgreeBody": "APRSlocus へようこそ！ご利用前に以下の条項をお読みいただき、同意してください。APRS データは公開情報です。送信した時点で、世界中の APRS ネットワークに受信・保存・転送される可能性があります。",
+  "oobeAgreeCheck": "「利用規約」および GPL-3.0 ライセンスを読み、同意します",
+  "oobeAgreeNeed": "先に「利用規約」をお読みいただき、同意にチェックを入れてください",
+  "oobeDeclineExit": "同意せず終了",
+  "userAgreement": "利用規約",
+  "beaconWarnTitle": "ビーコン間隔が短すぎます",
+  "beaconWarnBody": "APRS-IS では移動局のビーコン間隔を 60 秒以上にすることが推奨されています。短すぎる送信は濫用と見なされ、サーバーから切断される場合があります。この間隔のまま使用しますか？",
+  "beaconWarnKeep": "このまま使用",
+  "beaconWarnFix": "60 秒に戻す",
+  "features": "機能",
+  "openSource": "オープンソース謝辞",
+  "feedback": "フィードバック",
+  "feedbackEntryDesc": "リポジトリで Issue",
+  "openLinkFailed": "リンクを開けませんでした",
+  "officialWebsite": "公式サイト",
+  "projectRepo": "リポジトリ",
+  "testMembers": "テストメンバー",
+  "aiSupport": "AI 計算リソース提供",
+  "copyAppInfo": "アプリ情報をコピー",
+  "appInfoCopied": "アプリ情報をコピーしました",
+  "shareApp": "APRSlocus を共有",
+  "shareToSystem": "システムへ共有",
+  "shareToSystemDesc": "WeChat / QQ / SMS など",
+  "copyShareText": "共有テキストをコピー",
+  "openDownload": "ダウンロードページを開く",
+  "shareTextCopied": "共有テキストをコピーしました。友達に貼り付けて送信できます",
+  "shareText": "APRSlocus — アマチュア無線 APRS 追跡・地図アプリ 📡\nリアルタイムな局の追跡、メッセージの送受信、ビーコン送信。Android / Windows に対応。\n公式サイト：https://aprslocus.theez.top/\nダウンロード：https://github.com/dariondong/APRSLocus/releases",
+  "enterCallsign": "コールサインを入力してください",
+  "enterValidCall": "有効なコールサインを入力してください",
+  "stationSettings2": "無線局設定",
+  "beaconSettings": "位置ビーコン送信",
+  "displaySettings2": "表示設定",
+  "chatSettings2": "チャット設定",
+  "dataSettings2": "データ設定",
+  "advancedSettings2": "詳細設定",
+  "connectionSettings2": "サーバー",
+  "myCallsign": "マイコールサイン",
+  "beaconEnabled": "自動送信",
+  "smartBeacon": "スマートビーコン（速度別）",
+  "packetConsole": "パケットコンソール",
+  "rawMode": "生データ",
+  "parsedMode": "解析済み",
+  "position": "位置",
+  "statusType": "状態",
+  "objectType": "オブジェクト",
+  "packetStats": "受信 {rx} · 送信 {tx} · {ppm}/分",
+  "searchPacket": "コールサイン・宛先・生データを検索…",
+  "noMatchingPackets": "一致するパケットがありません",
+  "inject": "注入",
+  "manualInject": "APRS パケットを手動注入",
+  "injected": "パケットを注入しました",
+  "clearedPackets": "パケットを消去しました",
+  "clearPackets": "パケットを消去",
+  "noPositionInfo": "{call} の位置情報がありません（パケットに位置が含まれていません）",
+  "copiedPacket": "パケットをコピーしました",
+  "mapPickMode": "地図で位置を選択",
+  "mapPickDesc": "地図をタップして位置を設定",
+  "foundStations": "「{q}」に一致する局が {count} 件",
+  "tapMapHint": "地図をタップで局表示 · ピンチでズーム",
+  "myLocationPanel": "自分の位置 · {call}",
+  "speedLabel": "速度",
+  "courseLabel": "コース",
+  "telemetryTitle": "速度 / 高度の推移",
+  "range10m": "10 分",
+  "range30m": "30 分",
+  "range1h": "1 時間",
+  "range3h": "3 時間",
+  "rangeAll": "すべて",
+  "beaconIntervalLabel": "送信間隔",
+  "beaconsSentLabel": "送信済み",
+  "nextBeaconLabel": "次回送信",
+  "positionBeacon": "位置ビーコン · グリッド {grid}",
+  "manualBeacon": "今すぐ送信",
+  "mapPickNow": "地図で選択",
+  "pickedCoord": "地図で位置を設定 · {lat}, {lng} · グリッド {grid}",
+  "onlineCount": "{count} オンライン",
+  "movingCount": "{count} 移動",
+  "stationCount": "{count} 局",
+  "locateMe": "現在地",
+  "layerFilter": "レイヤー",
+  "showAll": "すべて表示",
+  "otherType": "その他",
+  "zoomLevel": "ズーム {z}",
+  "datumGcj": "GCJ-02",
+  "datumWgs": "WGS-84",
+  "distKm": "{d} km",
+  "noStationInView": "この地域に局がありません · タップで全表示",
+  "noStationHelp": "この地域に局がありません · タップでヘルプ",
+  "mapHelpTitle": "地図のヘルプ",
+  "mapHelpIntro": "現在の表示範囲に局がありません。考えられる原因：APRS-IS に未接続、受信範囲が狭い、近くに活動中の局がない。",
+  "mapHelpMove": "移動 / ズーム：1 本指でドラッグ、ピンチまたはホイールでズーム",
+  "mapHelpStation": "局の表示：マーカーをタップで選択・中央寄せ、ダブルタップで詳細",
+  "mapHelpLayer": "レイヤーと地図：右上のボタンで局の種類を絞り込み、地図スタイルを切り替え",
+  "mapHelpLocate": "現在地：右下の「現在地」をタップすると自分の位置に戻ります",
+  "mapHelpSearch": "検索：上部の検索欄にコールサインを入力すると、その局へ素早く移動できます",
+  "allChangelog": "すべての更新履歴",
+  "tapToView": "ビーコンをダブルタップで詳細",
+  "beaconNow": "今すぐ送信",
+  "meLabel": "自分",
+  "mapZoomIn": "拡大",
+  "mapZoomOut": "縮小",
+  "mapHome": "中心に戻る",
+  "mapLocate": "現在地",
+  "mapLayers": "レイヤー",
+  "featureLiveMap": "オンライン地図",
+  "featureLiveMapDesc": "GCJ-02 座標。スムーズなズームとドラッグ",
+  "featureGps": "GPS 測位",
+  "featureGpsDesc": "Android ネイティブ測位。Google サービス不要",
+  "featureBeacon": "ビーコン送信",
+  "featureBeaconDesc": "内容・頻度・シンボルをカスタマイズ可能。APRS 標準形式に対応",
+  "featureMsg": "メッセージ送受信",
+  "featureMsgDesc": "フィード＋会話ビュー。Unicode テキストと自動応答に対応",
+  "featureAutoConnect": "自動接続",
+  "featureAutoConnectDesc": "公共サーバーへ自動接続し、バックグラウンドでもオンラインを維持",
+  "featureLayerFilter": "レイヤーフィルター",
+  "featureLayerFilterDesc": "種類で絞り込み：移動・固定・デジピーター・気象・FMO",
+  "featureFmo": "FMO 局",
+  "featureFmoDesc": "FMO データを自動認識し、構造化して表示",
+  "osFlutter": "Flutter",
+  "osFlutterDesc": "Google のクロスプラットフォーム UI フレームワーク",
+  "osAmap": "AMAP",
+  "osAmapDesc": "地図タイルサービス",
+  "osAprs": "APRS-IS",
+  "osAprsDesc": "世界的な APRS データネットワーク",
+  "osHam": "アマチュア無線",
+  "osHamDesc": "APRS 愛好家の皆さんの貢献",
+  "authorName": "Darion",
+  "authorCall": "コールサイン",
+  "website": "ウェブサイト",
+  "sponsorAuthor": "作者 BG7LZQ",
+  "sponsorAuthorItems": "授業の合間を縫って本プロジェクトを開発・維持",
+  "sponsorGroup": "STUDENT HAMS",
+  "sponsorGroupItems": "グループからの資金支援に感謝します",
+  "sponsorBgp": "BG7PGW",
+  "sponsorBgpItems": "ミーシュエビンチャン（MIXUE）1 杯のご馳走に感謝 🧋",
+  "sponsorEvery": "すべての支援者の皆さま",
+  "sponsorEveryItems": "皆さまの支援のひとつひとつが力になります",
+  "donateWechat": "WeChat での支援",
+  "donateWechatDesc": "長押しで QR を保存 · タップで拡大",
+  "donateAlipay": "Alipay での支援",
+  "donateAlipayDesc": "作者に連絡して QR コードを取得してください",
+  "nonprofitNote": "本プロジェクトは非営利の学習・交流プロジェクトです。\n支援はサーバーと開発費にのみ使用します",
+  "myStation": "マイ無線局",
+  "callSsid": "コールサイン · SSID",
+  "ssid": "SSID",
+  "ssidDesc": "SSID は機器を識別するコールサインの接尾辞です（例：BG7ABC-9 の -9）",
+  "callComment": "局のメモ",
+  "callCommentHint": "ビーコン送信時に付けるメモ",
+  "callSymbol": "局のシンボル",
+  "callSymbolDesc": "シンボルは位置ビーコンと一緒に送信されます",
+  "autoReply": "自動応答",
+  "sendBeacon": "ビーコンを送信",
+  "mapTypeDesc": "「マップ 2.0（ベクター）」は端末側でベクターを描画するため通信量が少なく、拡大しても鮮明です。ラスター図源はオンラインタイルのため、画質は回線に依存します。",
+  "offlineLoading": "読み込み中…",
+  "offlineMap": "オフラインマップ",
+  "offlineMapDesc": "地図タイルを事前に保存し、ネットワークなしでも地図を表示します",
+  "offlineMapFooter": "タイルは端末内のみに保存され、送信されません。図源ごとに別々にキャッシュされます",
+  "offlineRegions": "オフラインエリア",
+  "offlineRegionsDesc": "ダウンロード済みの範囲はオフラインで地図表示できます",
+  "offlineNew": "新規エリア",
+  "offlineNoRegions": "オフラインエリアがありません",
+  "offlineNoRegionsHint": "右上の「新規エリア」からよく行く場所を保存できます",
+  "offlineCacheUsage": "タイルキャッシュ",
+  "offlineCacheUsageDesc": "地図閲覧時に自動保存。エリアを手動でダウンロードも可能",
+  "offlineClearCache": "タイルキャッシュを全消去",
+  "offlineClearCacheConfirm": "ダウンロード済みの地図タイルをすべて削除しますか？",
+  "offlineClearCacheConfirmBody": "ダウンロード済みタイルは削除されます。エリア記録は残るため、再ダウンロードが必要です。",
+  "offlineAreaHint": "現在の表示範囲がダウンロード範囲です",
+  "offlineSource": "図源",
+  "offlineName": "名前",
+  "offlineNameHint": "例：自宅周辺",
+  "offlineStartDownload": "ダウンロード開始",
+  "offlineStatusPending": "待機中",
+  "offlineStatusRunning": "ダウンロード中",
+  "offlineStatusPaused": "一時停止",
+  "offlineStatusDone": "完了",
+  "offlineStatusCanceled": "キャンセル済み",
+  "offlineStatusFailed": "失敗",
+  "offlinePause": "一時停止",
+  "offlineResume": "再開",
+  "offlineCancelDownload": "キャンセル",
+  "offlineDeleteKeepTiles": "記録のみ削除（タイルは保持）",
+  "offlineDeleteWithTiles": "記録とタイルを削除",
+  "offlineDownloadBusy": "別のダウンロードが進行中です。完了かキャンセルを待ってください",
+  "offlineCacheSwitch": "地図タイルをキャッシュ",
+  "offlineCacheSwitchDesc": "地図閲覧時にタイルを端末へ保存し、後でオフライン表示できます",
+  "offlineOnlySwitch": "オフラインタイルのみ",
+  "offlineOnlySwitchDesc": "ネットワークからタイルを読み込みません。保存済み/キャッシュのみ使用（通信量節約）",
+  "offlineCacheDisabled": "このプラットフォームではタイルキャッシュを利用できません",
+  "offlineSwitchFirst": "先に「地図タイルをキャッシュ」をオンにしてください",
+  "offlineOnlyWarn": "「オフラインタイルのみ」がオンです。地図が一部表示されない場合があります",
+  "offlineTilesDownloaded": "{n} タイルを保存済み",
+  "@offlineTilesDownloaded": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineZoomLevels": "ズーム {min}–{max}",
+  "@offlineZoomLevels": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineEstimate": "約 {tiles} タイル · 約 {size}",
+  "@offlineEstimate": {
+    "placeholders": {
+      "tiles": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineTooManyTiles": "範囲が広すぎます（約 {tiles} タイル）。範囲を狭めるか最大ズームを下げてください",
+  "@offlineTooManyTiles": {
+    "placeholders": {
+      "tiles": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineDeleteRegionConfirm": "オフラインエリア「{name}」を削除しますか？",
+  "@offlineDeleteRegionConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineDeleteTileCount": "約 {n} タイルを削除します",
+  "@offlineDeleteTileCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineDeletingTiles": "削除中 {done}/{total}",
+  "@offlineDeletingTiles": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineFailedCount": "{n} 件失敗",
+  "@offlineFailedCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineTileProgress": "{done}/{total} タイル",
+  "@offlineTileProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "msgHistory": "メッセージ履歴",
+  "statistics": "統計",
+  "clearData": "データを消去",
+  "favorites": "お気に入り / 手動",
+  "favoriteStations": "お気に入りの局",
+  "manualStations": "手動追加した局",
+  "wgs84": "WGS-84",
+  "gcj02": "GCJ-02",
+  "onlyWgs84": "WGS-84 のみ",
+  "contactList": "連絡先",
+  "contactDesc": "メッセージ・連絡先のフィルター規則",
+  "dataClearDesc": "メッセージ・パケット・局などのローカルデータを消去",
+  "advancedDesc": "ラボと開発者ツール",
+  "labDesc": "ラボ機能はテスト中で、使用感に影響する場合があります。既定では縦向きに固定され、有効にすると横向きが使えます。",
+  "systemLog": "システムログ",
+  "devDesc": "開発者向けデバッグツール",
+  "simData": "デモデータを有効化（サンプル局／パケット）",
+  "rxTx": "受信 / 送信",
+  "stationCount2": "局数",
+  "appInfo": "アプリ情報",
+  "clearMessages": "チャット履歴をすべて消去",
+  "clearPackets2": "パケットを消去",
+  "clearStations": "局リストを消去",
+  "stationListDesc": "受信した局とその軌跡（本機に保存）",
+  "clearStationsConfirm": "すべての局を消去しますか？合計 {n} 件。元に戻せません（メッセージ・ログ・パケットは影響を受けません）。",
+  "stationsCleared": "局リストを消去しました",
+  "clearCache": "キャッシュを消去",
+  "resetAll": "すべての設定をリセット",
+  "resetAllDesc": "初期状態に戻す",
+  "dataPersistence": "局データの保存",
+  "autoSaveStations": "局データを自動保存",
+  "gridFormat": "グリッド形式",
+  "coordsFormat": "座標形式",
+  "appVersion": "バージョン",
+  "appVersionDesc": "現在のアプリバージョン",
+  "stationDetail": "局の詳細",
+  "backToTop": "トップへ戻る",
+  "installApk": "APRSlocus をインストール",
+  "install": "インストール",
+  "cancelInstall": "キャンセル",
+  "openFolder": "フォルダを開く",
+  "browse": "参照",
+  "downloadUpdate": "更新をダウンロード",
+  "downloadNow": "今すぐダウンロード",
+  "downloading": "ダウンロード中",
+  "downloadProgress": "ダウンロード中 {p}%",
+  "downloadComplete": "ダウンロード完了",
+  "downloadFailed": "ダウンロード失敗",
+  "installNow": "今すぐインストール",
+  "installComplete": "インストール完了",
+  "openInstallDir": "インストール先を開く",
+  "deletePackage": "インストーラーを削除",
+  "deletePackageConfirm": "インストーラー {file} を削除しますか？",
+  "deleteAllPackages": "すべてのインストーラーを削除",
+  "deleteAllPackagesWithCount": "すべてのインストーラーを削除（{count} 件）",
+  "deleteAllPackagesConfirm": "ダウンロード済みの {count} 件のインストーラー（合計 {size}）を削除します。よろしいですか？",
+  "historyVersions": "過去のバージョン",
+  "current": "現在",
+  "newVersion": "新しいバージョン",
+  "latestVersion": "最新バージョンです",
+  "currentVersion": "APRSlocus の現在のバージョン",
+  "checking": "新しいバージョンを確認中…",
+  "checkingGitCode": "GitCode リポジトリを確認",
+  "updateFailed": "更新の確認に失敗しました",
+  "noUpdateFound": "最新バージョンです",
+  "newVersionFound": "新しいバージョンがあります",
+  "downloadAgain": "インストーラーを再ダウンロード",
+  "openDownloads": "ダウンロード先を開く",
+  "releaseNotes": "更新履歴",
+  "currentVsRepo": "インストール済み v{local} · 最新 v{remote}",
+  "installSize": "{os} インストーラーのサイズ：{size}",
+  "alreadyDownloaded": "インストーラーはダウンロード済み",
+  "downloadReady": "インストーラーをダウンロード",
+  "appInstallDir": "インストール先",
+  "runInstaller": "インストーラーを実行",
+  "downloadUpdateTip": "更新をダウンロードして自動的に開く",
+  "openDownloadFolder": "ダウンロード先を開く",
+  "groupBubble": "グループ · {name}",
+  "groupInviteTitle": "グループ招待",
+  "groupInviteFrom": "{from} さんがグループに招待しました",
+  "groupNameValue": "グループ名：{name}",
+  "groupCallsignValue": "グループのコールサイン：{call}",
+  "groupInviteAccepted": "招待を承諾し、{name} に参加しました",
+  "accept": "承認",
+  "groupInviteRejected": "{name} の招待を拒否しました",
+  "reject": "拒否",
+  "appTagline": "APRS 位置追跡",
+  "gridValue": "グリッド {grid}",
+  "packetsPerMinute": "{count}/分",
+  "demo": "デモ",
+  "nextBeaconIn": "次回送信 {time}",
+  "beaconCount": "ビーコン {count} 回",
+  "beaconSentAprsIs": "位置を送信しました · グリッド {grid} · APRS-IS へ送信済み",
+  "beaconSentDemo": "位置を送信しました · グリッド {grid} · デモ",
+  "getLocation": "位置情報を取得",
+  "disconnect": "切断",
+  "connectAprsIs": "APRS-IS に接続",
+  "packetsReceived": "受信",
+  "passcodeUnverified": "ログイン未検証",
+  "passcodeWarning": "Passcode かアカウントのパスワードが違う可能性があり、メッセージの送受信が正常に行えない場合があります",
+  "goSettings": "設定へ",
+  "connectingServer": "サーバーに接続中…",
+  "notConnectedAprsServer": "APRS-IS サーバーに未接続",
+  "connectingToServer": "{server}:{port} に接続中…",
+  "connectNearbyDesc": "接続すると、近くの局の位置情報とメッセージを受信できます",
+  "connectAction": "接続",
+  "backgroundRunTip": "バックグラウンド動作のヒント：バックグラウンドでの位置送信を維持するため、システム設定で APRSlocus のバックグラウンド動作を許可し、省電力最適化を無効にし、自動起動を許可してください。",
+  "connectedAprsIs": "APRS-IS に接続しました",
+  "reselectPoint": "選び直す",
+  "disableClustering": "クラスタリングを無効化",
+  "enableClustering": "クラスタリングを有効化",
+  "heatmap": "局のヒートマップ",
+  "heatmapHint": "地図を縮小すると局の密度ヒートマップを表示",
+  "groupTracking": "グループ追跡",
+  "groupTrackingHint": "気になるコールサインをグループにして、大きな地図で継続的に追跡できます（車列・仲間との同行）。横向きにも対応。",
+  "newTrackGroup": "追跡グループを作成",
+  "trackGroupNameHint": "グループ名（例：週末サイクリング）",
+  "editTrackGroup": "追跡グループを編集",
+  "deleteTrackGroup": "追跡グループを削除",
+  "deleteTrackGroupConfirm": "追跡グループ「{name}」を削除しますか？",
+  "pickTrackMembers": "メンバーを選択（追跡するコールサインにチェック）",
+  "saveAndTrack": "保存して追跡",
+  "trackGroupsEmptyHint": "追跡グループがまだありません。「追跡グループを作成」から追跡したいコールサインのグループを作成してください。",
+  "trackMemberSub": "{type} · {seen}",
+  "trackGroupEmpty": "グループのメンバーの位置データがまだありません（未受信または未送信）。下をタップするとメンバーを編集できます。",
+  "trackActive": "オンライン",
+  "trackWaitingPos": "位置を待機中…",
+  "offlineShort": "オフライン",
+  "stoppedShort": "停止",
+  "trackHeader": "{total} 名 · {online} オンライン · {fixed} 測位済み",
+  "groupChatShort": "チャット",
+  "groupChatTitle": "グループ · {name}",
+  "chatWithTitle": "{call} とのチャット",
+  "chatToGroupHint": "グループ全体にメッセージ…",
+  "chatToHint": "{call} に送信…",
+  "noMessagesHint": "メッセージがありません。送ってみましょう",
+  "trackModeFollow": "{call} を追跡",
+  "trackModeMe": "自分を追跡",
+  "trackModeFitAll": "全体表示を維持",
+  "fitAll": "全体表示",
+  "noStationsYet": "局データがありません。APRS-IS に接続すると選択できます。",
+  "noPackets": "パケットがありません",
+  "secondsAgo": "{count} 秒前",
+  "minutesAgo": "{count} 分前",
+  "hoursAgo": "{count} 時間前",
+  "daysAgo": "{count} 日前",
+  "copiedCoordsValue": "座標をコピーしました：{coords}",
+  "copiedGridValue": "グリッドをコピーしました：{grid}",
+  "distanceBearing": "自分から {distance}km · 方位 {bearing}°",
+  "weatherDataValue": "気象データ · {data}",
+  "symbolLabel": "シンボル",
+  "digipeaterTapHint": "デジピーターをタップするとその局の詳細を開きます",
+  "copiedFmoInfo": "FMO 情報をコピーしました",
+  "copiedAprslocusInfo": "APRSlocus 情報をコピーしました",
+  "trackPoints": "軌跡（{count} 点）",
+  "sendMessageTo": "{call} にメッセージ…",
+  "navigationUnavailable": "地図アプリがインストールされておらず、他の地図アプリも開けませんでした",
+  "stationNoData": "局 {call} のデータはまだ受信していません",
+  "software": "ソフトウェア",
+  "close": "閉じる",
+  "nameLabel": "名前",
+  "viewSponsorDetails": "作者とスポンサーの詳細を見る →",
+  "thanks": "ありがとう",
+  "usageNotice": "本ソフトウェアはアマチュア無線家の学習・交流目的のみに使用してください。\n現地の無線関連法規を遵守してください",
+  "licenseNotice": "GNU GPL v3 · Copyright © BG7LZQ",
+  "appInfoText": "APRSlocus v{version}\n作者：BG7LZQ (Darion)\nサイト：Theez.top",
+  "eggBg7lzq": "おっと、何してるの〜",
+  "eggCuriosityWorld": "好奇心を持ち続けて、世界を探検しよう。",
+  "eggBg7pgw": "本気？",
+  "eggBg7lmw": "黙ったまま…",
+  "eggBg7osl": "度胸あるね",
+  "manualCallsignHint": "コールサインを手動で入力して追加",
+  "noPacketReceived": "パケットを受信していません",
+  "feedMode": "フィード",
+  "conversationMode": "チャット",
+  "messageFeed": "メッセージフィード",
+  "messageTotal": "全 {count} 件",
+  "noMessages": "メッセージがありません",
+  "copiedClipboard": "クリップボードにコピーしました",
+  "groupShortLabel": "グループ",
+  "conversations": "チャット",
+  "noConversations": "チャットがありません",
+  "groupNotFound": "グループが存在しません",
+  "invite": "招待",
+  "manage": "管理",
+  "noGroupMessages": "グループにメッセージがありません",
+  "selectConversation": "チャットを選択して開始",
+  "newConversation": "新しいチャット",
+  "newConversationDesc": "コールサインを入力して新しいチャットを開始",
+  "callsignExample": "コールサイン（例：BG7ABC）",
+  "start": "開始",
+  "broadcastMessage": "一斉送信",
+  "noStations": "局がありません",
+  "broadcastHint": "ヒント：各メッセージは受信者ごとに個別に送信されます",
+  "broadcastSent": "{count} 人に一斉送信しました",
+  "searchCallsign": "コールサインを検索…",
+  "broadcastContentHint": "一斉送信する内容を入力…",
+  "groupNameHint": "グループ名を入力",
+  "create": "作成",
+  "groupCallsignLine": "グループのコールサイン：{call}",
+  "noMembers": "メンバーがいません",
+  "inviteMembersHint": "下の「メンバーを招待」から追加してください",
+  "remove": "削除",
+  "inviteMembers": "メンバーを招待",
+  "deleteGroup": "グループを削除",
+  "deleteGroupConfirm": "「{name}」を削除しますか？この操作は取り消せません。",
+  "deleteConversation": "チャットを削除",
+  "deleteConversationConfirm": "{call} とのチャット履歴を削除しますか？会話はリストからも削除されます。この操作は取り消せません。",
+  "clearGroupChatConfirm": "「{name}」のチャット履歴を消去しますか？この操作は取り消せません。",
+  "memberOnlineCount": "{members} 名 · {online} オンライン",
+  "leaveGroup": "グループを退出",
+  "leaveGroupConfirm": "「{name}」を退出しますか？このグループからのメッセージは届かなくなります。",
+  "leftGroup": "{name} を退出しました",
+  "leave": "退出",
+  "inviteMembersTo": "{name} にメンバーを招待",
+  "manualCallsign": "コールサインを手動入力",
+  "inviteSent": "{call} に招待を送信しました",
+  "noMoreOnlineStations": "これ以上オンラインの局はありません",
+  "invited": "招待済み",
+  "tapToInvite": "タップで招待",
+  "done": "完了",
+  "addContact": "連絡先を追加",
+  "addContactDesc": "コールサインを入力して連絡先に追加",
+  "contactAdded": "連絡先 {call} を追加しました",
+  "add": "追加",
+  "stationary": "停止",
+  "unknown": "不明",
+  "none": "なし",
+  "manual": "手動",
+  "management": "管理",
+  "debugLabel": "デバッグ",
+  "information": "情報",
+  "warning": "警告",
+  "errorLabel": "エラー",
+  "countTimes": "{count} 回",
+  "countItems": "{count} 個",
+  "countEntries": "{count} 件",
+  "aprsSymbolName": "{symbol, select, car {自動車} police {警察} person {人物} digitalRepeater {デジピーター} telephone {電話} dxCluster {DX クラスタ} hfGateway {HF ゲートウェイ} smallAircraft {小型機} mobileSatellite {移動衛星} disabled {身体障害者} snowmobile {スノーモービル} redCross {赤十字} scouts {ボーイスカウト} house {住宅} redX {赤い ×} redDot {赤い点} fire {火災} campground {キャンプ場} motorcycle {オートバイ} train {列車} fileServer {ファイルサーバー} hurricane {ハリケーン} dfTriangle {DF 三角} postOffice {郵便局} largeAircraft {大型機} weatherStation {気象観測局} satelliteDish {衛星アンテナ} ambulance {救急車} bicycle {自転車} commandPost {指揮所} fireStation {消防署} horse {乗馬} fireTruck {消防車} glider {グライダー} hospital {病院} fmoStation {FMO 局} jeep {ジープ} truck {トラック} laptop {ノートPC} micERepeater {Mic-E 中継} node {ノード} emergencyOps {緊急対策本部} dog {犬} gridSquare {グリッド} repeaterTower {中継タワー} boat {船舶} truckStop {トラックステーション} semiTrailer {セミトレーラー} van {バン} waterStation {給水所} yagi {八木アンテナ} shelter {避難所} rv {キャンピングカー} weatherSymbol {気象台} balloon {気球} bus {バス} shuttle {スペースシャトル} policeCar {パトカー} sailboat {ヨット} school {学校} lodging {モーテル} hotel {ホテル} other {不明}}",
+  "symbolCategoryName": "{category, select, vehicles {車両 / 交通} facilities {建物 / 施設} weatherNature {気象 / 自然} emergencyRescue {緊急対応} airWater {航空 / 水上} communications {通信 / その他} other {その他}}",
+  "countryName": "{code, select, CN {中国} KR {韓国} JP {日本} US {アメリカ} CA {カナダ} GB {イギリス} DE {ドイツ} FR {フランス} IT {イタリア} ES {スペイン} RU {ロシア} AU {オーストラリア} NZ {ニュージーランド} BR {ブラジル} AR {アルゼンチン} MX {メキシコ} ZA {南アフリカ} IN {インド} TH {タイ} SG {シンガポール} MY {マレーシア} ID {インドネシア} PH {フィリピン} TW {台湾} HK {香港} MO {マカオ} other {不明}}",
+  "locationNotFixed": "未測位",
+  "simulatedLocation": "シミュレーション位置",
+  "savedLocation": "保存された位置",
+  "locationFailed": "測位失敗",
+  "locationStopped": "測位を停止しました",
+  "locationFixed": "測位済み",
+  "locationPermission": "位置情報の権限を許可してください…",
+  "gpsLocating": "GPS 測位中…",
+  "webLocationUnsupported": "Web では自動測位に対応していません。座標を手動で入力してください",
+  "locationStreamError": "位置情報ストリームの異常：{error}",
+  "locationInitError": "位置情報の初期化に失敗しました：{error}",
+  "beaconDisabled": "オフ",
+  "waitingForLocation": "測位を待機中",
+  "imminent": "まもなく",
+  "connTapToConnect": "未接続 · 接続ボタンで APRS-IS に接続",
+  "connManuallyDisconnected": "未接続 · 手動で切断",
+  "connAutoReconnect": "接続が切れました · {seconds} 秒後に再接続…",
+  "connConnectingTarget": "{target} に接続中…",
+  "connOnline": "接続中 · {call} オンライン",
+  "connRetry": "接続失敗 · {seconds} 秒後に再試行…",
+  "connPositionSent": "接続中 · 位置を送信しました（{call}）",
+  "connDemoBeacon": "未接続 · 位置を送信しました（シミュレーション）",
+  "connPasscodeInvalid": "接続中 · 未検証（Passcode が誤っている可能性）",
+  "mapTypeAmap": "AMAP",
+  "mapTypeAmapSatellite": "AMAP 衛星",
+  "mapTypeVector": "ベクター地図",
+  "amapGroup": "国内",
+  "domesticMaps": "中国の地図",
+  "internationalMaps": "海外の地図",
+  "metricUnits": "メートル法 (km/h, m)",
+  "coordDisplay": "座標表示",
+  "mapDefaultCoord": "北京 · ズーム {level}",
+  "secondsValue": "{count} 秒",
+  "stationSettingsDetail": "コールサイン・SSID・シンボル・メモ",
+  "stationIdentity": "無線局の識別",
+  "aprsCallsignHint": "APRS コールサイン（例：BV2AAA）",
+  "displayInfo": "表示情報",
+  "ssidSuffix": "SSID 接尾辞",
+  "chooseSsidSuffix": "SSID 接尾辞を選択",
+  "mySymbol": "マイシンボル",
+  "moreSymbols": "その他のシンボル",
+  "allAprsSymbols": "APRS シンボル一覧",
+  "beaconSettingsDetail": "GPS ソース・ビーコン・手動位置",
+  "locationSource": "位置情報のソース",
+  "useDeviceLocation": "端末の位置情報を使用",
+  "manualCoordinates": "座標を手動入力",
+  "locationMode": "測位モード",
+  "settingsLocModeSubtitle": "測位方法を選択",
+  "locModeGps": "GPS のみ",
+  "locModeGpsDesc": "衛星のみ。省電力",
+  "locModeGpsNetwork": "GPS ＋ ネットワーク",
+  "locModeGpsNetworkDesc": "ネットワークは補助のみ（GPS が途切れたとき）。粗い測位は軌跡に記録しません",
+  "locModeNetwork": "ネットワークのみ",
+  "locModeNetworkDesc": "基地局 / Wi-Fi のみ（誤差は数百 m）。最も省電力で、GPS のない端末向け",
+  "locModeNetworkHint": "ネットワークのみモードでは基地局 / Wi-Fi のみで測位します。誤差は数百 m になることがあり、軌跡と履歴には**記録しません**。「粗い測位でも自動送信を強制」をオンにしない限り自動送信しません。",
+  "beaconingSection": "自動送信",
+  "beaconIntervalTip": "位置ビーコンの送信間隔（最短 5 秒）",
+  "beaconNetInterval": "ネットワークのみの送信間隔（秒）",
+  "beaconNetIntervalTip": "ネットワークのみモードでは固定間隔を使用します。基地局/Wi-Fi 測位には信頼できる速度がないため、スマートビーコン（速度 / 距離 / 旋回）は使いません",
+  "beaconContent": "ビーコンの内容",
+  "beaconContentDesc": "位置ビーコンと一緒に送信",
+  "beaconTripMileage": "今回の走行距離",
+  "beaconTotalMileage": "累計走行距離",
+  "iosFeatureUnsupported": "iOS はクラシック Bluetooth / USB シリアル接続に対応していません（MFi 認証アクセサリのみ）。この機能は有効にできません。代わりに APRS-IS を利用してください。",
+  "phoneBattery": "端末のバッテリー",
+  "locationStatus": "測位状態",
+  "relocate": "再測位",
+  "startGps": "GPS 測位を開始",
+  "trackingBeaconing": "測位中で、位置を継続的に送信しています",
+  "manualLocation": "手動位置",
+  "latitudeHint": "緯度 39.9042",
+  "longitudeHint": "経度 116.4074",
+  "invalidLatLng": "有効な緯度・経度を入力してください",
+  "myLocationSetGrid": "位置を設定しました · グリッド {grid}",
+  "applyCoordinates": "座標を適用",
+  "pickOnMap": "地図で選択",
+  "manualLocationHelp": "自動測位できない場合は、緯度・経度を手動入力するか地図で地点を選べます。ビーコン送信と局との距離計算に使われます。",
+  "passcodeTip": "APRS-IS のログイン用 Passcode（オンラインで生成可能）。-1 は未検証を意味します",
+  "websocketOptional": "WebSocket URL（任意）",
+  "configChanged": "設定を変更しました",
+  "reconnectToApply": "再接続後に反映されます",
+  "reconnected": "再接続しました",
+  "connectFailedCheckConfig": "接続に失敗しました。設定を確認してください",
+  "rangeFilterDesc": "設定した範囲内の局のパケットのみ受信します",
+  "filterCenterFollows": "フィルター中心を自分の位置に追従",
+  "radiusTip": "受信半径（km）。「保存して適用」で反映されます",
+  "maxStationsTip": "メモリに保持する最大局数（既定は無制限。より大きな値も設定可）",
+  "filterSavedRadius": "{saved} · 半径 {radius} km",
+  "receiveFilterDesc2": "範囲フィルターに加えて、国・地域ごと、または正確なコールサインで局を受信します",
+  "receiveCountryDesc": "コールサインの接頭辞で、ある国・地域の局をまとめて受信",
+  "noCountriesSelected": "国・地域が未選択",
+  "receiveOthersDesc": "選択した国に一致しない特殊なコールサインの局も受信",
+  "addCountry": "国・地域を追加",
+  "chatSettingsDetail": "メッセージ・連絡先・チャットデータ",
+  "messageCountLabel": "メッセージ件数",
+  "manageContacts": "連絡先の管理",
+  "deleteAllChatsConfirm": "チャット履歴 {count} 件をすべて削除しますか？この操作は取り消せません。",
+  "chatCleared": "チャット履歴を消去しました",
+  "noContacts": "連絡先がありません",
+  "addOrFavoriteContact": "右上の「追加」をタップするか、地図で局をお気に入りに登録してください",
+  "movingWithSpeed": "移動中 · {speed}",
+  "callsignMin3": "コールサインは 3 文字以上必要です",
+  "deleteContact": "連絡先を削除",
+  "deleteContactConfirm": "連絡先 {call} を削除しますか？",
+  "contactDeleted": "{call} を削除しました",
+  "dataMaintenance": "データ管理",
+  "clearAllData": "すべてのデータを消去",
+  "clearAllDataIntro": "以下のローカルデータをすべて削除します：",
+  "chatHistory": "チャット履歴",
+  "logs": "ログ",
+  "irreversibleKeepSettings": "この操作は取り消せません。接続設定とコールサインは削除されません。",
+  "confirmClearAllData": "すべてのデータを消去",
+  "clearAllDataConfirm": "すべてのローカルデータを消去しますか？この操作は取り消せません。",
+  "allDataCleared": "すべてのデータを消去しました",
+  "confirmClear": "消去する",
+  "allowLandscape": "横向き表示を許可",
+  "packetParseTest": "パケット解析テスト",
+  "packetParseHint": "生の APRS パケットを貼り付け（例：\nBV2XYZ>APRS,TCPIP*:!3904.25N/11624.44E>テスト局）",
+  "parseAndApply": "解析して適用",
+  "oobePasscodeMissing": "Passcode が未入力",
+  "oobePasscodeMissingDesc": "Passcode は APRS-IS のログイン用検証コードで、あなたのコールサインを識別するために使われます。\n\n既定値の -1（未検証）でも接続はできますが、メッセージやグループの送受信が正常に行えません。\n\nhttps://aprs.cool/AprsPG でコールサインを入力して正しい Passcode を調べてから入力してください。",
+  "continueAnyway": "このまま続行",
+  "fillPasscode": "入力する",
+  "oobeMapFeatureDesc": "オンライン地図タイルで、近くの APRS 局と軌跡を表示",
+  "oobeGpsFeatureDesc": "位置を自動取得し、APRS-IS へビーコンを送信",
+  "oobeMsgFeatureDesc": "局とメッセージを送受信。自動応答に対応",
+  "oobeIsFeatureDesc": "公共サーバーに接続し、世界中の局のデータを受信",
+  "oobeBackgroundTip": "ヒント：バックグラウンドでの位置送信を維持するため、システム設定で APRSlocus のバックグラウンド動作を許可し、省電力最適化を無効にし、自動起動を許可してください。",
+  "oobeNextSteps": "次の数ステップで基本設定を完了します。後から設定で変更できます。",
+  "ssidDescShort": "SSID はコールサインの後ろに付く数字の識別子です（例：BG7ABC-9 の -9）",
+  "ssidOptional": "SSID 接尾辞（任意）",
+  "noSsid": "接尾辞なし（基本コールサイン）",
+  "fullCallsign": "完全なコールサイン：{call}",
+  "passcodeImportant": "Passcode は非常に重要です",
+  "passcodeImportantDesc": "正しい Passcode は、グループメッセージの受信と確認応答の送信に必要です。-1 でも接続はできますが、メッセージの送受信が正常に行えません。",
+  "lookupPasscode": "あなたの Passcode を調べる →",
+  "passcodeLookupHint": "コールサインを入力すると取得できます（例：BV2AAA）",
+  "sendToGroupHint": "{group} に送信…",
+  "sendToCallHint": "{call} に送信…",
+  "selectMessageReply": "メッセージを選んで返信…",
+  "broadcastShort": "一斉送信",
+  "memberCount": "メンバー {count} 名",
+  "memberCountTap": "{count} 名 · タップで表示",
+  "stepRecipients": "宛先",
+  "stepContent": "内容",
+  "selectAllOnline": "オンラインをすべて選択",
+  "clearSelection": "選択を解除",
+  "onlineOnly": "オンラインのみ",
+  "noRecipients": "宛先が未選択",
+  "selectedRecipients": "{count} 人を選択",
+  "sendRecipientsList": "{count} 人に送信します：{calls}",
+  "stepName": "名前",
+  "stepMembers": "メンバー",
+  "groupChatExplain": "グループはグループ用コールサインでメッセージを同報し、全メンバーが受信できます。作成するとグループ用コールサインが自動生成され、選択したメンバーに招待が送られます。",
+  "noMembersSelected": "メンバーが未選択",
+  "memberBlocked": "ブロック済み",
+  "memberJoined": "参加済み",
+  "memberPending": "確認待ち",
+  "memberDeclined": "拒否済み",
+  "memberLeft": "退出済み",
+  "memberTimeout": "タイムアウト",
+  "unblock": "ブロック解除",
+  "block": "ブロック",
+  "groupOwner": "グループ作成者",
+  "systemMemberJoined": "{call} がグループに参加しました",
+  "systemMemberLeft": "{call} がグループから退出しました",
+  "systemInviteDeclined": "{call} が招待を拒否しました",
+  "copyAllLogs": "すべてのログをコピー",
+  "copiedLogs": "ログ {count} 件をコピーしました",
+  "clearLogs": "ログを消去",
+  "noLogs": "ログがありません",
+  "supportProject": "皆さまの支援がプロジェクトを前へ進めます",
+  "continuousIteration": "継続的な改善",
+  "continuousIterationDesc": "APRSlocus の機能と体験を不断に改善",
+  "sponsorSupport": "スポンサー",
+  "sponsorMethods": "支援方法",
+  "qrCodeTitle": "{title} の QR コード",
+  "qrLoadFailed": "QR コード画像の読み込みに失敗しました",
+  "qrSaveWechat": "画像を長押しで保存 · WeChat でスキャンして支援",
+  "tapAnywhereClose": "どこかをタップして閉じる",
+  "vectorMapLoadFailed": "ベクター地図の読み込みに失敗しました\n{error}",
+  "loadingVectorMap": "ベクター地図を読み込み中…",
+  "updateChannel": "更新チャネル",
+  "updateChannelQinglingHint": "自前ミラーチャネル（清零）",
+  "serverReturned": "サーバーの応答：{code}",
+  "invalidResponseData": "応答データの形式が不正です",
+  "noVersionsFound": "バージョンが見つかりません",
+  "noWindowsInstaller": "このバージョンには Windows インストーラーがありません",
+  "noApkInstaller": "このバージョンには APK がありません",
+  "connectingEllipsis": "接続中…",
+  "downloadHttpError": "ダウンロード失敗：HTTP {code}",
+  "downloadedBytes": "ダウンロード済み {received} / {total}",
+  "androidInstallHelp": "インストーラーの保存先：\n{path}\n\n「インストール」をタップすると、システムのインストール確認が表示されます。\n\n「提供元不明のアプリのインストールが許可されていません」と表示された場合は、システム設定で本アプリに不明なアプリのインストールを許可してください。",
+  "windowsInstallHelp": "インストーラーの保存先：\n{path}\n\n「今すぐ実行」をタップすると起動します。保存先フォルダを開くこともできます。",
+  "openContainingFolder": "保存先フォルダを開く",
+  "runNow": "今すぐ実行",
+  "cannotRunInstaller": "インストーラーを起動できませんでした。保存先フォルダから手動で開いてください",
+  "cannotLaunchInstaller": "インストーラーを起動できませんでした。パッケージを手動で開いてください",
+  "openPackageManually": "ファイルマネージャーでパッケージを開いてください",
+  "cannotOpenPackage": "パッケージを開けません：{error}",
+  "installPermissionTitle": "アプリのインストール許可が必要です",
+  "installPermissionDesc": "APRSlocus にアプリのインストールが許可されていないようです。\n\n「設定へ」をタップし、「提供元不明のアプリ」で本アプリにインストールを許可してから、戻って再試行してください。",
+  "recheck": "再確認",
+  "newVersionTitle": "新しいバージョン v{version} があります",
+  "repoLatestTitle": "リポジトリの最新 v{version}",
+  "checkingLatest": "最新バージョンを確認中…",
+  "connectingGitCode": "GitCode サーバーに接続中",
+  "noReleaseNotes": "更新内容がありません",
+  "noInstallerHistoryHint": "このバージョンには {platform} のインストーラーがありません。過去のバージョンからダウンロード可能なものを選んでください",
+  "latestVersionLabel": "最新バージョン",
+  "packageSize": "{platform} インストーラーのサイズ：{size}",
+  "updateContents": "更新内容",
+  "redownload": "再ダウンロード",
+  "downloadInstaller": "インストーラーをダウンロード",
+  "downloadAndInstall": "ダウンロードしてインストール",
+  "localPackageExists": "ローカルにインストーラーがあります",
+  "packageDeleted": "インストーラーを削除しました",
+  "versionCount": "{count} 件",
+  "noInstaller": "インストーラーなし",
+  "download": "ダウンロード",
+  "viewChangelog": "更新履歴を表示",
+  "versionChangelog": "v{version} の更新履歴",
+  "gotIt": "了解",
+  "leaveAction": "退出",
+  "localRepoVersion": "ローカル v{local} · リポジトリ最新 v{latest}",
+  "unverified": "未検証",
+  "passcodeUnverifiedHint": "-1（未検証）",
+  "passcodeMessageWarning": "APRS-IS のログイン用 Passcode。-1 ではメッセージの送受信が正常に行えません。",
+  "settingsStationIdentitySubtitle": "コールサイン・SSID・メモ",
+  "settingsDisplayInfoSubtitle": "マイシンボルと現在の位置",
+  "settingsLocSourceSubtitle": "座標のソースを選択",
+  "settingsBeaconSubtitle": "送信スイッチ・間隔・内容",
+  "settingsManualLocSubtitle": "測位できない場合は手動入力または地図で選択",
+  "settingsManualLocHint": "自動測位できない場合は、緯度・経度を手動入力するか地図で地点を選べます。ビーコン送信と局との距離計算に使われます。",
+  "settingsConnStatusSubtitle": "接続状態と情報",
+  "settingsServerSubtitle": "APRS-IS サーバーと Passcode",
+  "settingsFilterSubtitle": "フィルター中心と受信半径",
+  "settingsReceivePrefSubtitle": "国・地域またはコールサインで受信",
+  "settingsGeneralSubtitle": "テーマ・言語・座標表示",
+  "settingsMapSubtitle": "地図の種類と表示",
+  "settingsChatStatsSubtitle": "メッセージと連絡先の統計",
+  "settingsChatManageSubtitle": "連絡先とチャットデータ",
+  "settingsClearDataSubtitle": "ローカル記録の削除",
+  "settingsLabSubtitle": "実験的機能",
+  "settingsDevSubtitle": "デバッグとテスト",
+  "settingsFilterHint": "設定した範囲内の局のパケットのみ受信します",
+  "settingsReceivePrefHint": "範囲フィルターに加えて、国・地域ごと、または正確なコールサインで局を受信します",
+  "settingsContribCodeOptimization": "コード最適化",
+  "eggBg2hcb": "人生ってほんとにニャンニャンだね",
+  "deviceInfoTitle": "デバイス識別",
+  "deviceToCall": "宛先コールサイン",
+  "deviceModel": "機種",
+  "deviceClass": "デバイス分類",
+  "deviceFilter": "デバイスフィルター",
+  "lookupQrz": "QRZ コールサイン",
+  "lookupAprsFi": "aprs.fi の位置",
+  "aprsTv": "APRS.tv",
+  "aprsTvInfo": "詳細ページ",
+  "aprsTvMap": "地図で表示",
+  "linkOpenFailed": "リンクを開けません",
+  "beaconAutoAskTitle": "接続しました。位置を自動送信しますか？",
+  "beaconAutoAskDesc": "接続後、APRSlocus が定期的に位置（ビーコン）を自動送信しますか？移動局では有効化を推奨します。メッセージ受信と周辺局の表示だけなら無効でも構いません（いつでも手動で 1 回送信できます）。",
+  "beaconAutoYes": "自動送信",
+  "beaconAutoNo": "今はしない（受信のみ）",
+  "beaconOffChip": "自動送信はオフ",
+  "quickTrackCreate": "追跡グループを作成",
+  "quickTrackHint": "受信済みの局からメンバーを選ぶか、コールサインを手入力して追加できます。チャットグループを作らなくても、そのまま地図で追跡できます。",
+  "quickTrackName": "グループ名（任意）",
+  "quickTrackPickLabel": "追跡する局を選択",
+  "quickTrackNoStations": "受信済みの局がありません。コールサインを直接入力できます（複数はカンマ区切り）",
+  "quickTrackManualHint": "コールサインを入力（例：BG7PGW,BG7LMW）",
+  "quickTrackStart": "追跡を開始",
+  "quickTrackNeedMembers": "コールサインを 1 つ以上選択または入力してください",
+  "weatherPanelTitle": "天気 · ハムのヒント",
+  "weatherPanelSub": "和風天気（QWeather）· 現在地",
+  "weatherRefresh": "更新",
+  "weatherPowered": "データ提供：和風天気（QWeather）· APRSlocus",
+  "hfTitle": "HF 伝搬",
+  "hfSixMeter": "6m バンド",
+  "hfEs": "Es（スポラディック E）",
+  "hfAurora": "オーロラ",
+  "hfF2": "F2 層",
+  "hfBand": "バンド",
+  "hfDay": "昼",
+  "hfNight": "夜",
+  "hfNow": "現在",
+  "hfSfi": "太陽フラックス",
+  "hfKp": "Kp 指数",
+  "hfAIndex": "A 指数",
+  "hfSunspots": "黒点数",
+  "hfXray": "X 線",
+  "hfSolarWind": "太陽風",
+  "hfGeomag": "地磁気",
+  "hfNoise": "ノイズ",
+  "hfMuf": "MUF",
+  "hfNoData": "HF 伝搬データがありません（オンライン時に自動取得します）",
+  "hfUnavailable": "HF 伝搬サービスを利用できません",
+  "hfQGood": "良好",
+  "hfQFair": "普通",
+  "hfQPoor": "不良",
+  "hfQClosed": "伝搬なし",
+  "hfPowered": "伝搬データ: hamqsl.com（N0NBH）· 全球平均であり現地実測ではありません",
+  "hfTipStorm": "地磁気嵐（Kp≥5）：極域の HF 伝搬は大きく減衰し、極横断 DX はほぼ途絶えます。低緯度経路かローカル VHF/UHF へ",
+  "hfTipGeomagActive": "地磁気がやや乱れています：高緯度の HF 伝搬は普段より不安定です。DX は呼び出し時間を多めに",
+  "hfTipLowSfi": "太陽活動が低調（SFI<100）：昼間の 15/12/10m は期待薄。40/30/20m を優先",
+  "hfTipHighSfi": "太陽活動が活発（SFI≥150）：昼間の 15/12/10m で遠距離 DX の見込み",
+  "hfTipHighNoise": "ノイズフロアが高い：弱い信号は取りにくいです。帯域を狭め、RF ゲインを下げ、必要なら狭帯域モードで",
+  "hfTipBandGood": "{b} の伝搬が良好：今はこのバンドを優先",
+  "@hfTipBandGood": {
+    "placeholders": {
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "hfTipBandPoor": "{b} の伝搬が不良：別のバンドへ、または日の出・日の入りのグレーライン待ち",
+  "@hfTipBandPoor": {
+    "placeholders": {
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherCurLoc": "現在地",
+  "weatherNoLoc": "位置情報がありません。「マイ無線局」で位置情報を有効にしてから天気をご覧ください",
+  "weatherUnavail": "天気サービスは一時的に利用できません",
+  "weatherDataFail": "天気データの取得に失敗しました",
+  "weatherConnFail": "天気サービスへの接続に失敗しました",
+  "weatherCloud": "雲量",
+  "weatherDew": "露点",
+  "weatherHumidity": "湿度",
+  "weatherWindDir": "風向",
+  "weatherWindScale": "風力",
+  "weatherWindSpeed": "風速",
+  "weatherPressure": "気圧",
+  "weatherVis": "視程",
+  "weatherPrecip": "降水量",
+  "weatherFeels": "体感 {v}°",
+  "weatherObserved": "観測 {t}",
+  "hamTitle": "アマチュア無線のアドバイス",
+  "hamNoData": "天気を取得すると、アンテナ設営・交信・落雷対策の安全アドバイスを表示します",
+  "hamStorm1": "雷雨時：屋外でのアンテナ設営・操作は絶対に避けてください！落雷の誘導による機器破損を防ぐため、アンテナのフィーダーを外してください",
+  "hamStorm2": "すでに設営済みなら速やかに撤収・倒してください。屋内での中継・短波の受信に切り替え、機器の防湿に注意",
+  "hamRain": "降水あり：屋外設営時はレインカバー／防水ボックスを用意し、コネクタはテープや熱収縮チューブで密封、フィーダーに水が溜まらないように",
+  "hamCold": "低温・降雪：リチウム電池の容量が大きく低下します。予備電池を多めに持参し、体で温めてください。アンテナの着氷時は SWR の変化に注意",
+  "hamWind": "風力 {w}：アンテナには必ず支線を張って補強し、撤収時は八木・ロングワイヤを倒してください",
+  "hamHot": "高温 {t}°C：熱中症対策と水分補給を。機器は長時間のフルパワー送信による過熱を避けてください",
+  "hamHumid": "湿度 {h}%：湿気は絶縁とアンテナ効率を下げ、VHF/UHF の減衰が大きくなります。コネクタの防錆に注意",
+  "hamFog": "視程不良（{v}km）：移動と設営は安全に。霧は大気ダクトを生みやすく、遠距離の V/U 交信のチャンスです",
+  "hamGood": "天気良好、設営日和です！V/U 帯はローカル中継と直接波を試し、短波は夜間の電離層変化に注目",
+  "hamWindExtra": "{w} の風があります。アンテナの支線補強を推奨します。野外での設営は安全に",
+  "hamStorm3": "落雷が接近：アンテナのフィーダーを無線機から外し、屋外の接地端子へ移して放電させてください。電源を切りプラグを抜き、商用電源や LAN 経由のサージ侵入を防ぎます。屋外アンテナと固定電話は使用しないでください",
+  "hamStorm4": "雷雨の前後は静電ノイズ（QRN）が急増し、短波のノイズフロアが上がります。雷活動が止まってから約 30 分後に設営と送信を再開してください",
+  "hamExtreme": "豪雨・極端な降水：鉄砲水・浸水・落石に注意し、河岸や低地での設営は避けてください。フィーダーの壁面取入口にはドリップループを作り、雨水が屋内に流れ込まないように",
+  "hamGale": "風力 {w}：タワーやマストへの登攀作業は禁止です！八木・ロングワイヤは必ず倒すか下ろし、支線・アンカー・ステーを点検してください",
+  "hamIce": "アンテナとフィーダーの着氷は SWR を上げ、着氷荷重を増やします。フルパワーで無理に送信せず、まず支線の張力を確認し、氷が解けてから通常運用してください",
+  "hamFrost": "気温 0℃ 未満：リチウム電池の容量が急減します。予備電池はポケットで保温してください。手足と顔の凍傷に注意し、カイロを持参",
+  "hamHeat2": "高温時は PA と電源が過熱でデレーティングしやすくなります。出力を下げ、連続送信時間を短くし、通風・放熱を確保してください",
+  "hamDust": "砂塵時：細かい砂がコネクタやがいしに入ると漏れとノイズの原因になります。防塵キャップを使用してください。乾燥摩擦で静電気が溜まりやすいため、接地による放電に注意",
+  "hamAir": "大気質不良：屋外設営時はマスクを着用し、激しい作業を控えてください。汚染物質がアンテナがいしに付着すると漏れノイズの原因になるため、撤収後に清掃を",
+  "hamDew": "露点差が {d}℃ しかなく、空気が飽和に近い状態です：機器とフィーダーが結露しやすくなります。撤収後は温度を戻して除湿してから通電し、短絡を避けてください",
+  "hamUV": "UV 指数 {u} と高めです：野外設営時は日焼け対策を。長時間の直射は同軸ケーブルの外被やタイラップの劣化を早めます",
+  "hamLowPressure": "気圧が低め（{p} hPa）：天気が崩れやすくなっています。長時間の野外設営では退路を確保し、最新の警報・注意報に注意してください",
+  "hamHighPressure": "気圧が高く（{p} hPa）安定：逆転層ができやすく、VHF/UHF で大気ダクトが発生する可能性があります。見通し外の遠距離直接波や中継交信を試してみてください",
+  "hamGrayLine": "日出・日没のグレーライン時間帯です：20/40m の短波伝搬が最良で、大陸間の DX 交信の黄金時間です",
+  "hamNight": "夜間は D 層が消滅：80/40m の吸収が減りノイズも低いため、国内および夜間の長距離通信に適しています",
+  "hamRainFade": "強い降水は 1.2GHz 以上の周波数帯にレインフェードの影響を与えます。マイクロ波や EME の交信は、より低いバンドに変更するか雨が弱まるのを待つことをおすすめします",
+  "hamShower": "にわか雨は急に来て去ります：レインカバーを用意し、雲の動きに注意してください。撤収前に送信を止めてからフィーダーを外してください",
+  "hamLevelDanger": "安全警告",
+  "hamLevelWarn": "注意",
+  "hamLevelGood": "交信チャンス",
+  "hamLevelTip": "運用のヒント",
+  "hamMore": "アドバイス {n} 件をすべて表示",
+  "hamLess": "折りたたむ",
+  "weatherForecast3": "3 日間予報",
+  "weatherDaily15": "15 日間の天気を見る",
+  "weatherDaily15Title": "15 日間の天気傾向",
+  "weatherToday": "今日",
+  "weatherTomorrow": "明日",
+  "weatherDayAfter": "明後日",
+  "weatherWeekday": "{d, select, 1 {月} 2 {火} 3 {水} 4 {木} 5 {金} 6 {土} 7 {日} other {—}}",
+  "weatherSunrise": "日の出",
+  "weatherSunset": "日の入り",
+  "weatherUV": "紫外線",
+  "weatherDetails": "詳細データ",
+  "weatherAQIPrimary": "主要汚染物質",
+  "airExcellent": "優",
+  "airGood": "良",
+  "airModerate": "軽度汚染",
+  "airUnhealthy": "中度汚染",
+  "airVeryUnhealthy": "重度汚染",
+  "airHazardous": "深刻な汚染",
+  "weatherAir": "大気質",
+  "issStation": "ISS",
+  "applyStationFilter": "局フィルターを地図に適用",
+  "stationFilterOn": "局パネルのフィルターで表示中",
+  "stationList": "局リスト",
+  "statsPanel": "統計パネル",
+  "statsOverview": "システム概要",
+  "statsTotalRx": "総受信数",
+  "statsTotalTx": "総送信数",
+  "statsRate": "受信レート",
+  "statsPerMin": "{n}/分",
+  "statsStationsTotal": "局の総数",
+  "statsCap": "容量上限",
+  "statsConn": "接続状態",
+  "statsConnected": "接続済み",
+  "statsDisconnected": "未接続",
+  "statsMyGrid": "マイ大グリッド",
+  "statsAprslocusUsers": "APRSlocus ユーザー",
+  "statsFarthest": "最遠の局",
+  "statsStatusDist": "局の状態分布",
+  "statsTypeDist": "APRS 種類分布",
+  "statsGridDist": "大グリッド別の局分布",
+  "statsGridHint": "Maidenhead 大グリッド（4 文字）別に局数を集計して並べ替え",
+  "statsGridCount": "{n} グリッド",
+  "statsGridEmpty": "局の位置データがありません",
+  "statsDeviceDist": "デバイス分類分布",
+  "statsOther": "その他の指標",
+  "statsAvgSpeed": "平均速度",
+  "statsLastHeard": "最近の受信",
+  "statsPackets": "パケット（直近）",
+  "statsNoData": "データなし",
+  "noStationsFiltered": "現在のフィルター条件に一致する局がありません",
+  "noStationsFilteredHint": "フィルターまたは受信範囲が狭すぎます。フィルターを解除して再試行してください。受信範囲は「設定 → 受信範囲」にあります。",
+  "clearStationFilter": "フィルターを解除",
+  "clearSearch": "検索を解除",
+  "activeConditions": "適用中の条件",
+  "statsMovingCount": "移動中の局",
+  "statsOnlineRate": "オンライン率",
+  "statsGridCountLabel": "大グリッド数",
+  "maxPackets": "パケット保持件数",
+  "maxPacketsTip": "パケットページに保持する履歴件数（既定 2000。増やすとメモリを多く消費します）",
+  "maxTrackPts": "軌跡点数の上限",
+  "maxTrackPtsTip": "局ごとに保持する軌跡点数（既定 300。移動軌跡をどこまで遡れるかを決めます。20m 以上の移動時のみ記録）",
+  "onlineWindow": "オンライン判定時間（分）",
+  "onlineWindowTip": "局の最終送信からこの時間を超えるとオフラインとみなします（既定 5 分）",
+  "chatRecords": "チャット履歴",
+  "chatRecordsCleared": "チャット履歴を消去しました",
+  "deviceCat": "デバイス",
+  "deviceCatDesc": "データソース・リンク・iGate",
+  "deviceSettings2": "デバイス設定",
+  "deviceSettingsSubtitle": "無線機を接続",
+  "underConstruction": "工事中・未公開",
+  "underConstructionHint": "この機能は開発中です。もうしばらくお待ちください",
+  "storageLimit": "データ上限",
+  "storageLimitSubtitle": "ローカルに保持するデータ量",
+  "connectionCard2": "APRS-IS 接続",
+  "immersiveMap": "イマーシブマップ",
+  "immersiveMapTip": "ナビスタイル：自分中心・進行方向を上・四隅 HUD",
+  "headingUp": "進行方向を上",
+  "northUp": "北を上",
+  "followMe": "自分を追従",
+  "beaconCountdown": "送信カウントダウン",
+  "beaconOff": "オフ",
+  "unlocated": "未測位",
+  "platform": "プラットフォーム",
+  "nearbyStations": "近くの局",
+  "honorWall": "栄誉ウォール",
+  "accountHonors": "アカウントの栄誉",
+  "achievementsSection": "実績",
+  "notLit": "未点灯",
+  "honorCriteriaLine": "獲得条件：{c}",
+  "badgeFallback": "バッジ",
+  "honoredBadges": "バッジ {n}/{m} 点灯",
+  "achievementsProgress": "実績 {n}/{m}",
+  "beaconNotConnected": "未接続",
+  "beaconWaitingFix": "測位を待機中",
+  "beaconNeedConfirm": "送信の確認待ち",
+  "reportStartNow": "送信を開始",
+  "beaconSoon": "まもなく",
+  "beaconNextIn": "次回送信まで {s}",
+  "beaconImminent": "まもなく送信…",
+  "notifConnected": "接続済み",
+  "notifConnecting": "接続中",
+  "notifDisconnected": "未接続",
+  "notifIcomLanConnected": "{name} 接続済み",
+  "notifIcomLanDisconnected": "{name} 未接続",
+  "notifOnline": "{n} オンライン",
+  "notifRx": "受信 {n}",
+  "notifBeacon": "ビーコン {v}",
+  "@iconNamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@everyNSeconds": {
+    "placeholders": {
+      "sec": {
+        "type": "String"
+      }
+    }
+  },
+  "@nItems": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@nMessages": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@confirmDeleteMessages": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@beaconsSentCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@myPositionSet": {
+    "placeholders": {
+      "grid": {
+        "type": "String"
+      }
+    }
+  },
+  "@appName": {
+    "description": "Application name"
+  },
+  "@weatherFeels": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "@weatherObserved": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "@hamWind": {
+    "placeholders": {
+      "w": {
+        "type": "String"
+      }
+    }
+  },
+  "@hamHot": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "@hamHumid": {
+    "placeholders": {
+      "h": {
+        "type": "String"
+      }
+    }
+  },
+  "@hamFog": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "@hamWindExtra": {
+    "placeholders": {
+      "w": {
+        "type": "String"
+      }
+    }
+  },
+  "@hamGale": {
+    "placeholders": {
+      "w": {
+        "type": "String"
+      }
+    }
+  },
+  "@hamDew": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "@hamUV": {
+    "placeholders": {
+      "u": {
+        "type": "String"
+      }
+    }
+  },
+  "@hamLowPressure": {
+    "placeholders": {
+      "p": {
+        "type": "String"
+      }
+    }
+  },
+  "@hamHighPressure": {
+    "placeholders": {
+      "p": {
+        "type": "String"
+      }
+    }
+  },
+  "@hamMore": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@weatherWeekday": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "@statsPerMin": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@statsGridCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@honoredBadges": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "@achievementsProgress": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "@beaconNextIn": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      }
+    }
+  },
+  "@notifOnline": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@notifRx": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@notifBeacon": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "selectAll": "すべて選択",
+  "deselectAll": "すべて解除",
+  "selectedCount": "{n} 件選択中",
+  "deleteSelected": "削除 ({n})",
+  "deleteSelectedConfirm": "選択した {n} 件のチャットを削除しますか？この操作は取り消せません。",
+  "chatManageHint": "チャットをタップして選択（長押しでも選択可）",
+  "conversationsDeleted": "{n} 件のチャットを削除しました",
+  "stationActions": "局の操作",
+  "deleteStation": "局を削除",
+  "deleteStationConfirm": "局 {name} を削除しますか？リストから削除されます。再度そのパケットを受信すると再表示されます。",
+  "unfavorite": "お気に入りを解除",
+  "copyCallsign": "コールサインをコピー",
+  "callsignCopied": "コールサインをコピーしました",
+  "stationDeleted": "局を削除しました",
+  "exportAdif": "ADIF をエクスポート",
+  "exportAdifDesc": "会話を ADIF ログファイルとしてエクスポートします。Log4OM や N3FJP などのログソフトに読み込めます",
+  "export": "エクスポート",
+  "adifHint": "各レコードにはコールサインと最初のメッセージ時刻（UTC）のみを含みます。モードとバンドは含みません",
+  "adifNoSelection": "エクスポートする会話を選択してください",
+  "adifExported": "{n} 件のレコードをエクスポートしました",
+  "adifExportDone": "エクスポート完了",
+  "adifExportFailed": "エクスポートに失敗しました。ストレージの権限や空き容量を確認してください",
+  "adifSavedTo": "保存先：{path}",
+  "adifCopyPath": "パスをコピー",
+  "adifPathCopied": "パスをコピーしました",
+  "chatShortLabel": "個別",
+  "adifLogFile": "会話をログファイルに保存",
+  "adifOptions": "エクスポート設定",
+  "adifMode": "モード（MODE）",
+  "adifNotWritten": "書き込まない",
+  "adifModePkt": "PKT（パケット、推奨）",
+  "adifModeFm": "FM（音声）",
+  "adifModeData": "DATA（データ）",
+  "adifSubModeAprs": "SUBMODE=APRS を追加",
+  "adifBand": "バンド（BAND）",
+  "adifStripSsid": "基本コールサインのみ（-SSID を除去）",
+  "adifPreview": "プレビュー（書き出されるレコード）",
+  "adifModeRequiredHint": "多くのログソフト（QRZ 含む）は MODE が必須で、無いと拒否されます",
+  "adifFreq": "周波数（FREQ）",
+  "adifFreqHint": "単位 MHz、空欄なら書き込みません",
+  "adifFreqInvalid": "MHz の数値を入力してください（例 144.640）",
+  "sysTitle": "システム状態",
+  "sysLinkOff": "未使用",
+  "sysRx": "受信 {n}",
+  "@sysRx": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sysTx": "送信 {n}",
+  "@sysTx": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sysBeacon": "ビーコン {t}",
+  "@sysBeacon": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "sysStations": "局数 {n}",
+  "@sysStations": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sysFixOk": "測位済み",
+  "sysLinkAudio": "オーディオ",
+  "sysEmpty": "APRSlocus を開いて接続すると、ここに運用状況が表示されます",
+  "backupTitle": "バックアップと復元",
+  "backupSubtitle": "設定とデータの書き出し・読み込み",
+  "backupEntryDesc": "設定とデータを JSON にまとめる",
+  "backupDesc": "バックアップは JSON ファイルで、機種変更や再インストール後に復元できます。読み込みはグループ単位で上書きされ、元に戻せません。",
+  "backupExport": "バックアップを書き出す",
+  "backupExportDesc": "含める内容を選び、ファイル保存またはクリップボードへコピー",
+  "backupExportToFile": "ファイルに保存",
+  "backupCopyJson": "クリップボードにコピー",
+  "backupExportDone": "バックアップを書き出しました",
+  "backupExportFailed": "書き出しに失敗しました。ストレージの権限や空き容量を確認してください",
+  "backupCopyDone": "バックアップをクリップボードにコピーしました",
+  "backupSavedTo": "保存先：{path}",
+  "@backupSavedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "backupCatSettings": "設定",
+  "backupCatSettingsDesc": "局、ビーコン、地図、フィルター、接続先、サーバー、走行履歴",
+  "backupCatStations": "局とコンタクト",
+  "backupCatStationsDesc": "お気に入り・手動追加した局とメモ",
+  "backupCatMessages": "メッセージ履歴",
+  "backupCatMessagesDesc": "個別メッセージと既読位置",
+  "backupCatChats": "グループチャット",
+  "backupCatChatsDesc": "グループ、メンバー、既読状態",
+  "backupCatTranslate": "翻訳設定",
+  "backupCatTranslateDesc": "翻訳サービス、API キー、言語設定",
+  "backupCatHonors": "実績と栄誉",
+  "backupCatHonorsDesc": "解除記録、カウント、既定バッジ",
+  "backupItems": "{n} 件",
+  "@backupItems": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "backupSelectAll": "すべて選択",
+  "backupNoSelection": "グループを 1 つ以上選んでください",
+  "backupImport": "バックアップを読み込む",
+  "backupImportDesc": "以前書き出した JSON バックアップを選択",
+  "backupPickFile": "バックアップを選択",
+  "backupPaste": "クリップボードから貼り付け",
+  "backupPasteEmpty": "クリップボードにテキストがありません",
+  "backupPreview": "バックアップの内容",
+  "backupFromVersion": "書き出し元 {v}",
+  "@backupFromVersion": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "backupExportedAt": "書き出し日時 {t}",
+  "@backupExportedAt": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "backupImportSelected": "選択した項目を読み込む",
+  "backupImportConfirmTitle": "読み込みますか？",
+  "backupImportConfirm": "選択したグループは上書きされ、元に戻せません。先に現在のデータを書き出すことをおすすめします。",
+  "backupImported": "{n} 件を読み込みました",
+  "@backupImported": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "backupSkipped": "不明な {n} 件をスキップしました",
+  "@backupSkipped": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "backupImportNothing": "選択したグループのデータがバックアップにありません",
+  "backupRestartTitle": "読み込み完了",
+  "backupRestartHint": "データは保存されました。完全に反映するにはアプリを再起動してください（実績・翻訳・サーバー接続など）。",
+  "backupRestartNow": "アプリを終了",
+  "backupLater": "あとで",
+  "backupSecurityTip": "バックアップにはコールサイン、サーバーのパスコード、API キーが含まれます。大切に保管してください。",
+  "backupWebHint": "Web 版では「クリップボードにコピー / 貼り付け」を使ってください。",
+  "backupErrNotJson": "ファイルが有効な JSON ではありません",
+  "backupErrNotBackup": "APRSlocus のバックアップではありません",
+  "backupErrSchemaNewer": "新しいバージョンの APRSlocus のバックアップです。アプリを更新してください",
+  "backupErrEmpty": "読み込める内容がありません",
+  "backupErrTooLarge": "バックアップが 32 MB を超えているため読み込めません",
+  "backupErrRead": "バックアップを読み込めませんでした",
+  "backupErrUnsupported": "この環境ではファイル選択が使えません。クリップボードから貼り付けてください",
+  "themeTitle": "テーマ",
+  "themeEntryDesc": "色・アイコン・文字をカスタマイズ",
+  "themeSubtitle": "配色・アイコン・よく使う文言を自分好みに",
+  "themePresets": "プリセットと自分のテーマ",
+  "themePresetTag": "プリセット",
+  "themeActive": "使用中",
+  "themePresetDefault": "既定",
+  "themePresetOcean": "オーシャン",
+  "themePresetForest": "フォレスト",
+  "themePresetMidnight": "ミッドナイト",
+  "themePresetSunset": "サンセット",
+  "themePresetContrast": "ハイコントラスト",
+  "themeBuiltinHint": "プリセットは編集できません。自分のテーマに複製してください",
+  "themeColors": "色",
+  "themeColorsDesc": "項目ごとに上書き（未変更は既定のまま）",
+  "themeRadius": "カードの角丸",
+  "themeRadiusDesc": "カードと入力欄に適用（小さなバッジは対象外）",
+  "themeIcons": "アイコン",
+  "themeIconsDesc": "タブバーと設定入口のアイコンを変更",
+  "themeTexts": "文字",
+  "themeTextsDesc": "よく使う文言を上書き（ボタンとエラー表示は対象外。操作不能になるのを防ぐため）",
+  "themeNew": "新しいテーマ",
+  "themeDuplicate": "自分のテーマに複製",
+  "themeRename": "名前を変更",
+  "themeDelete": "テーマを削除",
+  "themeDeleteConfirm": "テーマ「{name}」を削除しますか？元に戻せません。",
+  "@themeDeleteConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "themeReset": "既定に戻す",
+  "themeResetAll": "このテーマをリセット",
+  "themeSaved": "テーマを保存しました",
+  "themeNameHint": "テーマ名",
+  "themePickColor": "色を選ぶ",
+  "themePickIcon": "アイコンを選ぶ",
+  "themePickIconSearch": "アイコン名で検索",
+  "themeEditText": "文字を編集",
+  "themeTextHint": "空欄で既定に戻す",
+  "themeIconImport": "画像から読み込む",
+  "themeIconImportHint": "PNG/JPG/WebP/GIF/BMP/SVG、2MB まで",
+  "themeIconImportDone": "アイコンを読み込みました：{name}",
+  "@themeIconImportDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "themeIconWebHint": "Web 版では画像を読み込めません。内蔵アイコンを使ってください",
+  "themeIconErrFormat": "未対応の画像形式です（PNG/JPG/WebP/GIF/BMP/SVG）",
+  "themeIconErrTooLarge": "画像が 2MB を超えています。圧縮してください",
+  "themeIconErrFailed": "アイコンの読み込みに失敗しました",
+  "themeIconErrUnsupported": "この環境では画像の読み込みに対応していません",
+  "themeIo": "読み込みと書き出し",
+  "themeIoDesc": "テーマは JSON テキスト。共有も手編集もできます",
+  "themeExport": "このテーマを書き出す",
+  "themeExportAll": "すべてのテーマを書き出す",
+  "themeImport": "テーマを読み込む",
+  "themeImportPaste": "クリップボードから読み込む",
+  "themeImportDone": "{n} 件のテーマを読み込みました",
+  "@themeImportDone": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "themeErrNotJson": "ファイルが有効な JSON ではありません",
+  "themeErrNotTheme": "APRSlocus のテーマファイルではありません",
+  "themeErrSchemaNewer": "新しいバージョンの APRSlocus のテーマです。アプリを更新してください",
+  "themeErrEmpty": "読み込めるテーマがありません",
+  "themeFixedPrimary": "現在のテーマがメインカラーを固定しています。「テーマ」ページで変更してください",
+  "themeTokenPrimary": "メインカラー",
+  "themeTokenSurface": "カード表面",
+  "themeTokenBackground": "ページ背景",
+  "themeTokenBackgroundSoft": "副次的な背景",
+  "themeTokenTextPrimary": "本文",
+  "themeTokenTextSecondary": "副次的な文字",
+  "themeTokenTextMuted": "補助文字",
+  "themeTokenDivider": "区切り線",
+  "themeTokenSuccess": "成功・オンライン",
+  "themeTokenWarning": "警告",
+  "themeTokenDanger": "危険・オフライン",
+  "themeTokenInfo": "情報・強調",
+  "themeBg": "背景画像",
+  "themeBgDesc": "画像をアプリ全体の背景に。カードは自動的に半透明になります",
+  "themeBgPick": "画像を選ぶ",
+  "themeBgReplace": "画像を変更",
+  "themeBgRemove": "背景を削除",
+  "themeBgOpacity": "不透明度",
+  "themeBgOpacityDesc": "マスクの濃さも兼ねます。上げるほど画像が見え、文字が読みにくくなります",
+  "themeBgBlur": "ぼかし",
+  "themeBgBlurDesc": "ぼかすと写真の細部が消え、上の文字が読みやすくなります",
+  "themeBgFit": "表示方法",
+  "themeBgFitCover": "全面",
+  "themeBgFitContain": "全体表示",
+  "themeBgFitStretch": "引き伸ばし",
+  "themeBgFitTile": "タイル",
+  "themeBgNone": "未設定",
+  "themeBgErrTooLarge": "背景画像が 8MB を超えています。圧縮してください（アイコンは 2MB まで）",
+  "themeBgLocalOnly": "背景画像はこの端末にのみ保存されます。テーマファイルには参照だけが記録され、画像自体は含まれないため、共有した相手には背景なしのテーマが表示されます。",
+  "themeBgDisabledHint": "このテーマに背景画像はありません。背景は単色です",
+  "themeExportWithImages": "書き出しに画像を含める",
+  "themeExportWithImagesHint": "書き出しファイルに画像本体（約 {size}）が含まれ、受け取った側でも同じ背景とアイコンが表示されます。その代わり手編集には向かなくなります。",
+  "@themeExportWithImagesHint": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "themeExportNoImages": "このテーマは画像を参照していません。書き出しには色と文字だけが含まれます",
+  "themeExportClipboardTooBig": "画像が大きいためクリップボードでは渡せません。「すべてのテーマを書き出す」でファイルに保存してください",
+  "themeImportImagesSkipped": "{n} 件の画像を読み込めませんでした（大きすぎるか未対応形式）",
+  "@themeImportImagesSkipped": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "backupThemeImagesHint": "バックアップにテーマが参照する画像本体を含めます。含めない場合、復元後にテーマは内蔵アイコンに戻ります。",
+  "backupThemeImagesOff": "画像を含めません。バックアップは小さくなりますが、復元したテーマでは背景とカスタムアイコンが欠けます",
+  "themeSurface": "カード表面",
+  "themeSurfaceDesc": "背景画像があるときのカードの透過度",
+  "themeSurfaceAlpha": "不透明度（低いほど透ける）",
+  "themeSurfaceAlphaDesc": "0.85 前後なら下地を透かしつつ読めます。0.6 未満は文字がにじみやすくなります",
+  "themeSurfaceNoBg": "背景画像がないため、今は効果が見えません",
+  "themeLayout": "余白とフォント",
+  "themeLayoutDesc": "カードと入力欄の余白のみ。細かな間隔は変わりません",
+  "themeDensity": "余白",
+  "themeDensityCompact": "詰める",
+  "themeDensityNormal": "標準",
+  "themeDensityComfortable": "ゆったり",
+  "themeDensityHint": "カードの余白を変えます。変わらない箇所は個別に固定されています",
+  "themeFont": "フォント",
+  "themeFontDefault": "システム既定",
+  "themeFontSystem": "システム UI フォント",
+  "themeFontMono": "等幅",
+  "themeFontHint": "システムにインストール済みのフォントのみ使用します。無い場合は自動的に代替され、豆腐にはなりません",
+  "themeTabs": "アクセントカラー",
+  "themeTabsDesc": "入口カードのグラデーションと、タブごとのアクセントカラー",
+  "themeUniformAccent": "入口カードの配色を統一",
+  "themeAccentFrom": "グラデ開始",
+  "themeAccentTo": "グラデ終了",
+  "themeOverridden": "カスタム",
+  "themeFollowsPrimary": "メインカラーに追従",
+  "themeBgAlign": "位置",
+  "themeAlignCenter": "中央",
+  "themeAlignTop": "上",
+  "themeAlignBottom": "下",
+  "themeAlignLeft": "左",
+  "themeAlignRight": "右",
+  "themeAlignTopLeft": "左上",
+  "themeAlignTopRight": "右上",
+  "themeAlignBottomLeft": "左下",
+  "themeAlignBottomRight": "右下",
+  "themeBgScale": "拡大縮小",
+  "themeBgScaleDesc": "1.0 = 元のサイズ。拡大すると一部だけを見せられます",
+  "themeAuthor": "作者",
+  "themeDescription": "説明",
+  "themeSkinInfo": "スキン情報",
+  "themeSkinInfoDesc": "共有すると、この 2 項も一緒に渡ります",
+  "themeAuthorHint": "コールサインかニックネーム",
+  "themeDescHint": "このスキンの一言説明",
+  "themePreviewSwatches": "プレビュー色",
+  "themePresetGraphite": "グラファイト",
+  "themePresetSakura": "桜",
+  "themePresetTerminal": "ターミナル",
+  "themePresetAmber": "アンバー",
+  "sysRecentLabel": "直近受信",
+  "audioWavImportAction": "WAV ファイルを選択",
+  "audioWavExportToDownloads": "ダウンロードへ書き出し",
+  "audioWavSavedTo": "保存先: {path}",
+  "@audioWavSavedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "audioWavCopyPath": "パスをコピー",
+  "audioWavPathCopied": "パスをコピーしました",
+  "audioWavCanceled": "キャンセルしました",
+  "audioWavVerifyFailed": "書き出し前の自己検査に失敗：生成した音声を復調できません",
+  "audioWavMobileHint": "Android では任意のパスに書けません：ダウンロード/APRSlocusAudio に保存されます（PC にコピーして Direwolf や無線機へ）",
+  "audioWavPickHint": "デスクトップでは下に WAV パスを入力してください",
+  "audioTxLevel": "送信レベル",
+  "audioTxLevelTip": "送信前にメディア音量を最大にし、マイク入力を一時停止します。ピークが低すぎてもクリップしても相手は復調できません",
+  "audioTxPeak": "ピーク {p}% · {sec}s · プリアンブル {flags} フラグ",
+  "@audioTxPeak": {
+    "placeholders": {
+      "p": {
+        "type": "int"
+      },
+      "sec": {
+        "type": "String"
+      },
+      "flags": {
+        "type": "int"
+      }
+    }
+  },
+  "audioTxLevelClip": "クリップしています：出力振幅を 0.8 未満に下げてください（高調波が出ます）",
+  "audioTxLevelLow": "レベルが低い：相手が復調できない可能性があります。振幅と音量を上げてください",
+  "audioWiringHint": "無線機へはオーディオケーブルで（イヤホン出力 → データ/マイク端子）。スマホのスピーカーは 2200Hz が大きく減衰し、音響結合ではまず復調できません。相手が Direwolf なら、まず書き出した WAV で確認を：それで復調できれば問題は音声経路であってプロトコルではありません",
+  "packetLimitRf": "パケット {bytes} バイト · 無線フレーム上限 {max} バイト",
+  "@packetLimitRf": {
+    "placeholders": {
+      "bytes": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "packetLimitIs": "パケット {bytes} バイト · APRS-IS 1 行上限 512 バイト",
+  "@packetLimitIs": {
+    "placeholders": {
+      "bytes": {
+        "type": "int"
+      }
+    }
+  },
+  "packetTcpipWarning": "TCPIP* を含みます：無線では自動的に除去されます（APRS-IS のパス）",
+  "packetSent": "リンクへ送信しました：{line}",
+  "@packetSent": {
+    "placeholders": {
+      "line": {
+        "type": "String"
+      }
+    }
+  },
+  "packetSendFailed": "送信していません：{err}",
+  "@packetSendFailed": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "tncSerialBaud": "シリアル通信速度 (bd)",
+  "tncSerialBaudTip": "USB シリアルケーブルと無線機のデータ端子は同じ速度にする必要があり、違うと 1 バイトも通りません。よく使う値：9600 / 19200 / 38400 / 57600 / 115200。Bluetooth SPP には速度の概念がなく、Bluetooth 機器ではこの設定は無効です。",
+  "tncSerialBaudHint": "変更した速度は再接続後に有効になります（「パラメータ送信」で1 回自動的に再接続します）",
+  "tncSerialBaudBluetooth": "現在バインドされているのは Bluetooth 機器です。Bluetooth SPP には速度の概念がないため、この設定は無効です",
+  "uiMaterial": "画面マテリアル",
+  "uiMaterialDesc": "カード・バー・ダイアログを半透明にし、その背後を実際にぼかします",
+  "uiMaterialOff": "オフ（不透明）",
+  "uiMaterialOffDesc": "表面は不透明で、従来どおりです",
+  "uiMaterialGlass": "すりガラス",
+  "uiMaterialGlassDesc": "より透明でぼかしが強め。Windows 11 のアクリルに近い見た目です",
+  "uiMaterialMica": "マイカ",
+  "uiMaterialMicaDesc": "より不透明でぼかしは控えめ、アクセント色がうっすら乗ります。Windows 11 のマイカに近い見た目です",
+  "uiMaterialHint": "マテリアルはアプリ内の表面（カード・バー・ダイアログ・地図の重なり）だけにかかります。ウィンドウ自体の透明化ではありません。ぼかしは GPU を使うため、古い端末ではオフより動作が重くなることがあります。",
+  "uiMaterialBgHint": "このテーマは背景画像を使っているため、マテリアルは独自の背景を描かず、バーと重なりだけをぼかします。",
+  "uiMaterialPreview": "プレビュー",
+  "uiLayout": "画面レイアウト",
+  "uiLayoutDesc": "2.0 では地図を画面全体の土台にし、他のページは下部のドラッグできるカードに収めます",
+  "uiLayoutClassic": "クラシック（1.0）",
+  "uiLayoutClassicDesc": "広い画面は左サイドバー、狭い画面は下部ナビ。従来どおりです",
+  "uiLayoutSheet": "地図ベース（2.0）",
+  "uiLayoutSheetDesc": "地図は常に全画面。台站 / メッセージ / パケット / 設定は下部のドラッグできるカードに入り、上スワイプかハンドルのタップで開きます",
+  "uiLayoutHint": "すぐに反映されます。両レイアウトの設定は別々に保持されます。カードを畳むと地図上のボタンが自動で上に移動します",
+  "linkNotConnected": "未接続",
+  "linkTapForSettings": "タップしてサーバー設定を開く",
+  "uiMaterialGlassFull": "フルすりガラス",
+  "uiMaterialGlassFullDesc": "最も透明で最もぼかしが強く、**小さな部品も一緒にぼかします**（地図のツールボタン・凡例・ヒント）。見た目は最も重く、GPU 負荷も最大です",
+  "posAccuracy": "位置精度",
+  "locationStill": "静止",
+  "dataSourceAudioShort": "音声",
+  "historyTracks": "走行履歴",
+  "historyTracksDesc": "自分の速度と距離を日別に記録し、端末に保存します",
+  "historyEmpty": "走行履歴はまだありません。測位を開始して移動すると自動で記録されます。",
+  "historyTotalDistance": "総距離",
+  "historyMaxSpeed": "最高速度",
+  "historyMovingTime": "移動時間",
+  "historyPoints": "軌跡点",
+  "historyClearDay": "この日の記録を削除",
+  "historyCleared": "記録を削除しました",
+  "historyClearAll": "走行履歴をすべて消去",
+  "historyClearAllConfirm": "走行履歴をすべて消去しますか？この操作は取り消せません。",
+  "historyClearedAll": "走行履歴をすべて消去しました",
+  "sensorAssist": "センサー支援測位",
+  "sensorAssistDesc": "加速度センサーで実際に移動しているかを判定し、コンパスで低速時の方位を補正して軌跡をより正確に記録します（Android のみ）。",
+  "historyTapDay": "日をタップすると地図とリプレイを表示します",
+  "historyPlay": "再生",
+  "historyPause": "一時停止",
+  "historyReplay": "もう一度再生",
+  "historyFollow": "追従",
+  "locationCoarse": "ネットワーク測位（粗）",
+  "locModeNetHint": "基地局・Wi-Fi 測位は数百メートルずれることがあります。地図上の「自分」が飛び回らないよう、GPS が 5 分途切れたときだけ補助に使い、軌跡と履歴には記録せず、自動送信も行いません。",
+  "tierMinDist": "移動距離 (m)",
+  "tierMinDistHint": "前回の報告からこの距離を移動したら追加で報告します。0 = オフ（間隔のみ）",
+  "orMoveM": "または {dist} m",
+  "@orMoveM": {
+    "placeholders": {
+      "dist": {
+        "type": "String"
+      }
+    }
+  },
+  "tierMinTurn": "方位変化 (度)",
+  "tierMinTurnHint": "この角度を曲がったら追加で報告します（10〜180）。0 = オフ。走行中のみ有効（停車中は方位がノイズ）",
+  "orTurnDeg": "または {deg}°",
+  "@orTurnDeg": {
+    "placeholders": {
+      "deg": {
+        "type": "String"
+      }
+    }
+  },
+  "inputTapHint": "タップして入力",
+  "callCommentEmpty": "未設定 · タップして入力",
+  "noticeTitle": "お知らせ",
+  "noticeEmpty": "お知らせはありません",
+  "noticeLoading": "取得中…",
+  "noticeReadMore": "全文を読む",
+  "noticeCached": "キャッシュ · {ago}",
+  "@noticeCached": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeOfflineCache": "オフラインのコピー · {time}（オンラインになると自動更新）",
+  "@noticeOfflineCache": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "timeJustNow": "たった今",
+  "refresh": "更新",
+  "noticeEntryDesc": "公式サイトの最新お知らせを見る",
+  "ossLicenseSection": "オープンソースとライセンス",
+  "creditsSection": "クレジット",
+  "guideTitle": "機能ガイド",
+  "guideGotIt": "了解しました",
+  "guideShowAgain": "このページのガイドを再表示",
+  "guideHomeTitle": "ホーム · 地図と局",
+  "guideHomeBody": "局をタップすると軌跡と詳細が見られます。下部のボタンで自分の位置を送信します（先に接続）。",
+  "guideImmersiveTitle": "イマーシブマップ",
+  "guideImmersiveBody": "全画面の地図です。ピンチで拡大縮小、ドラッグで移動、左下で「自分を追従」を切り替え、左上で戻ります。",
+  "guideMessagesTitle": "メッセージ",
+  "guideMessagesBody": "コールサインを入力すると会話を開始できます。右上のメニューでグループ作成・一斉送信ができます。返信が来ないときは接続状態を確認してください。",
+  "guideDeviceTitle": "デバイスとデータソース",
+  "guideDeviceBody": "データの取得元（APRS-IS / TNC / サウンドカード）と送信に使う回線を選びます。Bluetooth TNC は先にデバイスの子ページでペアリングしてください。",
+  "guideSettingsTitle": "設定",
+  "guideSettingsBody": "8 つのカテゴリ：無線機、ビーコン、接続、表示、デバイス、データ、詳細、更新。変更はすぐ反映されます。",
+  "guideOfflineMapTitle": "オフラインマップ",
+  "guideOfflineMapBody": "範囲を選んでタイルを保存すると、通信がなくても地図が見られます。中断しても後から再開できます。",
+  "guideLogTitle": "システムログ",
+  "guideLogBody": "送受信パケットと回線のイベントが記録されます。不具合の切り分けはまずここから。右上で全文をコピーできます。",
+  "guideBackupTitle": "バックアップと復元",
+  "guideBackupBody": "設定ファイルを書き出せば、機種変更後にワンタップで復元できます。タイルと翻訳キャッシュは含まれません。",
+  "guideExportAdifTitle": "ADIF 書き出し",
+  "guideExportAdifBody": "受信した局の位置を ADIF ファイルに書き出し、ログソフトへ取り込めます。期間とモードを指定できます。",
+  "guidePacketsTitle": "パケット",
+  "guidePacketsBody": "生の送受信フレーム一覧です。解析結果の確認に便利です。行をタップすると全文が見られます。",
+  "guideResetRow": "すべての機能ガイドを再表示",
+  "guideResetTitle": "すべての機能ガイドを再表示しますか？",
+  "guideResetConfirm": "「既読」の記録を消去すると、各ページ上部の小さなヒントがもう一度表示されます。",
+  "guideResetButton": "再表示",
+  "guideResetDone": "機能ガイドをリセットしました",
+  "guideStationsTitle": "局リスト",
+  "guideStationsBody": "受信した局の一覧です。検索・並べ替え・距離での絞り込みができ、地図と同じフィルタを共有します。",
+  "guideTrackHistoryTitle": "軌跡の再生",
+  "guideTrackHistoryBody": "日付ごとに局の走行ルートを再生できます。タイムラインをドラッグすると各区間を確認できます。",
+  "guideThemeTitle": "テーマと外観",
+  "guideThemeBody": "配色・背景画像・マテリアル・表示倍率を変更できます。すぐ反映されるので見比べながら調整できます。",
+  "guideTranslateTitle": "翻訳",
+  "guideTranslateBody": "チャット自動翻訳の対象言語と API を設定します。API 未設定のときは翻訳されません（設定方法をこのページで案内します）。",
+  "guideAudioTitle": "サウンドカード TNC",
+  "guideAudioBody": "オーディオ入出力で AFSK フレームを送受信します。デバイスを選び音量とゲインを調整し、「テストトーン」で確認してから接続してください。",
+  "guideTncDeviceTitle": "Bluetooth TNC",
+  "guideTncDeviceBody": "Bluetooth TNC を検索してペアリングし、「回線」ページでデータソースとして選びます。",
+  "guidePkwdwplTitle": "ウェイポイント インターフェース",
+  "guidePkwdwplBody": "シリアルポート経由で無線機が出力する航点文（$PKWDWPL / $GPWPL）を読み取ります。ポートとボーレートを選ぶと、地図に相手局が表示されます。",
+  "guideMoreInSettings": "あとから「設定 → すべての機能ガイドを再表示」で見られます",
+  "beaconCoarseFix": "ネットワーク測位中 · 自動送信を停止",
+  "beaconCoarseHint": "現在の測位はネットワーク由来です（粗く、数百メートルずれることも）。自動送信は停止し、GPS が戻れば再開します。手動送信は可能です。",
+  "locationGarmin": "Garmin LiveTrack",
+  "hrCardTitle": "心拍数",
+  "hrCardSubtitle": "Bluetooth 心拍センサー（標準 HR サービス）。ビーコンに同梱できます",
+  "hrIncludeInBeacon": "ビーコンに心拍数を付ける",
+  "hrIncludeHint": "位置コメントに HR=nn を付けます（APRS の慣例。サードパーティ地図ではコメント表示）。読み取りが無いときは HR=0 を送りません（受信側が「心拍 0」と誤解するため）。",
+  "hrConnected": "{name} に接続",
+  "hrWaitReading": "読み取り待ち（ベルトを密着させてください）",
+  "hrSearch": "心拍デバイスを検索",
+  "hrScanning": "検索中…",
+  "hrStopScan": "検索を停止",
+  "hrNoDevice": "心拍デバイスが見つかりません。ベルトが送信中か確認し、スマホの近くに置いてください。",
+  "hrConnect": "接続",
+  "hrDisconnect": "切断",
+  "hrForget": "デバイスを削除",
+  "hrNotSupported": "この環境では Bluetooth 心拍を利用できません（Android / iOS 版で利用可能）",
+  "hrConflictWithTnc": "そのデバイスは TNC / ウェイポイント の Bluetooth リンクが使用中です（兼用は不可）",
+  "hrStrapHint": "標準 HR サービス（0x180D）を送信する胸／腕ベルトならどれでも（Polar H10、Garmin HRM など）。TNC はクラシック Bluetooth、心拍は BLE なので互いに干渉しません。",
+  "garminCardTitle": "Garmin LiveTrack",
+  "garminCardSubtitle": "Garmin ウォッチの活動位置を取り込み、ビーコンで送信",
+  "garminUrlLabel": "共有リンク",
+  "garminPaste": "クリップボードから貼り付け",
+  "garminStart": "追跡を開始",
+  "garminStop": "追跡を停止",
+  "garminRunning": "追跡中",
+  "garminStats": "{n} 点を転送 · 最終更新 {t}",
+  "garminBadUrl": "リンク形式が正しくありません（/session/…/token/… を含む URL を貼り付けてください）",
+  "garminNoPoints": "まだ点を取得できません（開始直後か、リンク期限切れの可能性）。",
+  "garminError": "取得に失敗：{error}",
+  "garminHowTo": "リンクの取得方法：Garmin Connect アプリで活動を開く → 共有 → 「APRSlocus」を選択（システム共有先に登録済み）。リンクがここに入り追跡が始まります。",
+  "garminSharedToast": "Garmin 共有リンクを受け取りました",
+  "garminOpen": "設定を開く",
+  "garminWebUnsupported": "Web 版では利用できません（ブラウザの CORS 制限）。Android / Windows 版をご利用ください",
+  "hrForTncNote": "心拍は BLE、TNC はクラシック Bluetooth なので同時接続できます",
+  "garminUrlHint": "livetrack.garmin.com/session/…/token/…",
+  "beaconGarminSource": "Garmin LiveTrack から送信",
+  "beaconGarminNext": "Garmin · {s} · ❤{hr}",
+  "@beaconGarminNext": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      },
+      "hr": {
+        "type": "String"
+      }
+    }
+  },
+  "posSourceLabel": "位置ソース",
+  "hrSourceLabel": "心拍ソース",
+  "ownSourcePhoneGps": "スマホ GPS",
+  "positionBeaconDetail": "位置ビーコン · グリッド {grid} · {detail}",
+  "beaconAttachedHr": "心拍 {hr}",
+  "beaconAttachedNone": "心拍なし",
+  "@positionBeaconDetail": {
+    "placeholders": {
+      "grid": {
+        "type": "String"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "@beaconAttachedHr": {
+    "placeholders": {
+      "hr": {
+        "type": "String"
+      }
+    }
+  },
+  "posSourceIdle": "未追跡（位置情報オフ）",
+  "ownSourceGarminLive": "追跡中（スマホ GPS は待機）",
+  "ownSourceGarminStale": "リンクは有効だが新しい点がありません",
+  "ownSourceHrIdle": "未接続（タップして接続）",
+  "hrLineHr": "心拍 {hr}",
+  "@hrLineHr": {
+    "placeholders": {
+      "hr": {
+        "type": "String"
+      }
+    }
+  },
+  "garminShareNoLink": "共有された内容に Garmin LiveTrack のリンクが見つかりません",
+  "hrFromGarmin": "心拍は Garmin LiveTrack（ウォッチ）から",
+  "sourceMovedHint": "無線リンク（TNC・WLAN 無線機・オーディオ）は「設定 → デバイス」で有効にします",
+  "posSourcePrecedence": "同時に使える場合の優先順位：シミュレート/手動 › 外付け GPS モジュール › Garmin（ウォッチにリアルタイムのデータがある間）› スマホ GPS",
+  "posSourceUsing": "現在使用中：{src}",
+  "posSrcSim": "シミュレート/手動",
+  "posSrcGarmin": "Garmin LiveTrack",
+  "posSrcPhone": "スマホ GPS",
+  "posSrcNone": "未測位",
+  "@posSourceUsing": {
+    "placeholders": {
+      "src": {
+        "type": "String"
+      }
+    }
+  },
+  "garminNotStarted": "追跡していません",
+  "garminAutoFilled": "共有リンクを自動入力しました",
+  "garminLinkOk": "リンクは有効",
+  "beaconForceCoarse": "ネットワーク測位でも自動送信する",
+  "beaconForceCoarseHint": "既定ではオフ：ネットワーク測位（基地局 / Wi-Fi）は数百メートルずれることが多く、自動送信すると誤った座標を全員に知らせることになります。GPS の無い端末（タブレットなど）でのみオンにしてください。地図と軌跡は従来どおり粗い点を除外するので乱れません。手動の「今すぐ送信」はこのスイッチの影響を受けません。",
+  "beaconCoarseForced": "ネットワーク測位（粗）· {s}",
+  "beaconCoarseForcedNote": "ネットワーク測位（粗）で送信中",
+  "@beaconCoarseForced": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      }
+    }
+  },
+  "advancedMenu": "詳細設定",
+  "aprsStatus": "独立ステータスパケット",
+  "aprsStatusHint": "ここで送るのは**独立した 1 帧**のステータスパケットです（`>` で始まり、座標を含まず、aprs.fi 上の位置も動きません）。上のメモとは別種の APRS パケットです。空欄の場合は組み込みの APRSlocus オンライン フレームを送信します。",
+  "beaconAltLabel": "高度（m、空欄なら測位値）",
+  "beaconAltNone": "測位とともに自動送信 · 現在は海抜なし",
+  "beaconAltTip": "入力するとその海抜を使います（気圧計の無い機種・屋内・ネットワーク測位のみの場合、GPS の海抜は使えないことが多いため）。空欄なら測位値を使います。送信時はフィート 6 桁の `/A=aaaaaa` になります。これは局の**海抜**で、下の PHG にある「アンテナ高」（周辺の平均地面からの高さ）とは別の量です。",
+  "beaconAltWillSend": "送信される値：",
+  "beaconAntHeightLabel": "アンテナ高（フィート）",
+  "beaconGainLabel": "利得（dB）",
+  "beaconPhgPreview": "電文には次が含まれます：{phg}",
+  "@beaconPhgPreview": {
+    "placeholders": {
+      "phg": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconPhgTip": "電力・アンテナ高・利得は同一の PHG データ拡張で、いずれかに入力すると 3 つまとめて符号化・送信されます（規格上は固定 7 バイトの 1 フィールド）。電力は実値を超えない最大の段を選びます（25 W は 25、30 W も 25）—— 大きく書くと到達範囲を過大申告することになります。アンテナ高は「周辺の平均地面からの高さ」で、上で自動送信される/A= の海抜とは別の量です。",
+  "phgTitle": "PHG アンテナ",
+  "phgPower": "出力",
+  "phgHeight": "高さ",
+  "phgGain": "利得",
+  "phgDirection": "方向",
+  "phgOmni": "無指向",
+  "beaconPowerLabel": "電力（W）",
+  "txButton": "送信",
+  "txPartPosition": "位置パケット",
+  "txPartStatus": "ステータスパケット",
+  "txSent": "送信しました：{parts}",
+  "@txSent": {
+    "placeholders": {
+      "parts": {
+        "type": "String"
+      }
+    }
+  },
+  "txNoFixKeptStatus": "送信しました：{parts}（測位がないため PHG 付きの位置パケットは送信されませんでした）",
+  "connStatusSent": "接続済み · ステータスパケット送信済み ({call})",
+  "connTncStatusSent": "TNC 接続済み · ステータスパケット送信済み ({arg})",
+  "connAudioStatusSent": "オーディオ送信済み · ステータスパケット送信済み ({call})",
+  "@txNoFixKeptStatus": {
+    "placeholders": {
+      "parts": {
+        "type": "String"
+      }
+    }
+  },
+  "@connStatusSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@connTncStatusSent": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@connAudioStatusSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "codeContribution": "コード貢献",
+  "historyCharts": "グラフ",
+  "historyChartsShow": "グラフを表示",
+  "historyChartsHide": "グラフを隠す",
+  "historyChartHr": "心拍数",
+  "historyChartSpeed": "速度",
+  "historyChartDist": "距離",
+  "audioOutDevice": "再生デバイス",
+  "audioInDevice": "録音デバイス",
+  "audioDeviceDefault": "システム既定",
+  "audioDeviceHint": "保存しました。音声リンクを再接続すると反映されます。",
+  "tncTxSerial": "送信シリアルポート",
+  "tncTxSerialDefault": "受信と同じ",
+  "tncTxSerialHint": "保存しました。既定では受信と同じポートを使います。別ポートにすると Windows で同一 COM ポートの読み書きが競合しません。",
+  "beaconBarStyle": "ビーコンステータスバー",
+  "beaconBarClassic": "クラシック",
+  "beaconBarDetailedOption": "詳細",
+  "beaconBarStyleTip": "クラシック：1行（状態＋今すぐ送信）。詳細：有効な段、残り秒数、距離トリガまであと何メートル、旋回トリガまであと何度を表示する行を追加（毎秒更新）。",
+  "beaconBarTierNetwork": "ネットワーク測位・固定間隔",
+  "beaconBarTierSmart": "スマート段",
+  "beaconBarTierSmartFrom": "スマート段 · ≥{speed} km/h",
+  "@beaconBarTierSmartFrom": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarTierFixed": "固定間隔",
+  "beaconBarTimeLeft": "時間 {time}",
+  "@beaconBarTimeLeft": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarDistLeft": "距離 {dist}",
+  "@beaconBarDistLeft": {
+    "placeholders": {
+      "dist": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarTurnLeft": "旋回 {cur}° / {need}°",
+  "@beaconBarTurnLeft": {
+    "placeholders": {
+      "cur": {
+        "type": "String"
+      },
+      "need": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarTurnLowSpeed": "旋回待機 · ≥{speed} km/h が必要",
+  "@beaconBarTurnLowSpeed": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarTurnWait": "旋回待機 · {time} 後に判定",
+  "@beaconBarTurnWait": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "netSymbol": "ネットワーク測位時の局アイコン",
+  "netSymbolHint": "ネットワーク測位は数百メートル〜数キロずれることがあります。別のアイコンにすると「ネットワーク測位の位置」だと一目で分かります。既定では自分の記号に従います。",
+  "netSymbolFollow": "自分の記号に従う",
+  "extGpsStandby": "外部 GPS 優先時はスマホ GPS を待機",
+  "extGpsStandbyTip": "外部 GPS（Garmin LiveTrack）が受信中はスマホの測位を止めて省電力にします。外部が失効すると自動でスマホ GPS に戻り、状態行とログにその旨を表示します。オフにしても位置は狂いません（外部優先は元々の仕様）。",
+  "sponsorEntry": "スポンサーと謝辞",
+  "sponsorEntryDesc": "リストと支援方法（サーバーと地図通信を支えています）",
+  "connectingGitHub": "GitHub に接続中",
+  "expandNotes": "すべて表示",
+  "collapseNotes": "折りたたむ",
+  "hrAlarmCard": "心拍異常アラーム",
+  "hrAlarmCardSub": "値が範囲外のときに警告し、発信や近隣局への連絡をワンタップで",
+  "hrAlarmEnabled": "アラームを有効にする",
+  "hrAlarmEnabledTip": "警告のみで、代わりに行動はしません。発信と救援依頼は必ずご自身で押してください（誤報のほうが高くつきます）。判定は最新の値のみを使い、古い値では鳴りません。",
+  "hrAlarmHighLabel": "上限（bpm）",
+  "hrAlarmHighTip": "この値以上で鳴ります（80〜240）。「明らかな異常」用で、運動時の心拍域ではありません。通常は 150 未満にしないでください。",
+  "hrAlarmLowLabel": "下限（bpm）",
+  "hrAlarmLowTip": "この値以下で鳴ります（20〜100）。安静時心拍が低い方は、変更前に医師に相談してください。",
+  "hrAlarmTelLabel": "緊急番号",
+  "hrAlarmTelTip": "アラームの「発信」で使う番号。既定は 120。地域や状況に応じて 112 や仲間の番号に変更できます。",
+  "hrAlarmTitle": "心拍異常",
+  "hrAlarmBody": "心拍 {bpm} bpm は設定した {low}〜{high} の範囲外です。\n\n体調が悪い場合はすぐに救急へ電話してください。100 km 以内の局に救援メッセージを送ることもできます。",
+  "@hrAlarmBody": {
+    "placeholders": {
+      "bpm": {
+        "type": "String"
+      },
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      }
+    }
+  },
+  "hrAlarmDismiss": "問題なし",
+  "hrAlarmCall": "救急へ電話",
+  "hrAlarmSendNearby": "近隣局に救援依頼",
+  "hrAlarmNoDialer": "この端末では発信できません",
+  "hrAlarmNoNearby": "100 km 以内に既知の局がありません",
+  "hrAlarmSendConfirmTitle": "救援依頼を送信しますか",
+  "hrAlarmSendConfirmBody": "最も近い {n} 局それぞれに1通送ります：\n{calls}\n\n相手の端末に表示されます。確認してから送信してください。",
+  "@hrAlarmSendConfirmBody": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "calls": {
+        "type": "String"
+      }
+    }
+  },
+  "hrAlarmSent": "{n} 局に救援依頼を送信しました",
+  "@hrAlarmSent": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "hrAlarmNotif": "心拍異常 {bpm} bpm",
+  "@hrAlarmNotif": {
+    "placeholders": {
+      "bpm": {
+        "type": "String"
+      }
+    }
+  },
+  "locExtGpsActive": "外部 GPS 使用中 · スマホ GPS 待機",
+  "locExtGpsLost": "外部 GPS が失効 · スマホ GPS に切替",
+  "locPhoneGpsActive": "スマホ GPS が引き継ぎ",
+  "linkNoServer": "サーバーアドレスが未設定 · タップして設定",
+  "linkNoPasscode": "パスコードが未設定 · タップして設定",
+  "lifeGuard": "ライフガード",
+  "lifeGuardSubtitle": "心拍異常アラームと救援の入口",
+  "lifeGuardEntryDesc": "心拍異常時に警告・救急への発信・近隣局への依頼",
+  "lifeGuardBeta": "テスト機能",
+  "lifeGuardIntroTitle": "これは何か",
+  "lifeGuardIntroBody": "外部の心拍デバイス（BLE 胸帯または Garmin LiveTrack）を接続しているとき、設定した上下限を外れると警告ダイアログと通知が出ます。警告からは救急への発信と、近隣局への救援メッセージの2つを選べます。\n\n警告のみで、代わりに行動はしません。発信と救援依頼は必ずご自身で押してください。誤報のほうが高くつくからです。",
+  "lifeGuardCondTitle": "動作条件",
+  "lifeGuardCondSubtitle": "これらを満たすときだけ作動します",
+  "lifeGuardCondBody": "① 上のスイッチがオン、② 外部心拍デバイスが接続され実際に受信中、③ 設定した上下限に達するか超えた、④ 前回の警告から3分以上経過。\n\n古い値では鳴りません（デバイス切断や LiveTrack 停止時は値が消えます）。正常に戻れば警告は自動で消えます。",
+  "lifeGuardNearbyNote": "「近隣局に救援依頼」は警告ダイアログから手動でのみ実行されます。100 km 以内の**最も近い5局**に短文（`SOS HR=… 座標`）を送り、送信前に再確認します。自動でブロードキャストすることはなく、判断を代行しません。",
+  "lifeGuardMovedHint": "「設定 → ライフガード」に移動しました",
+  "hrAlarmCurrent": "現在の設定",
+  "hrAlarmRangeNote": "入力範囲：上限 80〜240、下限 20〜100。これは「明らかな異常」の線で、運動時の心拍域ではありません。通常は上限を 150 未満にしないでください。",
+  "beaconIncludeSteps": "歩数",
+  "stepsTodayLabel": "今日の歩数",
+  "stepsCount": "{n} 歩",
+  "@stepsCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "stepsUnsupported": "この端末に歩数センサーがありません",
+  "stepsNeedPermission": "権限が必要です",
+  "stepsGrant": "「身体活動」権限を許可",
+  "stepsGranted": "許可しました。計測を開始します",
+  "stepsDenied": "未許可のため歩数は取得できません",
+  "stepsHint": "歩数はスマホの歩数センサー（ハードウェア計数。加速度計からの推定より正確）から取得します。ビーコンに載せて送出でき（`STEPS=`）、相手も APRSlocus なら運動ランキングに表示されます。",
+  "sportRank": "運動ランキング",
+  "sportRankDesc": "今日の歩数ランキング（ビーコンの STEPS= より）",
+  "sportRankToday": "今日",
+  "sportRankEmpty": "今日は歩数付きの APRSlocus ビーコンを受信していません。",
+  "sportRankNote": "**集計範囲の注意**：この順位は**この端末が受信したパケット**のみを対象にします（APRS-IS のフィルタと無線の受信範囲が「誰が見えるか」を決めます）。また相手が**ビーコンで「歩数」を有効にしている**必要があります。つまり「聞こえる範囲の隣人」のランキングで、ネットワーク全体ではありません。ご自身の行はスマホの歩数センサーから。",
+  "sportRankNoSteps": "歩数なし",
+  "sportRankMe": "自分",
+  "sportRankEntryDesc": "今日の歩数ランキング（この端末が受信した分のみ）",
+  "sportRankGateTitle": "自分も送信すると見られます",
+  "sportRankGateSubtitle": "お互いが見えるランキングです",
+  "sportRankGateBody": "ここにある数字はすべて**他の誰かが送信したもの**です（ビーコン備註の `STEPS=`）。受信だけの人は他人の歩数を得るのに、自分の分を出しません。そこで相互公開にしました：**自分も送信をオンにすると、他の人の分が見られます。**",
+  "sportRankGateWhatSent": "オンにすると送られるもの：ビーコン備註に `STEPS=<今日の歩数>` が 1 つ増えます（`TRV:`/`ODO:` と同じ非標準フィールド。実際に歩数があるときだけ送信）。相手も APRSlocus のときだけ解釈できます。",
+  "sportRankGateEnable": "送信をオンにしてランキングを見る",
+  "downloadAlreadyRunning": "すでにダウンロード中です",
+  "downloadCancel": "ダウンロード中止",
+  "downloadCanceled": "ダウンロードを中止しました",
+  "downloadBackgroundHint": "この画面を離れても、アプリをバックグラウンドにしてもダウンロードは続きます（進捗は通知にも表示されます）。ただしプロセスが終了されると中断します。",
+  "notifUpdateDownload": "更新 {tag} をダウンロード中 · {pct}%",
+  "@notifUpdateDownload": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      },
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "notifUpdateReady": "更新パッケージを取得済み · 更新ページからインストール",
+  "notifUpdateFailed": "更新パッケージの取得に失敗",
+  "sportRankGateNoSensor": "この端末には歩数センサーがないため、オンにしても**実際には歩数を送りません**（送る歩数が無いため）。オンにすることでランキングが見られるようになります。相互公開のルールに同意した扱いです。",
+  "stepsWaiting": "歩数データ待ち · 数歩あるくと表示されます",
+  "crashCard": "衝突・転倒の検知",
+  "crashCardSub": "スマホの加速度で判断し、検知したら通知します（テスト）",
+  "crashEnabled": "衝突・転倒の通知を有効にする",
+  "crashHowItWorks": "判定は二通り。**転倒**は①まず自由落下（無重力 —— 総加速度がほぼ 0）②着地の衝撃③その後約 12 秒ほぼ動かない、のすべてが必要。**衝突**は無重力の裏付けが無いので、衝撃が**はっきり強い**こと（おおよそ感度の 2 倍）と、同じく約 12 秒動かないことを求めます。\n\nなぜここまでするか：尖峰ひとつだけだと**スマホを少し強く置く・段差・振る**が全部該当し、1 日に何度も鳴る通知は誰も見なくなります。「転倒（無重力あり）」と「衝突（無重力なし・より強い必要）」を分けるのは、まさに「スマホを置く」ような日常動作を弾くため。代償は**軽い衝突では通知しない**こと —— この機能は「人がもう動けない」ためのもので、「衝撃があった」ためのものではありません。",
+  "crashNoSensor": "この端末に加速度センサーがないため検知できません",
+  "crashPending": "衝撃を検知 — 経過観察中",
+  "crashFalsePositive": "**誤報はあります**：段差のあと赤信号で12秒止まると2段階の条件を満たします。通知の最初のボタンが「問題なし」なので、押して消せば他に影響しません。",
+  "crashAlarmTitle": "衝突または転倒の可能性を検知",
+  "crashAlarmBody": "スマホが強い衝撃を検出し、その後およそ 12 秒間はっきりした動きがありません。\n\n問題なければ「大丈夫」を押してください。体調が悪い、または動けない場合は、すぐに救急へ電話するか、100km 以内の局へ救助メッセージを送ってください。\n\n**これはヒューリスティックな判定で、工学レベルの衝突検出ではありません**。",
+  "crashNotif": "ライフガード：衝突の可能性を検知",
+  "icomLanTitle": "IC-705 Wi-Fi (radio direct)",
+  "icomLanEnable": "Enable IC-705 LAN link",
+  "icomLanHost": "Radio IP",
+  "icomLanPort": "Control port",
+  "icomLanUsername": "Username (Network User)",
+  "icomLanPassword": "Password (Network User)",
+  "icomLanHint": "Enable remote control in the radio WLAN settings, set the Network User name/password, and keep the phone on the same subnet. IC-705 LAN audio is fixed at 12000 Hz.",
+  "codeContributionIcomLan": "IC-705 radio link",
+  "honorCelebrateTitle": "新しい名誉を獲得",
+  "honorCelebrateOk": "やった！",
+  "confirmSendToGroup": "{group} に送信しますか？",
+  "@confirmSendToGroup": {
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "confirmInviteMember": "{call} をグループチャットに招待しますか？",
+  "@confirmInviteMember": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "confirmCreateGroup": "グループを作成し、{n} 名を招待しますか？",
+  "@confirmCreateGroup": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "choosePackage": "パッケージを選ぶ",
+  "pkgRecommended": "推奨",
+  "choosePackageHint": "64 ビット版はほとんどのスマホ向け（アプリ内更新が取得するのはこれです）。_armeabi-v7a は古い 32 ビット機、_x86_64 はエミュレータ / Chromebook 専用です。行をタップするとそのパッケージのダウンロード先を開きます。",
+  "lifeGuardStrongHint": "アラームは**優先度の高いシステム通知**（音 / 振動 / ロック画面バナー）でも鳴ります。アプリ内ダイアログだけでは、ポケットの中や画面を見ていないときに気づけません。本アプリの通知を許可し、このチャンネルをサイレントにしないでください。",
+  "crashSensitivity": "検出感度",
+  "crashSensGentle": "敏感",
+  "crashSensStandard": "標準",
+  "crashSensFirm": "振動に強い",
+  "crashSensHint": "感度は「どれだけ強い衝撃を数えるか」を決めます：転倒はこの閾値、衝突は約 2 倍を要求します。ポケットに入れて自転車に乗るなら「強い（firm）」、ハンドル固定も同様。既定は「標準」。感度は**検出**（どの衝撃を数えるか）だけに影響し、その後の警報動作には影響しません。",
+  "crashFallAlarmTitle": "転倒の可能性を検知",
+  "crashFallAlarmBody": "スマホが自由落下した後に着地の衝撃を受け、その後およそ 12 秒間はっきりした動きがありません —— 転倒に典型的な加速度の特徴です。\n\n問題なければ「大丈夫」を押してください。体調が悪い、または動けない場合は、すぐに救急へ電話するか、100km 以内の局へ救助メッセージを送ってください。\n\n**これはヒューリスティックな判定で、工学レベルの検出ではありません**。",
+  "crashKindHint": "**衝突**と**転倒**を区別します：転倒はほぼ必ず自由落下（無重力 —— 総加速度がほぼ 0）の後に着地衝撃が来ますが、車の衝突にはそれがありません。したがって判定は —— 無重力があれば「転倒」（感度の閾値を使用）、無ければ「衝突」とし、閾値の約 2 倍の衝撃を要求します（これにより「スマホを置く」などの動作は誤報しません）。これは判定をより正確に述べるだけで、両者の扱いはまったく同じです（大丈夫 / 電話 / 救助要請）。",
+  "stationRetention": "局の保持日数",
+  "stationRetentionTip": "この日数を超えて受信していない局は、起動時に自動で整理されます。0 = 自動整理オフ（手動整理は可能）。お気に入り・手動追加・自分の局は整理されません。",
+  "pruneOldData": "古い局を整理",
+  "pruneOldDataDesc": "しばらく受信していない局を削除して、必要なものだけ残す",
+  "pruneHint": "整理されるのは通常の局だけです。お気に入りと手動追加は残ります。元に戻せません。",
+  "pruneNone": "整理する局はありません",
+  "pruneConfirm": "{n} 日間受信していない局 {m} 件を整理します（お気に入り・手動追加は残ります）。元に戻せません。",
+  "pruneDone": "古い局を {n} 件整理しました",
+  "retentionOff": "自動整理はオフです（保持日数 0）。手動で整理するか、日数を設定してください",
+  "@pruneConfirm": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "@pruneDone": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "prunePreview": "{n} 件を整理します",
+  "@prunePreview": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "nDays": "{n} 日",
+  "retentionDaysOff": "オフ（自動整理なし）",
+  "pruneWithin": "〇日前の局を整理",
+  "pruneWithinTip": "手動整理で使う日数です。上の自動整理の保持日数とは**別々**に指定でき、選んだ日数だけ再受信の無い一般局を削除します。",
+  "prunePickDays": "先に日数を選んでください",
+  "factoryReset": "全データを消去して初期化",
+  "factoryResetDesc": "コールサインと全設定も消去し、初回ガイドをやり直します",
+  "factoryResetIntro": "アプリを「インストール直後」の状態に戻します：",
+  "factoryResetCallsign": "コールサインと SSID",
+  "factoryResetSettings": "サーバー・ビーコン・表示など全設定",
+  "factoryResetWarn": "元に戻せません。初回ガイドが再実行されます。先にバックアップを書き出してください。",
+  "factoryResetButton": "全データを消去して再初期化",
+  "factoryResetConfirm": "コールサイン・サーバー・ビーコン・表示などの**全設定**、および局・メッセージ・ログ・軌跡などの**全データ**を消去し、初回ガイドを再実行します。**元に戻せません**。続行しますか？",
+  "@nDays": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "reportActions": "レポート",
+  "reportNow": "今すぐ送信",
+  "reportAutoStart": "自動送信を開始",
+  "reportAutoStop": "自動送信を停止",
+  "reportTagAuto": "自動",
+  "reportTagOnce": "単発",
+  "reportStatusAuto": "自動送信中",
+  "reportStatusOnce": "単発送信",
+  "reportToggleHint": "タップで切替：自動＝間隔 / 距離 / ターンで自動送信、単発＝「今すぐ送信」を押したときだけ送信（どちらも手動送信は可能）。",
+  "reportRfEnabledToast": "RF ビーコンを有効化し、自動送信を開始しました",
+  "reportEnabledToast": "自動送信を開始しました",
+  "reportDisabledToast": "自動送信を停止しました（単発のみ）",
+  "autoReportEntryHint": "このスイッチはメイン画面でいつでも変更できます：地図左下/下部の「自動 / 単発」ボタンをタップで切替、隣の「今すぐ送信」で即時送信します。",
+  "backupTracks": "{n} 日分の走行履歴を含む",
+  "@backupTracks": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sendPositionBeacon": "位置ビーコンを送信",
+  "strategyMap": "戦略マップ",
+  "strategyMapHint": "同じグループの仲間とポイント・ルート・集合場所を APRS メッセージで共有",
+  "strategyPickGroup": "グループを選択",
+  "strategyNeedGroup": "先にグループに参加または選択してください",
+  "strategyNoGroup": "戦略マップを使うにはグループに参加してください",
+  "strategyAddPoint": "ポイント",
+  "strategyAddLine": "ライン",
+  "strategyAddCircle": "円",
+  "strategyAddRally": "集合場所",
+  "strategyNavigate": "ナビ",
+  "strategyEditInfo": "情報を編集",
+  "strategyDeleteItem": "削除",
+  "strategyClearAll": "レイヤーを消去",
+  "strategyClearConfirm": "このグループの共有ポイント・ルート・集合場所をすべて消去しますか？全員に同期されます。",
+  "strategyLabel": "名前",
+  "strategyLabelHint": "このポイントの名前（任意）",
+  "strategyRadius": "半径（m）",
+  "strategyRadiusHint": "半径（m）、例：800",
+  "strategySend": "共有",
+  "strategyShared": "グループに共有しました",
+  "strategyEmpty": "レイヤーは空です —— 下のツールでポイントや集合場所を置いてください",
+  "strategySnapshot": "同期",
+  "strategyLineHint": "地図をタップして点を置く（2 点以上）、「完了」で終了",
+  "strategyNeedTwoPoints": "ラインには 2 点以上必要です",
+  "strategyItemOf": "{call} が共有",
+  "@strategyItemOf": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "strategyPan": "移動",
+  "strategySendFailed": "ローカルには表示、送信は未完了（接続を確認）",
+  "strategyTeammates": "仲間の位置",
+  "strategyTeammateOf": "{call} の位置",
+  "strategyColor": "色",
+  "strategyColorDefault": "既定",
+  "strategySeeInMap": "タップして戦略マップを表示",
+  "strategySharedItem": "{call} が{kind}を共有しました",
+  "@strategyTeammateOf": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@strategySharedItem": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      },
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "strategyRetry": "未確認を再送",
+  "strategyRetryAll": "すべて再送",
+  "strategyAckPending": "{n} 件が未確認（RF で欠落したら再送）",
+  "strategyAckOk": "仲間が受信を確認しました",
+  "strategyRetryNone": "未確認のフレームはありません",
+  "@strategyAckPending": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "groupRfNotice": "RF モード：グループチャットと戦略フレームはブロードキャスト送信され、同じチャンネルを守聴する仲間に届きます。戦略フレームは仲間の ACK で確認し、欠落時は戦略マップで再送します。",
+  "chatNeedConnect": "サーバーに未接続のため送信できません。まずデータソースに接続してください。",
+  "strategyUpdatedItem": "{call} が{kind}を更新しました",
+  "strategyDeletedItem": "{call} が{kind}を削除しました",
+  "strategyClearedMsg": "{call} が共有レイヤーを消去しました",
+  "@strategyUpdatedItem": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      },
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "@strategyDeletedItem": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      },
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "@strategyClearedMsg": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "sendLocation": "位置を送信",
+  "needFixToSendLocation": "測位がまだないため位置を送信できません",
+  "msgLocation": "位置",
+  "locationTapToView": "タップして地図で表示",
+  "locationPickTitle": "送る位置を地図で選択",
+  "locationPickHint": "地図をタップして座標を選択",
+  "locationMyPos": "現在地",
+  "locationSendTo": "{call} に送信",
+  "@locationSendTo": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "chatMore": "その他",
+  "stationTapToView": "タップして局を見る",
+  "locationPickStations": "局を選ぶ",
+  "locationSearchHint": "コールサイン / 別名で検索",
+  "locationNoStation": "一致する局がありません",
+  "locationPrevPage": "前へ",
+  "locationNextPage": "次へ",
+  "shareStation": "局を共有",
+  "shareStationPick": "どの会話に送りますか？",
+  "shareStationSent": "{call} を共有しました",
+  "locationPageInfo": "{n} / {m} ページ",
+  "@locationPageInfo": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "@shareStationSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "packetSource": "ソース",
+  "packetSrcLocal": "ローカル",
+  "packetSrcAprsIs": "APRS-IS",
+  "packetSrcTnc": "TNC",
+  "packetSrcAudio": "サウンドカード",
+  "packetSrcK10": "K10",
+  "packetSrcPkwdwpl": "Kenwood",
+  "audioTxAmplitude": "出力振幅（0.05~1.0）",
+  "audioTxAmplitudeTip": "送信波形の相対振幅。クリップ（≥99%）は高調波を生み FSK スペクトルを壊し、低すぎると相手のSNRが足りません。既定 0.6 は約 4dB の余裕。無線機へは 0.5~0.7 から試し、送信診断のピークを確認してください。",
+  "audioTxSourceRow": "送信ソース",
+  "audioTxSourceYes": "このリンク",
+  "audioTxNotSourceWarn": "音声リンクは接続済みですが、現在の送信ソースはこれではありません — メッセージとビーコンは「{src}」から送信されます。音声で送信するには「設定 → デバイス」で音声を送信ソースに選んでください。",
+  "@audioTxNotSourceWarn": {
+    "placeholders": {
+      "src": {
+        "type": "String"
+      }
+    }
+  },
+  "audioTxPttHint": "音声リンクは無線機の PTT を押しません — AFSK 音声を再生するだけです。実際に送信させるには無線機側でキーイングが必要です：VOX（音声起動）に設定するか、音声/データ端子からの PTT に対応したケーブルを使ってください。無線機が送信しない場合はまずここを確認してください。",
+  "updateChannelAliyunHint": "⚠️ 開発チームが費用を負担しているため、控えめにご利用ください 🙏",
+  "connectingAliyun": "Alibaba Cloud OSS で更新を確認中 ☁️",
+  "icomAudioSampleRate": "オーディオサンプルレート",
+  "icomAudioFmtValue": "12000 Hz (LPCM 16-bit モノラル)",
+  "icomLanHotspotRoutingHint": "無線機のホットスポットに接続すると、無線機の通信は Wi-Fi に、APRS-IS はモバイルデータに振り分けられます。システムがこのホットスポットを既定のインターネット経路にした場合は、その Wi-Fi の詳細設定で「自動ネットワーク切り替え」をオフにしてください。",
+  "posSrcSpp": "外付け GPS モジュール",
+  "locationExtGps": "外付け GPS（Bluetooth）",
+  "dataSourceNmeaGps": "外付け GPS（Bluetooth）",
+  "dataSourceNmeaGpsDesc": "GPS モジュールが出力する NMEA 0183 の測位文を読み、この端末自身の位置として使います（受信のみ）",
+  "dataSourceNmeaGpsHint": "このリンクが供給するのはこの端末の位置です（他局のパケットではありません）。接続すると優先的に使われ、モジュールの送信が 30 秒止まるとスマートフォンの GPS に戻ります",
+  "extGpsDeviceTitle": "外付け GPS",
+  "extGpsDeviceDesc": "Bluetooth SPP / シリアル経由の NMEA 0183 位置ソース",
+  "extGpsBindTitle": "デバイスと接続",
+  "extGpsBindSubtitle": "ペアリング済みのデバイスをスキャンしてバインドします（Bluetooth 権限は他のリンクと共用）",
+  "extGpsTip": "接続後はモジュールの位置を優先します（屋根や窓辺に置くことが多く、スマートフォンや時計より正確）。最後の測位から 30 秒たつとスマートフォンの GPS に戻ります。",
+  "extGpsReadOnly": "受信のみ：モジュールは位置を出力するだけで送信には関与しません",
+  "extGpsStatTitle": "測位の受信",
+  "extGpsStats": "測位を {rx} 件受信",
+  "extGpsStatNoFix": "文は有効だが未測位",
+  "extGpsStatMismatch": "チェックサム不一致",
+  "extGpsStatRejected": "破棄/無効な文",
+  "extGpsStatIgnored": "その他の NMEA 文（無視）",
+  "extGpsSatellites": "衛星",
+  "extGpsAccuracy": "精度",
+  "extGpsWaitingFix": "接続済み、衛星を捕捉中（まだ有効な測位がありません）",
+  "extGpsSilent": "接続済みですが文が一切届きません（給電と、他のアプリが占有していないかを確認してください）",
+  "extGpsLogEmpty": "外付け GPS のログはまだありません",
+  "ownSourceExtGpsLive": "モジュールが位置を供給中（スマートフォン GPS は待機）",
+  "deviceInUseByOther": "他のリンクが使用中のため重複バインドできません",
+  "extGpsStrictChecksum": "厳格なチェックサム（不一致は破棄）",
+  "extGpsStrictChecksumTip": "既定でオン：GPS モジュールは規格どおりの文を送るため、チェックサム不一致はほぼ配線ノイズです。1 バイトの破損で測位がずれないよう文ごと破棄します。安価なモジュールには実際に誤ったチェックサムを送るものもあり、その場合はここをオフにしてください（破棄数とログは表示され続けます）。",
+  "beaconSppSource": "外付け GPS から送信",
+  "beaconSppNext": "外付け GPS · {s}",
+  "linkScanAction": "デバイスをスキャン",
+  "linkConnectAction": "デバイスに接続",
+  "linkBoundDevice": "バインド済みデバイス",
+  "linkNotBound": "未バインド",
+  "linkNoPaired": "デバイスが見つかりません · 先にシステムの Bluetooth 設定でペアリングするか、USB シリアルケーブル（OTG）を接続してください",
+  "beaconIncludeSats": "衛星数",
+  "beaconSatsNow": "現在の衛星数",
+  "beaconSatsHint": "衛星数は現在位置を供給している側（スマートフォン GPS（Android）または外付け GPS モジュールの GGA）から取ります。SAT=nn は非標準のコメント欄（STEPS= と同類）で、サードパーティの地図ではコメント文字列として表示されるだけです。供給側が値を出さないときは 0 ではなく何も送りません。",
+  "extGpsFixTitle": "現在の測位",
+  "extGpsFixSubtitle": "モジュールが最後に報告した測位 —— 座標と経過時間がこの画面で一番見るべき数字です",
+  "extGpsFixAge": "最新の測位",
+  "extGpsFixType": "測位種別",
+  "extGpsFixType2d": "2D 測位",
+  "extGpsFixType3d": "3D 測位",
+  "extGpsFixTypeNoFix": "未測位（GSA が未測位と報告）",
+  "extGpsFixTypeNone": "報告なし（GSA 未対応）",
+  "extGpsFixUtc": "モジュール時刻（UTC）",
+  "extGpsFixSource": "トリガー文",
+  "extGpsFixRaw": "最新の文",
+  "extGpsFixHint": "精度は HDOP からの推定値（約 HDOP × 5 m）で、実測値ではありません。測位種別は GSA 文に由来するため、RMC/GGA しか出さないモジュールにはこの行がありません。モジュール時刻は衛星由来なので、まだ同期していない場合があります。",
+  "beaconSatsUnknown": "現在の取得元は衛星数を提供していません。ネットワーク測位（基地局 / Wi-Fi）に衛星はなく、一部の Android 端末 / ROM もこのデータを返しません。",
+  "lockMapCenter": "地図の中心を固定",
+  "unlockMapCenter": "地図の中心の固定を解除",
+  "partners": "パートナー",
+  "partnerAprsnetCnDesc": "ビーコンは止まらず、こだまは消えない",
+  "serverMissing": "未設定",
+  "serverMissingWarning": "サーバーアドレスが未入力 · APRS-IS に接続できません。先に入力してから接続してください",
+  "historyExportGpx": "GPX を書き出す",
+  "gpxRangeTitle": "書き出す期間を選ぶ",
+  "gpxRangeToday": "今日",
+  "gpxRangeWeek": "過去 7 日間",
+  "gpxRangeMonth": "過去 30 日間",
+  "gpxRangeYear": "過去 1 年",
+  "gpxRangeCustom": "期間を指定",
+  "gpxRangeEmpty": "この期間に軌跡点がありません。",
+  "gpxExported": "{days} 日分・{points} 点を書き出しました",
+  "gpxExportFailed": "書き出しに失敗しました。ストレージの権限や空き容量を確認してください。",
+  "gpxSavedTo": "保存先：{path}",
+  "@gpxExported": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "points": {
+        "type": "String"
+      }
+    }
+  },
+  "@gpxSavedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "permCheckTitle": "権限がオフになっています",
+  "permCheckLocation": "位置情報の権限がオフです。地図に自分の位置が出ず、送信もできません。",
+  "permCheckNotify": "通知の権限がオフです。リマインダーとライフアラームが表示されません。",
+  "searchHistoryTitle": "最近の検索",
+  "serverHistoryTitle": "最近接続したサーバー",
+  "serverAccountTitle": "アカウント",
+  "serverAccountHint": "サーバーが発行したアカウント",
+  "serverPasswordTitle": "パスワード",
+  "serverPasswordHint": "サーバーが発行したパスワード",
+  "serverAccountNote": "APRSNETCN のようなサーバーだけが必要です。標準の APRS-IS では空のままで構いません。",
+  "acnSyncTitle": "24 時間の局を同期",
+  "acnSyncLast": "前回の同期",
+  "acnSyncDone": "サーバーに {total} 局、新しく {added} 局",
+  "acnSyncNoAccount": "アカウントとパスワードを入れると同期できます。",
+  "@acnSyncDone": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      },
+      "added": {
+        "type": "String"
+      }
+    }
+  },
+  "stationSource": "ソース",
+  "acnCardTitle": "APRSNETCN SERVER",
+  "acnCardSubtitle": "APRSNETCN SERVER プロトコルに基づくサーバーです。送受信ともこちらで行えます。",
+  "acnLinkSwitch": "APRSNETCN",
+  "acnLinkStatus": "回線の状態",
+  "acnLinkNote": "送信は各回線のカードで選んだ回線から行います。ここで受信した局はサーバー由来として表示され、ゲートウェイ転送は行いません。",
+  "acnAccountNote": "サーバーがホワイトリストの局に発行するアカウントとパスワードです。空欄なら passcode のみで受信します。",
+  "packetSrcAcn": "APRSNETCN",
+  "acnLoginTitle": "ログイン",
+  "acnLoginOk": "検証済み",
+  "acnLoginRejected": "アカウントかパスワードが違います",
+  "acnSyncNow": "今すぐ同期",
+  "acnSyncing": "同期中…",
+  "acnSyncHint": "ボタンを押したときだけ取得します。接続しても取得しません。",
+  "sourceGroupInternet": "インターネット回線",
+  "sourceGroupRadio": "無線回線",
+  "acnPageLead": "APRSNETCN SERVER プロトコルに基づく APRS-IS サーバーです。アドレスは「設定 → サーバー」に入れ、送受信のどちらもこの回線で行います。2 本の回線は同時に接続でき、それぞれ受信します。",
+  "acnServerProto": "サーバー協定",
+  "acnServerRetention": "位置は {hours} 時間保持",
+  "acnDefaultFilter": "既定の購読",
+  "acnAllPackets": "すべてのパケット",
+  "acnOpenMap": "局の地図",
+  "@acnServerRetention": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "channelsSubtitle": "2 台のサーバーを同時に接続できます。受信はそれぞれで行います。",
+  "acnOpenSettings": "アドレスとアカウント",
+  "acnFilterTitle": "絞り込み",
+  "acnFilterSubtitle": "半径内の局と、ここに並べたコールサイン。",
+  "acnFilterRadius": "半径（km）",
+  "acnFilterCalls": "このコールサインも",
+  "acnFilterCallsHint": "コールサイン、Enter で追加",
+  "txChannel": "送信経路",
+  "txChannelHint": "パケットはこの 1 回線だけから送ります。",
+  "translateProviderBili": "Bilibili Index-Translate",
+  "translateProviderBiliDesc": "キー不要で無料。Bilibili が公開している翻訳モデル。公共の窓口なので可用性は保証されません。",
+  "translateBiliUrl": "エンドポイント",
+  "translateBiliModel": "モデル",
+  "translateBiliTip": "公共の窓口は制限がかかる場合があります。自前で立てる場合はアドレスとモデルを差し替えてください。",
+  "txSourcePick": "この回線で送信",
+  "acnPasscodeHint": "空欄なら APRS-IS 側の passcode を使います",
+  "aprsIsServerTitle": "APRS-IS サーバー",
+  "aprsIsServerLead": "アドレス、ポート、passcode はここに入力します。",
+  "aprsIsCardSubtitle": "ログイン設定と接続状態",
+  "aprsIsEntryDesc": "アドレス、ポート、passcode",
+  "txKindPosition": "位置と状態のパケット",
+  "notifLiveTitle": "リアルタイム通知",
+  "notifLiveHint": "Android 16 では常駐通知がステータスバーのカプセルに昇格し、iPhone ではダイナミックアイランドとロック画面に出ます。何を出すかは下で選びます。未対応のときは通常の常駐通知のままです。",
+  "notifTitle": "通知",
+  "notifStyleTitle": "通知の表示スタイル",
+  "notifStylePlain": "通常の常駐通知",
+  "notifStylePlainDesc": "通知領域に常駐通知が 1 件。開くと全文が読めます。",
+  "notifStyleLive": "リアルタイム更新",
+  "notifDiag": "通知の診断",
+  "notifDiagDesc": "この端末がリアルタイム更新・焦点通知に対応しているかを見ます。",
+  "notifStyleFocus": "Xiaomi 焦点通知",
+  "notifStyleFocusDesc": "Xiaomi・Redmi・POCO では Xiaomi の焦点通知（スーパーアイランド）を試します。ベンダー許可がないときはリアルタイム更新か通常通知に戻ります。",
+  "notifLiveTextTitle": "リアルタイム更新の文字",
+  "notifLiveTextDefault": "既定",
+  "notifLiveTextCounts": "送受信数",
+  "notifLiveTextGrid": "グリッド",
+  "notifLiveTextCourse": "方位",
+  "notifLiveTextBeacon": "ビーコンまでのカウントダウン",
+  "notifLiveOff": "この項目は一時停止中です。一部の端末では常駐通知が消えてしまいます。今は通常の常駐通知として出します。",
+  "notifLiveTextMsgs": "未読メッセージ",
+  "notifLiveTextNear": "近くの局",
+  "notifLiveTextSpeed": "速度",
+  "notifLiveTextAlt": "高度",
+  "notifLiveTextHr": "心拍数",
+  "notifLiveTextBatt": "バッテリー",
+  "notifLiveTextTrip": "今回の走行距離",
+  "notifLiveNearShort": "{n} 局",
+  "@notifLiveNearShort": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "consentTitle": "アップロードと送信の個別同意",
+  "consentLead": "アップロードや送信を有効にする前に、次の三点を個別に確認してください。",
+  "consentNatureTitle": "情報の性質",
+  "consentNatureBody": "これから送信する内容には行動履歴が含まれ、中国の個人情報保護法における機微な個人情報にあたります。",
+  "consentNeedTitle": "なぜ必要か",
+  "consentNeedBody": "APRS は位置を公開ネットワークへ送ることで機能します。送らずに同じ機能を実現する代替手段はありません。",
+  "consentImpactTitle": "個人の権利への影響",
+  "consentImpactBody": "APRS-IS に入ったデータは第三者のサーバーに保存され、公開サーバーによっては位置を 180 日以上保持します。公開ネットワークに入ったデータは取り消しも削除もできません。",
+  "consentAgree": "同意する",
+  "consentScopeInternet": "APRS-IS ビーコンのアップロード",
+  "consentScopeRf": "無線でのビーコン送信",
+  "consentScopeIgate": "iGate 転送",
+  "consentAccept": "同意して有効にする",
+  "consentCancel": "今は有効にしない",
+  "consentPickOne": "有効にする機能を一つ以上選んでください。",
+  "consentPickAgree": "先に「同意する」にチェックしてください。",
+  "consentSection": "個別同意",
+  "consentSectionHint": "一つを切ると、その機能はすぐに新しいデータを送らなくなります。送信済みのデータは取り消せません。",
+  "consentLogTitle": "同意ログ",
+  "consentLogEmpty": "まだ記録がありません。",
+  "consentLogClear": "同意ログを消去",
+  "consentLogClearHint": "ログだけを消します。すでに与えた同意は変わりません。",
+  "consentLogCleared": "同意ログを消去しました",
+  "consentActGrant": "同意",
+  "consentActRevoke": "撤回",
+  "autoStartTitle": "アプリを開いたとき",
+  "autoStartNone": "何もしない",
+  "autoStartConnect": "自動接続",
+  "autoStartReport": "自動送信",
+  "autoStartNoneHint": "アプリを開いても何もしません。",
+  "autoStartConnectHint": "アプリを開くとサーバーに自動で接続します。送信は自分で押す必要があります。",
+  "autoStartReportHint": "アプリを開くとサーバーに自動で接続し、そのまま位置の送信を始めます。",
+  "autoStartAskTitle": "オンにしますか",
+  "autoStartAskConnect": "これからアプリを開くたびにサーバーへ自動で接続します。",
+  "autoStartAskReport": "これからアプリを開くたびにサーバーへ自動で接続し、位置の送信を始めます。",
+  "autoStartAskOk": "オンにする",
+  "autoStartAskCancel": "キャンセル",
+  "mvTitle": "アップデートが必要です",
+  "mvBody": "このバージョンはサポートを終了しました。{min} 以降に更新すると続けて使えます。",
+  "mvCurrent": "現在のバージョン",
+  "mvRequired": "最低バージョン",
+  "mvReason": "説明",
+  "mvUpdate": "アップデートする",
+  "mvExit": "アプリを終了",
+  "mvChecking": "確認中…",
+  "@mvBody": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      }
+    }
+  },
+  "featureCat": "機能",
+  "featureCatDesc": "モジュールと軽量モード",
+  "featureLite": "軽量モード",
+  "featureLiteDesc": "APRS の送受信だけを残し、画面を最小限の構成にします。",
+  "featureModules": "モジュール",
+  "featureLiteBlocks": "軽量モードではモジュールは切です。軽量モードを切ってから選んでください。",
+  "featureWeather": "天気",
+  "featureTranslate": "翻訳",
+  "manualTitle": "マニュアル",
+  "ssidCustom": "任意のサフィックス",
+  "ssidCustomHint": "数字か英字 1〜2 文字",
+  "ssidInvalid": "サフィックスは数字か英字 1〜2 文字です",
+  "ssidUse": "これを使う",
+  "icomTxTailLabel": "送信後ディレイ (Post TX Delay, ms)",
+  "cracCertTitle": "操作免許の照会",
+  "cracCertName": "氏名",
+  "cracCertNumber": "免許番号",
+  "cracCertId": "身分証明書 ID",
+  "cracCertPrivacy": "氏名と証明書番号はこの照会の確認にだけ使います。サーバーもアプリも収集しません。結果は本機にだけ残ります。",
+  "cracCertQuery": "照会",
+  "cracCertQuerying": "照会中…",
+  "cracCertResult": "照会結果",
+  "cracCertNeedName": "先に氏名を入れてください",
+  "cracCertNeedKey": "免許番号を入れてください",
+  "cracCertNotFound": "記録が見つかりません",
+  "cracCertFailed": "照会に失敗：",
+  "cracCertSaved": "コールサイン {call} に記録しました",
+  "cracCertOtherCall": "この記録は {call} のものです。現在のコールサインには記録しません",
+  "cracCertType": "免許の種類",
+  "cracCertCall": "コールサイン",
+  "cracCertPassDate": "合格日",
+  "cracCertIssueDate": "交付日",
+  "cracCertRegion": "場所",
+  "cracCertValid": "有効期限",
+  "cracCertBadge": "{type} 級免許",
+  "@cracCertSaved": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@cracCertOtherCall": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@cracCertBadge": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "cracCertInfo": "証明書",
+  "cracCertChecked": "照会日時",
+  "cracCertClear": "証明書を削除",
+  "cracCertClearAsk": "削除するとこのページの証明書表示が消えます。いつでも照会し直せます。",
+  "cracCertClearDone": "証明書を削除しました",
+  "devLockTitle": "開発者用の合言葉",
+  "devLockTip": "ロック中。長押しで合言葉を入力",
+  "devLockWrong": "合言葉が違います",
+  "cracCertVerified": "確認済み",
+  "gpsSampleTitle": "GPS サンプリング間隔",
+  "gpsSampleSec": "{s} 秒",
+  "@gpsSampleSec": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      }
+    }
+  },
+  "historyRecord": "履歴を記録",
+  "historyEmptyOff": "記録は切っています。上のスイッチを入れると記録します。",
+  "cracCertClosed": "未公開",
+  "cracCertWhyRequired": "APRS-IS プロトコルでは、利用者がアマチュア無線家であることを確認する責任と義務がソフトウェア開発者にあります。",
+  "cracCertEntry": "操作資格の確認",
+  "cracCertVoluntary": "認証は任意です。しなくても同じように使えます。",
+  "cracCertLocal": "照合はプログラムが行い、人手の審査はありません。結果はこの端末にだけ戻り、通過と資格クラスだけを残します。",
+  "oobeCallInvalid": "コールサインの形式が正しくありません。例：BG7LZQ、JA1AA。",
+  "oobeSsidInvalid": "SSID は数字か英字の 1〜2 文字です。",
+  "oobeFinishLocal": "完了",
+  "oobeDoneTitle": "設定できました",
+  "oobeDoneLocalNote": "アドレス未入力なので、いまはローカルだけで動きます。オンラインにするときは設定のサーバーに入力してください。",
+  "oobeDoneConnectNote": "「完了」を押すと {link} に接続します。",
+  "oobeDoneSymbolLabel": "シンボル",
+  "oobeDoneUnset": "未入力",
+  "oobeDoneMap": "局を見る",
+  "oobeDoneMapDesc": "近くの局は地図と局のタブに出ます。",
+  "oobeDoneBeacon": "位置を送る",
+  "oobeDoneBeaconDesc": "接続すると、地図ページの下に開始ボタンが出ます。",
+  "oobeDoneManualDesc": "設定にマニュアルがあります。無線機のつなぎ方や送れないときの調べ方が書いてあります。",
+  "@oobeDoneConnectNote": {
+    "placeholders": {
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "oobeRestore": "バックアップから復元",
+  "trayCloseToTray": "閉じたらトレイに格納",
+  "trayMenuShow": "ウィンドウを表示",
+  "trayMenuHide": "トレイに格納",
+  "trayMenuQuit": "APRSLocus を終了",
+  "beaconFuzz": "位置ぼかし",
+  "beaconFuzzOff": "オフ",
+  "beaconFuzz200m": "約 200 m",
+  "beaconFuzz2km": "約 2 km",
+  "beaconFuzz20km": "約 20 km",
+  "subsTitle": "購読",
+  "subsLead": "局・デジピーター・パケット内の語を監視します。一致したものは下に残ります。",
+  "subsAdd": "購読を追加",
+  "subsKindStation": "局",
+  "subsKindDigi": "デジ",
+  "subsKindKeyword": "キーワード",
+  "subsFieldStation": "コールサイン（SSID 省略可）",
+  "subsFieldDigi": "デジかゲートウェイのコールサイン",
+  "subsFieldKeyword": "パケットに出る語",
+  "subsEmpty": "まだ購読はありません",
+  "subsEmptyNote": "追加すると、一致したパケットがここに出ます。",
+  "subsHitsTitle": "一致した記録",
+  "subsNoHits": "まだ一致はありません。",
+  "subsHitsCount": "{n} 件",
+  "subsClear": "消去",
+  "subsAdded": "{v} を購読しました",
+  "subsExists": "{v} はすでに購読済みです",
+  "subsRemoved": "購読をやめました",
+  "subsMenuOn": "この局を購読",
+  "subsMenuOff": "購読をやめる",
+  "subsCopied": "パケットをコピーしました",
+  "@subsHitsCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@subsAdded": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "@subsExists": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "msgSendId": "送信 ID",
+  "msgOtherSsid": "このメッセージは別の SSID 宛てに届きました。{to} でも本機 ID でも送信できます。",
+  "@msgOtherSsid": {
+    "placeholders": {
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconIncludeLoad": "パソコンの CPU・メモリ使用率",
+  "myOtherSsidLabel": "自分の他の SSID",
+  "ssidCmdActivate": "起動",
+  "ssidCmdBeacon": "ビーコン送信",
+  "ssidCmdStop": "送信停止",
+  "ssidCmdSent": "{call} に送信しました：{cmd}",
+  "ssidCmdNoLink": "リンクが繋がっていないため送信できません",
+  "@ssidCmdSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      },
+      "cmd": {
+        "type": "String"
+      }
+    }
+  },
+  "msgRecvTitle": "メッセージ受信",
+  "msgRecvSsid": "他の SSID 宛てのメッセージも受信",
+  "subsRoleTitle": "何をするか",
+  "subsRoleSource": "自分が発信したもの",
+  "subsRolePath": "中継したもの",
+  "subsPacketTitle": "パケット",
+  "subsPacketAll": "すべて",
+  "subsPacketBeacon": "ビーコン",
+  "subsPacketMessage": "メッセージ",
+  "subsHitSource": "発信",
+  "subsHitPath": "中継",
+  "myOtherSsidNone": "同じコールサインの他の SSID はまだ受信していません",
+  "subsEdit": "購読を編集",
+  "subsNotify": "通知",
+  "subsNotifyTitle": "購読ヒット · {value}",
+  "subsNotifyMore": "ほか {n} 件",
+  "@subsNotifyTitle": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@subsNotifyMore": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "coordFormat": "緯度経度の書式",
+  "coordFormatDec": "十進度",
+  "coordFormatDm": "度分",
+  "coordFormatDms": "度分秒",
+  "mapCenterCoord": "中心の緯度経度",
+  "oobeServerSkip": "スキップ（あとで設定に入力）",
+  "advChannels": "送信先の詳細設定",
+  "codeContributionEncoding": "中国語エンコード",
+  "oobeFeatureTitle": "使う機能",
+  "oobeFeatureDesc": "オフにしたモジュールは設定に出てきません。あとから「設定 → 機能」で変えられます。",
+  "historyOverlay": "履歴の重ね表示",
+  "historyOverlayShare": "画像を共有",
+  "historyOverlayExport": "画像を書き出す",
+  "historyOverlayExportFailed": "画像を書き出せませんでした",
+  "historyOverlayEmpty": "重ねて表示できる履歴がまだありません。",
+  "historyOverlayAll": "すべて表示",
+  "historyOverlaySummary": "{days}/{total} 日 · {km}",
+  "@historyOverlaySummary": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "powerSave": "省電力モード",
+  "powerSaveTip": "GPS は 30 秒ごと、地図上の局のアニメーションも停止します。",
+  "lowBatteryWarn": "バッテリー残量 {level}%。省電力モードにしますか？",
+  "@lowBatteryWarn": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "syncTitle": "クラウド同期",
+  "syncLead": "メッセージと履歴はサーバーに置かれ、端末を替えても戻せます。",
+  "syncAccount": "アカウント",
+  "syncPassword": "パスワード",
+  "syncLogin": "ログイン",
+  "syncLogout": "ログアウト",
+  "syncLoggedIn": "{call} でログイン中",
+  "syncNeedLogin": "先にログイン",
+  "syncMode": "同期方法",
+  "syncModeOff": "オフ",
+  "syncModeManual": "手動",
+  "syncModeAuto": "自動",
+  "syncModeAutoHint": "自動は起動時に一度、その後は上の間隔で動きます。",
+  "syncMessages": "メッセージ",
+  "syncTracks": "履歴",
+  "syncNow": "今すぐ同期",
+  "syncRunDone": "同期しました",
+  "syncClear": "クラウドのデータを消す",
+  "syncClearHint": "サーバー上のこのコールサインのメッセージ・履歴・バックアップを消します。端末側は変わりません。",
+  "syncClearAsk": "クラウドのデータを消しますか？",
+  "syncClearDone": "クラウドのデータを消しました",
+  "syncPlainHint": "接続は平文 HTTP です。パスワードも内容も暗号化されません。",
+  "syncLastAt": "前回の同期",
+  "syncNever": "まだ同期していません",
+  "syncFailed": "同期に失敗しました",
+  "syncTrackSummary": "{days} 日 · {points} 点",
+  "syncMsgSummary": "{n} 件",
+  "syncBackupElsewhere": "クラウドバックアップは「バックアップと復元」ページで扱います。",
+  "syncNoWeb": "ウェブ版では使えません",
+  "syncBusy": "同期中",
+  "backupCloud": "クラウドバックアップ",
+  "backupCloudUpload": "クラウドに保存",
+  "backupCloudRestore": "クラウドから戻す",
+  "backupCloudHint": "クラウドバックアップに履歴は含みません。履歴はクラウド同期が別に保存します。",
+  "backupCloudDone": "クラウドに保存しました",
+  "backupCloudEmpty": "クラウドにまだバックアップがありません",
+  "backupCloudFailed": "クラウド操作に失敗しました",
+  "@syncLoggedIn": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncTrackSummary": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "points": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncMsgSummary": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "syncServer": "サーバー",
+  "syncServerNow": "使用中のアドレス",
+  "syncServerHint": "アドレスを変えると再ログインになります。前のサーバーのデータは移りません。",
+  "syncCloudData": "サーバー上のデータ",
+  "syncAccountHint": "アカウントはサーバーの許可リストにあるもの。APRSNETCN リンクのページと同じです。",
+  "syncContent": "同期する内容",
+  "syncContentHint": "両方オフにするとログインだけになり、送受信しません。",
+  "syncAutoEvery": "自動同期の間隔",
+  "syncEveryMin": "{n} 分",
+  "syncDevicesTitle": "ログイン中の端末",
+  "syncDeviceThis": "この端末",
+  "syncDeviceRemove": "削除",
+  "syncDeviceRemoved": "削除しました。次回の同期には再ログインが必要です。",
+  "syncBackups": "クラウドのバックアップ",
+  "syncBackupsCount": "計 {n} 件",
+  "syncDeviceHint": "このサーバーにログインした端末の一覧です。削除した端末は次回の同期で再ログインが必要です。",
+  "@syncEveryMin": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncBackupsCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "syncNoServer": "先に上の APRSNETCN サーバーのアドレスを入れてください。",
+  "acnHttpPort": "HTTP ポート",
+  "updatePkgWelcomeTitle": "バージョン {v} へようこそ",
+  "updatePkgWelcomeBody": "新しいバージョンをインストールしました。今回のパッケージは「ダウンロード」に残っています。別の端末に入れるなら残し、容量を空けるなら削除してください。",
+  "updatePkgInDownloads": "ダウンロード内",
+  "updatePkgRemember": "次回から同じように処理する",
+  "updatePkgDelete": "パッケージを削除",
+  "updatePkgKeep": "残しておく",
+  "updatePkgKept": "パッケージは「ダウンロード」に残しました",
+  "updatePkgSigOk": "署名を確認済み",
+  "updatePkgSigBad": "パッケージの署名がこの端末と一致しないため削除しました。公式の経路から取り直してください。",
+  "updatePkgSigUnknown": "パッケージの署名を読めなかったため削除しました。もう一度ダウンロードしてください。",
+  "updatePkgNoFile": "「ダウンロード」にこのパッケージが見つかりません。もう一度ダウンロードしてください。",
+  "updatePkgAction": "更新パッケージ",
+  "updatePkgAfterUpdate": "更新したあと",
+  "updatePkgActionAsk": "毎回たずねる",
+  "updatePkgActionDelete": "自動で削除",
+  "updatePkgActionKeep": "常に残す",
+  "@updatePkgWelcomeTitle": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "updatePkgSigChecking": "署名を確認しています",
+  "updatePkgSigMismatch": "署名がこの端末と一致しません",
+  "updateSigMismatchTitle": "署名が一致しません - 上書きできません",
+  "updateSigMismatchHelp": "この APK は端末にインストールされている APRSLocus と署名が異なるため、Android は上書きインストールを拒否します。2.2.0 で署名を変更しました。2.1.x 以前の場合は、先に「バックアップ」でデータを書き出し、旧版をアンインストールしてから新しい APK をインストールしてください。",
+  "updateSigGoBackup": "先にバックアップ",
+  "updatePkgSigUnchecked": "署名を読み取れません",
+  "connectingChannel": "{name} に接続しています",
+  "@connectingChannel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "updatePkgWhatsNew": "このバージョンの変更点",
+  "updatePkgWelcomeHello": "新しいバージョンをインストールしました。",
+  "updatePkgDeleteTitle": "インストーラーを残しますか",
+  "powerSaveOn": "省電モードがオンです",
+  "powerSaveTurnOff": "省電モードをオフ",
+  "powerSaveNotice": "画面に表示する",
+  "msgResend": "メッセージの再送",
+  "msgResendTip": "相手から受領通知が来ないときに再送します。",
+  "msgResendGap": "再送の間隔",
+  "msgResendTimes": "再送の回数",
+  "msgResendSeconds": "{n} 秒ごと",
+  "msgResendCount": "{n} 回",
+  "msgResendPlan": "{gap} 秒ごとに再送 · 最大 {max} 回",
+  "msgResendWaiting": "{s} 秒後に再送 · 再送済み {done}/{max}",
+  "msgResendFailed": "{max} 回再送したが受領通知なし",
+  "msgResendOk": "{times} 回の再送で受領通知",
+  "@msgResendSeconds": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendPlan": {
+    "placeholders": {
+      "gap": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendWaiting": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      },
+      "done": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendFailed": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendOk": {
+    "placeholders": {
+      "times": {
+        "type": "String"
+      }
+    }
+  },
+  "lowBatteryAsk": "バッテリー低下時に確認",
+  "msgResendTapRetry": "タップで再送",
+  "msgResendNoLink": "使える回線がないため送れません。",
+  "msgResendStopped": "再送を中止",
+  "rigLinkTitle": "Hamlib（PC専用）",
+  "rigLinkLead": "rigctld 経由で周波数・モード・PTT を制御します。ローカル rigctld は Windows / Linux / macOS のみ。スマートフォンは同じ LAN 上の PC / Raspberry Pi の rigctld に接続できます。",
+  "rigConnection": "接続",
+  "rigAddr": "アドレス",
+  "rigAddrHint": "rigctld が動くホスト",
+  "rigStatus": "状態",
+  "rigFreqMhz": "周波数 (MHz)",
+  "rigMode": "モード",
+  "rigControl": "操作",
+  "rigApply": "無線機に設定",
+  "rigPttTest": "3 秒送信",
+  "rigConnectNow": "接続",
+  "rigTxLink": "送信",
+  "rigKeyTxTitle": "送信中に PTT を押す",
+  "rigTxMode": "送信モード",
+  "rigTxModeKeep": "変更しない",
+  "rigTxFreq": "送信周波数",
+  "rigDaemonCard": "ローカル rigctld（PC専用）",
+  "rigDesktopOnlyHint": "スマートフォン / タブレットではローカル rigctld を起動できません。下の「接続」に同じ LAN 上の PC / Raspberry Pi を指定してください。上級者は Termux で rigctld を動かし 127.0.0.1 を指定することもできます。",
+  "rigDaemonSwitch": "APRSLocus から起動",
+  "rigDaemonReuse": "既存の rigctld を再利用",
+  "rigDaemonReuseHint": "ポートに既に rigctld がある場合は、同じ COM ポートを奪い合う二つ目のプロセスを起動せず、それに接続します。他のアプリも同じ TCP ポートへ接続してください。",
+  "rigDaemonReused": "実行中（既存を再利用）",
+  "rigDaemonEnableHint": "オンにした場合のみ型番・シリアルポート・ボーレートが必要です。スマートフォン/タブレットでは使えません。",
+  "rigDaemonModel": "機種番号",
+  "rigDaemonDevice": "シリアルポート",
+  "rigDaemonBaud": "ボーレート",
+  "rigDaemonPickModel": "型番を一覧から選ぶ",
+  "rigDaemonNoModels": "型番一覧を取得できません。rigctld を確認するか、番号を直接入力してください。",
+  "rigScanPorts": "シリアルポートを検索",
+  "rigNoPorts": "シリアルポートが見つかりません。手動で入力してください。",
+  "rigDaemonPtt": "PTT 方法",
+  "rigAdvanced": "詳細設定（ボーレート / PTT / ポート）",
+  "rigDaemonLog": "rigctld ログ",
+  "rigDaemonLogEmpty": "出力なし",
+  "rigDaemonState": "実行状態",
+  "rigDaemonRunning": "実行中",
+  "rigDaemonStopped": "停止中",
+  "rigDaemonStarting": "起動中…",
+  "rigDaemonExe": "プログラム",
+  "rigDaemonRestart": "rigctld を再起動",
+  "rigDaemonNoBinary": "rigctld が見つかりません。Hamlib を入れるか、上のアドレスを使ってください。",
+  "rigDaemonNoModel": "先に機種番号を入れてください。",
+  "rigDaemonInUse": "TCP ポートが占有されていますが、接続テストに失敗しました。占有しているのが rigctld か確認するか、別のポートを選んでください。",
+  "rigDaemonExited": "rigctld が起動してすぐ終了しました。機種番号かシリアルポートを確認してください。",
+  "rigDaemonPortBusy": "シリアルポートが他のプログラムに占有されています（Windows の COM ポートは排他）。WSJT-X / flrig / HRD など、そのポートを使っているプログラムを終了するか、すべてこの rigctld の TCP ポートへ接続してください。",
+  "rigDaemonTimeout": "rigctld は動いていますが、ポートに繋がりません。",
+  "rigDaemonFailed": "rigctld が起動できません。",
+  "rigDaemonUnsupported": "この環境では rigctld を起動できません。",
+  "rigDaemonPort": "ポート",
+  "ossHamlib": "Hamlib · 無線機制御",
+  "ossAllLicenses": "オープンソースライセンス",
+  "ossView": "表示",
+  "ossBundledNote": "Windows インストーラには Hamlib の rigctld が同梱されています（GPL-2.0-or-later）。",
+  "onAirTitle": "On-Air Friends",
+  "onAirOff": "オフ",
+  "onAirNoFreq": "周波数が未設定",
+  "onAirNeedServer": "APRS サーバーに接続してください",
+  "onAirFriendCount": "{n} 局",
+  "onAirLead": "守聴周波数をビーコンのコメントに載せると、On-Air Friends をオンにしている人に見えます。",
+  "onAirEnable": "On-Air Friends をオン",
+  "onAirFreq": "守聴周波数",
+  "onAirMode": "モード",
+  "onAirExtra": "追加情報",
+  "onAirExtraHint": "アンテナ・出力など。空でも可",
+  "onAirLegacyCompat": "旧版との互換",
+  "onAirLegacyCompatHint": "旧版の OAF: セグメントも併記し、2.1.5 以前のクライアントでも読めるようにします（コメントは長くなります）。",
+  "onAirSave": "保存",
+  "onAirSaved": "保存しました",
+  "onAirFreqBad": "周波数は 145.500 のように入力",
+  "onAirFriends": "オンエアの局",
+  "onAirEmpty": "30 分以内にオンエアの局はいません。",
+  "onAirFilterFreq": "周波数で絞り込む",
+  "onAirFilterAll": "すべて",
+  "onAirQso": "交信の約束",
+  "onAirQsoHint": "交信の約束を一言",
+  "onAirQsoSend": "送信",
+  "onAirQsoSent": "送信しました",
+  "onAirQsoNoLink": "メッセージのリンクが未接続です。「サーバー」で接続してください。",
+  "onAirTtlNote": "30 分以内に受信した局だけを表示します。",
+  "@onAirFriendCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "satQso": "衛星 QSO",
+  "satLead": "星暦を同期して衛星を選ぶと、次のパスがビーコンに付きます。",
+  "satSync": "星暦を同期",
+  "satSyncOk": "星暦を更新しました",
+  "satSyncFail": "星暦を取得できませんでした。後でもう一度",
+  "satSatellite": "衛星",
+  "satNextPass": "次のパス",
+  "satPass": "{pass} · 最大 {el}°",
+  "satNoPass": "24 時間以内にパスなし",
+  "satNeedSync": "先に星暦を同期",
+  "satEstimate": "パス時刻は星暦からの推算で、数分ずれることがあります。",
+  "satFriend": "{name} {pass}",
+  "@satPass": {
+    "placeholders": {
+      "pass": {
+        "type": "String"
+      },
+      "el": {
+        "type": "String"
+      }
+    }
+  },
+  "@satFriend": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "pass": {
+        "type": "String"
+      }
+    }
+  },
+  "onAirSameFreq": "{n} 局が同周波",
+  "@onAirSameFreq": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "mapOnlyOnAir": "On-Air 友台のみ",
+  "satAddTle": "衛星を追加",
+  "satTlePaste": "3 行を貼り付け：名前と 2 行のデータ",
+  "satTleBad": "TLE の形式が違います",
+  "satDelete": "削除",
+  "satCustom": "カスタム",
+  "featureModeTitle": "モードと機能",
+  "featureModeDesc": "標準・軽量・簡易・APRS 衛星モードとモジュールの切り替え",
+  "featureModes": "モード",
+  "satMode": "APRS 衛星モード",
+  "satModeDesc": "パス・ドップラー・衛星周波数。RF パスは衛星パス（既定 ARISS）。",
+  "satModeOpen": "衛星パネルを開く",
+  "satElevation": "仰角",
+  "satRange": "距離",
+  "satRangeRate": "距離変化率",
+  "satUplink": "アップリンク",
+  "satDownlink": "ダウンリンク",
+  "satDoppler": "ドップラー補正",
+  "satPath": "衛星パス",
+  "satPathHint": "衛星モードでは TNC / オーディオの RF パスをこの値にします（ISS APRS は ARISS）。",
+  "satCopyDown": "ダウンリンクをコピー",
+  "satUseAsOnAir": "自分の受信周波数にする",
+  "satAos": "出現",
+  "satLos": "消失",
+  "satNoPosition": "位置情報が必要です。",
+  "satDopplerHint": "アップリンクは衛星到達時に公称周波数になるよう補正し、ダウンリンクは受信周波数に追従します。",
+  "satCopied": "コピーしました",
+  "satPoint": "衛星を指す",
+  "satPointHint": "矢印に合わせて端末を回し、仰角の高さまで持ち上げます。",
+  "satPointNoCompass": "この端末にはコンパスがないため、相対方向を表示できません。",
+  "satPointBelow": "衛星は地平線の下です。次のパスを待ってください。",
+  "satPointTurnRight": "右へ",
+  "satPointTurnLeft": "左へ",
+  "satPointAligned": "方向一致",
+  "satPointElev": "見上げる",
+  "satPointTarget": "目標方位",
+  "satMini": "ミニ窓",
+  "satMiniOn": "ミニ窓を表示中 - 他のアプリからもワンタップ送信",
+  "satMiniOff": "ミニ窓を閉じました",
+  "satMiniPermission": "ミニ窓には「他のアプリの上に重ねて表示」権限が必要です",
+  "satMiniUnsupported": "ミニ窓は Android のみ対応",
+  "satMiniTip": "オンにすると他のアプリの上に小窓が浮かび、パスまでの残り時間・方位/仰角・ドップラー補正した周波数・ワンタップ送信が使えます。",
+  "satSent": "送信しました",
+  "satCatalog": "衛星カタログ",
+  "satPasses": "パス一覧",
+  "satFavorites": "お気に入り",
+  "satFavHint": "パス一覧はお気に入りの衛星だけを計算します。☆ で追加できます。",
+  "satNoFavorites": "お気に入りがありません。☆ で追加するとパス一覧に表示されます。",
+  "satFavAprs": "APRS 衛星をお気に入り",
+  "sat24h": "24 時間",
+  "sat48h": "48 時間",
+  "sat72h": "72 時間",
+  "satAutoDoppler": "ドップラー自動補正",
+  "satAutoDopplerHint": "パス中は 2 秒ごとにドップラー補正したダウンリンクを無線機へ送ります（rigctld 必須）。",
+  "satTransponders": "トランスポンダ",
+  "satNoTransponders": "この衛星の内蔵トランスポンダはありません。アップリンク/ダウンリンクを手入力してください。",
+  "satApply": "適用",
+  "satRigOff": "無線機未接続：「無線機制御」で rigctld に接続してください",
+  "satHeading": "向き",
+  "satPhonePitch": "端末の仰角",
+  "satTone": "トーン",
+  "satTune": "無線機に合わせる",
+  "satLinkNeeded": "衛星には TNC / オーディオの RF リンクが必要です（現在はネットワーク）。",
+  "satAosNow": "衛星が出現しました！",
+  "satInPass": "パス中",
+  "satWaitAos": "パス待ち",
+  "satPassOver": "パス終了",
+  "onAirModeCustom": "カスタム",
+  "onAirModeCustomHint": "モード（例：FM）",
+  "onAirModeBad": "モードは英数字と + / . だけ",
+  "qsyRequest": "QSY リクエスト",
+  "qsySetMine": "自分の受信周波数にする",
+  "qsySetDone": "受信周波数に設定しました",
+  "qsyAuto": "相手が自動 QSY を要求（拒否できます）",
+  "qsyNow": "相手が即時 QSY を要求",
+  "qsyManual": "相手が手動 QSY を要求",
+  "oobeAdImport": "APRSdroid から読み込む",
+  "oobeAdImportHint": "APRSdroid を使っていましたか？書き出した .aprs ファイルを選ぶと、コールサイン・SSID・passcode・サーバーをまとめて引き継げます。",
+  "oobeAdImportOk": "APRSdroid の設定を読み込みました",
+  "oobeAdImportBad": "APRSdroid の設定ファイルではありません（.aprs ファイルを選んでください）",
+  "oobeAdImportRead": "ファイルを読み込めませんでした。もう一度選択してください。",
+  "oobePasscodeAuto": "コールサインから passcode を計算",
+  "oobePasscodeAutoHint": "APRS-IS の passcode はコールサインから公開の規則で計算でき、申請は不要です。受信のみなら空欄（-1）のままで構いません。",
+  "oobePasscodeAutoDone": "コールサインに合わせて passcode を入力しました",
+  "oobeChinaTitle": "中国本土の運用者（任意）",
+  "oobeChinaDesc": "操作免許をお持ちならここで確認できます。成功すると「無線機」ページに記録され、APRS-IS passcode を自動生成して入力します。証明書がない、または確認しない場合はスキップしてください（空欄＝受信のみ）。",
+  "oobeChinaVerify": "操作免許を確認",
+  "oobeChinaConsent": "姓名と証明書番号を今回の照会に送信することに同意します",
+  "oobeChinaDone": "確認できました。passcode を自動生成して入力しました。",
+  "oobeChinaOtherCall": "証明書の登録コールサインが入力と異なるため、証明書側を入力しました。",
+  "oobeChinaNeedCall": "先に上の欄へコールサインを入力してください。",
+  "settingsSearch": "設定を検索",
+  "settingsSearchEmpty": "一致する設定がありません",
+  "settingsResults": "検索結果",
+  "settingsSectionDaily": "無線機と接続",
+  "settingsSectionDisplay": "表示とデータ",
+  "settingsSectionFeatures": "機能",
+  "settingsSectionSystem": "システムと更新",
+  "settingsSectionSupport": "バックアップとサポート",
+  "themeDesc": "配色 · アイコン · フォント",
+  "oobeChinaPrompt": "B コールサインを検出しました。操作免許を確認すると、APRS-IS passcode を自動生成して入力します。",
+  "oobeChinaVerifyFree": "操作免許を確認（passcode 自動生成）",
+  "oobeChinaSkipHint": "確認しなくても続行できます。passcode を空欄にすると受信のみになります。",
+  "oobeChinaNoService": "このビルドには操作免許の照会サービスが設定されていないため、オンライン確認はできません。passcode を空欄（受信のみ）にするか、「無線機」ページで後で再試行してください。",
+  "settingsLayoutTitle": "レイアウト",
+  "settingsLayoutList": "リスト",
+  "settingsLayoutClassic": "クラシックカード",
+  "cracPasscodeGenerated": "コールサインから APRS-IS passcode を生成しました",
+  "settingsContents": "目次",
+  "msgTxPath": "メッセージ送信経路",
+  "msgTxPathTip": "ダイレクトメッセージ、一斉送信、位置照会、ACK はこの経路から送ります。位置/状態ビーコンは上の送信設定に従います。",
+  "beaconRateSection": "送信頻度",
+  "beaconContentSection": "送信内容",
+  "beaconStatusSection": "動作状況",
+  "chatNew": "新規",
+  "chatSearchHint": "会話またはコールサインを検索",
+  "chatNoResult": "一致する会話がありません",
+  "telemetryWaiting": "テレメトリを待機中",
+  "telemetryRawOnly": "パラメータ定義未受信のため生値を表示",
+  "telemetryAnalog": "アナログ",
+  "telemetryBits": "デジタル",
+  "telemetryProject": "プロジェクト",
+  "aprsTelemetry": "テレメトリ",
+  "startTitle": "はじめに",
+  "quickTipsTitle": "よく使う操作",
+  "tipMapGestures": "地図：局をタップで詳細、長押しでクイックメッセージ、ピンチでズーム。",
+  "tipChatGestures": "会話：左スワイプで削除、長押しで管理、右上の＋で新規会話・一斉送信・グループ。",
+  "tipMessageActions": "メッセージ：吹き出しを長押しでコピー・翻訳・再送、失敗した吹き出しをタップで再試行。",
+  "tipCopyRaw": "パケット / ログ：任意の行を長押しで生フレームをコピー。",
+  "tipSettingsSearch": "設定：上部の検索、またはサブページ右上の目次で項目へ移動できます。",
+  "tipBeacon": "位置送信：先に回線を接続して測位し、地図またはメッセージ頁の送信ボタンを押します。",
+  "chatEmptyHint": "右上の＋で新しい会話を始めるか、左から既存の会話を選びます。",
+  "chatNoConvHint": "右上の＋から新しい会話・一斉送信・グループを作成できます。",
+  "codeContributionK10": "UV-K10 Pro Bluetooth APRS",
+  "codeContributionsSource": "GitHub リポジトリから取得 · オンライン時に自動更新",
+  "quickTexts": "定型文",
+  "quickTextsHint": "タップで即送信、長押しで入力欄に挿入",
+  "quickTextsEmpty": "定型文がありません。右の「管理」から追加",
+  "quickTextsManage": "定型文を管理",
+  "quickTextsAddHint": "定型文を入力（最大 67 文字）",
+  "miniShowItems": "小窓の表示項目",
+  "miniShowItemsHint": "小窓に表示する項目を選択。衛星モードではパスまでの残り時間・方位・仰角も表示されます。",
+  "miniStyle": "小窓のスタイル",
+  "miniStyleStandard": "標準",
+  "miniStyleCompact": "コンパクト",
+  "miniStyleLarge": "大",
+  "miniBeaconCountdown": "送信カウントダウン",
+  "packetLive": "リアルタイム更新中",
+  "packetPaused": "リアルタイム更新を一時停止",
+  "packetResume": "再開",
+  "packetCopyFiltered": "絞り込み結果をコピー",
+  "mapSourcesTitle": "地図データ提供",
+  "mapSourcesDesc": "地図とタイルは以下のサービスによるものです（ベクター地図はクライアント側で描画）。APRS 局を地図で見られるのはこれらのおかげです。",
+  "osMapSources": "地図ソース",
+  "osMapSourcesDesc": "Amap · Tencent · Baidu · Tianditu · OpenStreetMap · CARTO · Esri · OpenTopoMap",
+  "tncFramingText": "無線機テキスト出力（直接読取）",
+  "tncFramingTextHint": "TNC ではありません。無線機の PC / GPS ポートが「ヘッダ行 + 情報行」の2行テキストを直接出力し、アプリがそのまま読み取ります（AX.25 も KISS も使いません）。受信専用で、受信したパケットは地図表示とゲートウェイ転送に使えます。",
+  "onAirTtlMinutes": "時間範囲（分）",
+  "onAirMaxKm": "距離範囲（km、0 = 無制限）",
+  "onAirRangeHint": "範囲内の友台のみ表示します。距離は自局の位置で計算し、座標のない友台は距離で絞り込みません。",
+  "gpsAdaptive": "静止時に間隔を延長",
+  "gpsAdaptiveHint": "低速・静止時は GPS サンプリングを 5〜15 秒に延ばし、動き出すと上の間隔に戻します。省電力・発熱対策。",
+  "k10TxSchedule": "計時方法",
+  "k10TxScheduleFollow": "アプリのタイマーに従う",
+  "k10TxScheduleIndependent": "独立タイマー",
+  "k10TxInterval": "独立間隔（秒）",
+  "k10TxFollowHint": "追従モード：アプリの自動ビーコン送信時に K10 も RF で 1 フレーム送信します。アプリ自体が RF の場合は重複送信しません。",
+  "k10TxIndependentHint": "独立モード：K10 は独自の間隔で送信します（アプリの自動送信スイッチに依存しません）。無線機の最短信标間隔は引き続き適用されます。",
+  "k10TxFollowNeedsApp": "先にホームで「自動送信」をオンにしてください。追従タイマーの元になります。",
+  "k10TxFollowUseIndependent": "アプリの送信元が既に RF のため、追従モードは重複送信になります。独立タイマーにするか送信元を変更してください。",
+  "k10TxDuplicateRf": "アプリの「RF ビーコン」がオンのため、K10 の独立タイマーを足すと重複します。先に RF ビーコンをオフにしてください。",
+  "k10TxMessage": "メッセージ",
+  "autoPerf": "自動パフォーマンスモード",
+  "autoPerfHint": "フレーム落ちが続くと磨砂ガラスとパルスアニメを自動で止め、回復後に戻します。オフにすると現在の見た目を維持します。",
+  "k10GuideTitle": "K10 Pro かんたんガイド",
+  "k10GuideConnect": "無線機を接続",
+  "k10GuideConnectHint": "無線機の Bluetooth をオンにし、接続中のメーカーアプリを閉じてから、機器ページで K10 Pro を検索して接続します。",
+  "k10GuidePrepare": "無線メッセージの準備",
+  "k10GuideReadHint": "無線機の Bluetooth 書き込み画面を開き、設定を読み取ります。",
+  "k10GuideCallCompare": "コールサイン（アプリ / 無線機）",
+  "k10GuideEnableHint": "この接続中、通常のメッセージは K10 Pro で送信します。位置情報は位置設定で選んだ経路を使います。",
+  "k10GuideTest": "テストメッセージを送信",
+  "k10GuideTestHint": "両方の無線機で同じ APRS 周波数を使い、相手側で APRS 受信をオンにします。メッセージ画面で完全なコールサインと SSID を入力し、hello など短い文を送ります。",
+  "k10GuidePreamble": "無線機の APRS プリアンブルを確認してください。初回は 300 ms を目安にします。",
+  "k10GuideNativeReply": "アプリの受領確認を有効にする前に、無線機の自動返信をオフにしてください。",
+  "k10GuideHeader": "無線機の APRS 設定にあるコールサイン、宛先、パスを確認してください。",
+  "k10GuideUnavailable": "無線送信は利用できません。機器ページの状態を確認してください。",
+  "k10AdvancedTitle": "送信・中継・ゲートウェイの詳細",
+  "k10SmsEnable": "この接続で無線メッセージを有効にする",
+  "k10SmsRoute": "K10 Pro の無線で送信",
+  "k10SmsReady": "無線メッセージを送信できます",
+  "k10SmsSetupHint": "ガイドを開いて接続と無線メッセージの設定を確認してください。",
+  "k10SmsBytesHint": "無線メッセージにはバイト数の上限があります。本文または中継パスを短くしてください。",
+  "k10SmsInvalid": "宛先の完全なコールサインとメッセージ形式を確認してください。",
+  "k10SmsQueued": "無線送信待ち",
+  "k10SmsAck": "相手から受領確認を受信",
+  "k10SmsRouteChanged": "送信経路が変わりました。確認してから再送信してください。",
+  "k10TopoTitle": "K10 Pro 接続図",
+  "k10TopoBle": "Bluetooth 接続済み",
+  "k10TopoUsb": "USB 接続済み · 設定と履歴",
+  "k10TopoRf": "近くの無線局",
+  "k10TopoReceiving": "リアルタイム受信可能",
+  "k10TopoActivity": "送受信の状況",
+  "k10TopoRx": "受信したネイティブパケット",
+  "k10TopoTx": "無線機が受け付けた送信",
+  "k10TopoQueue": "送信待ち",
+  "k10TopoSubmitting": "無線機に送信を依頼中",
+  "k10TopoLastSms": "最新の無線メッセージ",
+  "k10InteropTitle": "K10 連携",
+  "k10InteropMode": "ビーコン送信の主体",
+  "k10ModeRadio": "無線機が送信（推奨）",
+  "k10ModeApp": "アプリ計時（実験）",
+  "k10AutoFeed": "位置を自動同期",
+  "k10AutoFeedHint": "接続中は 30 秒ごとにスマホの位置を無線機へ書き込みます（無線機の画面に表示）。ビーコンは無線機自身の周期で送信します。",
+  "k10AppModeHint": "計時とパケット生成はアプリ、K10 は RF 出力のみ（純正 8.01.49 限定）。無線機側の定時ビーコンは 0 にしてください。",
+  "k10RfExtensionsHint": "実験的な RF 拡張：今回の接続中のみ有効です。機器がビジーの場合は破棄し、自動再送しません。ダウンリンクには全体設定の双方向 iGate と一致するコールサインが必要です。元の AX.25 フレームのみ中継できます。",
+  "rfRelayTitle": "RF 中継と受信確認",
+  "rfRelayHint": "TNC、音声/WLAN、K10 は中継ルールを共有します。RF リンクを一つ選択してください。ダウンリンクは既存の双方向 iGate 設定を使用し、切断後は中継を再度有効にします。",
+  "rfK10Arm": "今回の接続で共通中継と iGate を許可",
+  "rfK10Hint": "中継、許可リスト、受信確認は「設定 → デバイス → RF 中継と受信確認」で設定します。K10 は APP モード、同じコールサイン、内部ビーコンタイマーの無効化が必要です。",
+  "k10RfDigi": "デジピーター（RF → RF）",
+  "k10RfWideLimit": "WIDE の最大クラス n",
+  "k10RfWideHint": "既定は WIDE1-1 のみです。WIDE2〜WIDE7 も選択できますが、チャネル混雑を避けるため地域の APRS 中継計画に従って設定してください。",
+  "k10RfGate": "iGate ダウンリンク（APRS-IS → RF）",
+  "k10RfAllowlist": "位置ビーコンの許可コールサイン（カンマ区切り、確定で適用）",
+  "k10RfAutoAck": "RF 自動 ACK",
+  "k10RfBeaconFeedback": "RF ビーコン受信確認",
+  "k10RfWaitIngress": "RF ゲートウェイの受信を待っています（120 秒）",
+  "k10RfIngress": "RF ゲートウェイでの受信を検出",
+  "k10RfNoIngress": "RF ゲートウェイからの受信確認なし（送信失敗とは限りません）",
+  "k10RfWaitAck": "メッセージ ACK を待っています（5 分）",
+  "k10RfAck": "メッセージ ACK を受信",
+  "k10RfRej": "メッセージ REJ を受信",
+  "k10RfNoAck": "ACK 未確認（配信失敗とは限りません）",
+  "k10RfTxAccepted": "リンクが送信要求を受理しました（配信確認ではありません）",
+  "k10RfTxUnconfirmed": "送信未確認。無線機と接続を確認してください",
+  "rfDigiConfirmTitle": "RF 中継を有効にしますか？",
+  "rfDigiConfirmBody": "他局のパケットをそのまま RF で中継し、ローカルチャンネルを占有します。法令と免許の範囲内か確認してください。この接続のみ有効です。",
+  "rfForwardCallsHint": "例: N0CALL, BG7LZQ-9（空 = ダウンリンクビーコンなし）",
+  "rfBlockMode": "先に「アプリ計時」へ切り替え",
+  "rfBlockLink": "先に無線機へ接続",
+  "rfBlockConsent": "「RF 送信」の同意がありません",
+  "rfBlockNoSnapshot": "先に APRS 設定で設定を読み込む",
+  "rfBlockFirmware": "純正 8.01.49 のみ",
+  "rfBlockStale": "設定が古いので再読み込み",
+  "rfBlockInterval": "無線機の定時ビーコンを 0 に設定",
+  "rfBlockCall": "無線機のコールサインがアプリと不一致",
+  "rfBlockUncertain": "前回送信結果が不明。再接続して再試行",
+  "clockMode": "クロックモード",
+  "clockModeDesc": "横向き表示：コールサイン・UTC・伝搬",
+  "clockLayout": "レイアウト",
+  "clockLayoutClassic": "クラシック2列",
+  "clockLayoutMinimal": "ミニマル大時計",
+  "clockLayoutRetro": "レトロパネル",
+  "clockStyle": "スタイル",
+  "clockStyleDark": "ディープスペース",
+  "clockStyleAmber": "アンバー",
+  "clockShowSeconds": "秒を表示",
+  "clockShowLocal": "ローカル時刻",
+  "clockShowDate": "日付を表示",
+  "clockShowGrid": "グリッドを表示",
+  "clockShowBands": "バンド状況を表示",
+  "clockShowStats": "受信統計を表示",
+  "clockApply": "適用",
+  "clockLayoutHamclock": "HamClock ボード",
+  "clockBoardMode": "ボードモード",
+  "clockBoardStandard": "標準",
+  "clockBoardContest": "コンテスト",
+  "clockBoardPropagation": "伝搬",
+  "viewOnAprsTv": "APRS.tv で見る",
+  "viewOnOtherMaps": "他の地図で見る",
+  "mapGoogle": "Google マップ",
+  "mapOsm": "OpenStreetMap",
+  "mapAmap": "高徳マップ",
+  "mapBaidu": "百度マップ",
+  "featureLight": "軽量モード",
+  "featureLightDesc": "地図を常時表示したまま、タブだけの簡易構成。ドラッグ式パネル・浮層・フローティングナビはありません。",
+  "featureLightBlocks": "軽量モードではモジュールはオフです。標準またはクラシックモードに戻してから選んでください。"
+}

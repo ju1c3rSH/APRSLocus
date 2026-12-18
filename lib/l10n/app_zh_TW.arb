@@ -76,9 +76,21 @@
   "maxSpeedTiers": "最多 5 個速度檔",
   "iconDefaultMySymbol": "圖示 · 預設(我的符號)",
   "iconNamed": "圖示 · {name}",
-  "@iconNamed": {"placeholders": {"name": {"type": "String"}}},
+  "@iconNamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "everyNSeconds": "每 {sec} 秒",
-  "@everyNSeconds": {"placeholders": {"sec": {"type": "String"}}},
+  "@everyNSeconds": {
+    "placeholders": {
+      "sec": {
+        "type": "String"
+      }
+    }
+  },
   "tierIdleTitle": "編輯 · 靜止/低速檔",
   "tierSpeedTitle": "編輯 · 速度檔",
   "minSpeedKmh": "最低速度 (km/h)",
@@ -98,11 +110,29 @@
   "weatherWidget": "天氣元件",
   "groupChatLabel": "群組聊天",
   "nItems": "{n} 個",
-  "@nItems": {"placeholders": {"n": {"type": "String"}}},
+  "@nItems": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "nMessages": "{n} 條",
-  "@nMessages": {"placeholders": {"n": {"type": "String"}}},
+  "@nMessages": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "confirmDeleteMessages": "確定要刪除全部 {n} 條聊天記錄嗎？此操作不可恢復。",
-  "@confirmDeleteMessages": {"placeholders": {"n": {"type": "String"}}},
+  "@confirmDeleteMessages": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "weatherSimFollowLive": "跟隨即時",
   "wxClear": "晴",
   "wxCloudy": "多雲",
@@ -120,15 +150,48 @@
   "restartWizardButton": "重新執行",
   "pasteAprsPacketHint": "貼上原始 APRS 封包，如：\\nBV2XYZ>APRS,TCPIP*:!3904.25N/11624.44E>測試台",
   "beaconsSentCount": "{n} 次",
-  "@beaconsSentCount": {"placeholders": {"n": {"type": "String"}}},
+  "@beaconsSentCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "myBadgesAndAchievements": "我的徽章與成就",
   "quitApp": "結束應用程式",
   "quitAppDesc": "結束後 APRSlocus 將停止定位上報與背景接收，並結束行程。",
   "symCar": "汽車",
+  "openInBrowser": "在瀏覽器開啟",
+  "badgeWall": "徽章牆",
+  "achievementWall": "成就牆",
+  "mapTypeCartoPositron": "Carto Positron(淺色向量)",
+  "mapTypeCarto": "Carto 淺色",
+  "mapTypeCartoDark": "Carto 深色",
+  "mapTypeCartoVoyager": "Carto 航行者",
+  "mapTypeOsm": "OSM 標準",
+  "mapTypeOsmHot": "OSM 人道",
+  "mapTypeOpenTopo": "OpenTopo 地形",
+  "terrainGroup": "地形",
+  "mapTypeEsriTopo": "Esri 地形(等高線)",
+  "mapTypeEsriRelief": "Esri 地形浮雕",
+  "mapTypeEsriHillshade": "Esri 山體陰影",
+  "tiandituGroup": "天地圖",
+  "mapTypeTianditu": "天地圖 向量",
+  "mapTypeTiandituImg": "天地圖 影像",
+  "mapTypeTiandituTer": "天地圖 地形",
+  "mapTypeEsriStreet": "Esri 街道",
+  "mapTypeEsriSat": "Esri 影像",
+  "simulatedKeepAlive": "模擬位置 · 背景保活",
   "symCatEmergency": "應急救援",
   "symSmallAircraft": "小型飛機",
   "myPositionSet": "已設定我的位置，網格 {grid}",
-  "@myPositionSet": {"placeholders": {"grid": {"type": "String"}}},
+  "@myPositionSet": {
+    "placeholders": {
+      "grid": {
+        "type": "String"
+      }
+    }
+  },
   "tierIdleShort": "靜止/低速",
   "symHouse": "房屋",
   "symPerson": "人",
@@ -199,6 +262,9 @@
   "languageZh": "中文",
   "languageEn": "English",
   "languageZhTw": "繁體中文",
+  "languageJa": "日本語",
+  "languageId": "Bahasa Indonesia",
+  "languageEs": "西班牙語",
   "displaySettings": "顯示設定",
   "uiScale": "介面縮放",
   "reloadUi": "重新載入介面",
@@ -226,6 +292,9 @@
   "forwardingPath": "轉發路徑",
   "relatedStations": "相關臺站",
   "openInMap": "在地圖檢視",
+  "openInOvital": "在奧維地圖開啟",
+  "ovitalOpened": "已在奧維互動地圖中定位",
+  "ovitalFallback": "未能連線奧維：請先在奧維「設定 → 進階」開啟 Web 第三方介面（預設連接埠 57699）；座標已複製，可貼到奧維搜尋框。",
   "navigate": "導航",
   "messageSent": "訊息已傳送",
   "enterMessage": "輸入訊息",
@@ -245,7 +314,7 @@
   "restartWizard": "重新執行設定精靈",
   "restartWizardTitle": "重新執行設定精靈？",
   "oobeFilterTitle": "選擇接收地區",
-  "oobeFilterDesc": "預設只接收中國呼號臺站，可按需新增其他國家/地區",
+  "oobeFilterDesc": "勾選要接收的國家/地區；不勾選則接收全部臺站，不做限制",
   "oobeWelcomeTitle": "歡迎使用 APRSlocus",
   "oobeWelcomeRealMap": "即時地圖",
   "oobeWelcomeGps": "GPS 定位上報",
@@ -253,7 +322,7 @@
   "oobeWelcomeIs": "連線至 APRS-IS",
   "oobeCallTitle": "你的呼號",
   "oobeSymbolTitle": "選擇臺站符號",
-  "oobeServerTitle": "連線 APRS-IS 伺服器",
+  "oobeServerTitle": "伺服器（可選）",
   "weatherData": "氣象資料",
   "fmoInfo": "FMO 臺站資訊",
   "aprslocusInfo": "APRSlocus 資訊",
@@ -275,13 +344,13 @@
   "invalidCoords": "請輸入有效的經緯度和半徑",
   "filterSaved": "篩選已儲存並套用",
   "stationsShown": "臺站",
-  "settingsDesc": "設定電臺、定位與連線",
+  "settingsDesc": "電台、定位、鏈路與資料",
   "radioCat": "電臺",
   "radioCatDesc": "呼號 · SSID · 符號",
   "beaconCat": "定位上報",
   "beaconCatDesc": "GPS · 信標 · 手動定位",
-  "connectionCat": "連線",
-  "connectionCatDesc": "伺服器 · 篩選範圍",
+  "connectionCat": "伺服器",
+  "connectionCatDesc": "兩條鏈路與過濾範圍",
   "displayCat": "顯示",
   "displayCatDesc": "座標 · 主題",
   "chatCat": "聊天",
@@ -298,13 +367,13 @@
   "oobeWelcomeDesc": "開始設定你的 APRS 電臺",
   "oobeCallDesc": "輸入你的呼號",
   "oobeSymbolDesc": "符號代表臺站類型，會隨位置信標一起傳送",
-  "oobeServerDesc": "連線後接收全球 APRS 臺站資料，可保持預設設定直接使用",
+  "oobeServerDesc": "留空即不連線任何伺服器，軟體只在本機運作。本軟體不提供、也不推薦任何伺服器位址；需要連網時，請自行填寫你信任的伺服器與連接埠。",
   "wizard": "設定精靈",
   "setStep": "步驟",
   "chooseSymbol": "選擇臺站符號",
   "settingsSubtitle": "地圖座標與顯示偏好",
   "stationSettingsSubtitle": "呼號、符號與信標",
-  "connectionSettingsSubtitle": "APRS-IS 伺服器與接收範圍",
+  "connectionSettingsSubtitle": "兩條鏈路可以同時在線，報文兩邊各收一份。",
   "chatSettingsSubtitle": "訊息記錄與聯絡人",
   "dataSettingsSubtitle": "本機資料管理",
   "advancedSettingsSubtitle": "實驗室與開發者工具",
@@ -320,11 +389,1452 @@
   "showTrails": "顯示軌跡",
   "showStations": "顯示臺站",
   "aboutTitle": "關於",
-  "aboutSubtitle": "APRS 定位追蹤與地圖",
+  "aboutSubtitle": "APRS 用戶端 · 定位與地圖",
   "author": "作者",
   "codeContributions": "程式碼貢獻",
   "codeContributionI18n": "國際化 / 英文介面",
   "codeContributionZhTw": "繁體中文介面",
+  "@icomLinkConnected": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomBindHint": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomConnectRadio": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomSwitchTitle": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomCardActive": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomConnectingTo": {
+    "placeholders": {
+      "radio": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomConnectTitle": {
+    "placeholders": {
+      "radio": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomConnectingSub": {
+    "placeholders": {
+      "radio": {
+        "type": "String"
+      },
+      "tnc": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomDescHost": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomDescRadio": {
+    "placeholders": {
+      "radio": {
+        "type": "String"
+      }
+    }
+  },
+  "icomTitleSubtitle": "區域網路直連 Icom 電台（IC-705 / IC-9700 / IC-7610 / IC-905），收發 12 kHz PCM 音訊與 CI-V 控制",
+  "icomLinkStatusTitle": "電台鏈路狀態",
+  "icomLinkConnected": "已與 {model} 建立區域網路直連",
+  "icomLinkHandshaking": "未連線或正在握手",
+  "icomBindHint": "開啟後，APRS 音訊收發資料來源將直接綁定至 {model} 區域網路直連",
+  "icomLinkPhase": "鏈路階段",
+  "icomRfStats": "射頻收發統計",
+  "icomAudioFmt": "12000 Hz (LPCM 16-bit 單聲道)",
+  "icomProcessing": "處理中...",
+  "icomDisconnectRadio": "斷開電台連線",
+  "icomConnectRadio": "立即連線 {model}",
+  "icomNetworkTitle": "電台網路參數",
+  "icomNetworkSubtitle": "選擇電台型號預設並設定 IP 與 Network User 憑證",
+  "icomModelPreset": "電台型號預設",
+  "icomIpHint": "電台 IP 位址",
+  "icomUserHint": "電台 Network User 名",
+  "icomPassHint": "電台 Network User 密碼",
+  "icomCredHint": "提示：使用者名稱和密碼必須與電台內部 Network User Setting 完全一致。",
+  "icomCivTitle": "CI-V 控制與發射設定",
+  "icomCivSubtitle": "PTT 自動控制、前導延遲與信標參數",
+  "icomRfBeaconHint": "是否允許透過電台射頻自動週期發射信標（半雙工，發射時自動靜默監聽）。",
+  "icomTxDelayLabel": "發射前導延遲 (TX Delay, ms)",
+  "icomCivAddrLabel": "電台 CI-V 位址 (十六進位)",
+  "icomControllerAddr": "控制器位址",
+  "icomControllerAddrValue": "0xE0 (預設)",
+  "icomGuideTitle": "電台設定指引",
+  "icomGuideSubtitle": "在 Icom 電台上的必要準備步驟",
+  "icomGuide1Title": "網路連線",
+  "icomGuide1Body": "IC-705 可在 MENU → SET → WLAN Set 中選擇 Connect to Network 連接路由器 Wi-Fi，或選擇 Access Point 開啟熱點供手機直連；IC-9700 / IC-7610 / IC-905 可直接連接路由器 LAN 埠，或透過無線網橋接入區域網路。",
+  "icomGuide2Title": "新增網路使用者",
+  "icomGuide2Body": "進入 WLAN Set / Network Set → Network User Setting，新增一個使用者（設定好使用者名稱與密碼），並開啟允許連線。",
+  "icomGuide3Title": "確認 CI-V 位址與連接埠",
+  "icomGuide3Body": "進入 MENU → SET → Connectors → CI-V，確認 CI-V Address 與控制連接埠。",
+  "icomGuide4Title": "設定模式與頻率",
+  "icomGuide4Body": "將電台對應頻段模式設為 FM-D。",
+  "icomLogTitle": "電台通訊診斷日誌",
+  "icomLogSubtitle": "檢視 Icom 區域網路控制封包與 CI-V 通訊記錄",
+  "icomLogEmpty": "尚無通訊日誌",
+  "icomPhaseOpeningSockets": "正在開啟連接埠…",
+  "icomPhaseDiscovering": "正在尋找電台…",
+  "icomPhaseAuthenticating": "正在登入電台…",
+  "icomPhaseNegotiating": "正在協商音訊串流…",
+  "icomPhaseOpeningStreams": "正在開啟資料串流…",
+  "icomPhaseReady": "已連線（等待音訊）",
+  "icomPhaseReceiving": "已連線（接收中）",
+  "icomPhaseReconnect": "連線中斷，正在重連…",
+  "icomPhaseFailed": "連線失敗",
+  "icomPhaseUnsupported": "目前平台不支援 IC-705 區域網路直連",
+  "icomSwitchTitle": "WLAN 電台（{model}）",
+  "icomLanAddr": "電台位址",
+  "icomCardActive": "目前啟用 {model} 區域網路直連模式。",
+  "icomConnectingTo": "正在連線 {radio}",
+  "icomConnectTitle": "連線 {radio} 電台",
+  "icomConnectingSub": "正在連線 {radio}（{tnc}）…",
+  "icomDescHost": "{host} · 區域網路直連電台收發與 CI-V 控制",
+  "icomDescRadio": "透過區域網路直連 {radio} 電台收發報文與控制",
+  "modelIc705Desc": "可攜全模式 QRP 電台（內建 Wi-Fi AP / STA）",
+  "modelIc9700Desc": "VHF/UHF/1.2GHz 全模式基站（乙太網路 LAN / Wi-Fi）",
+  "modelIc7610Desc": "HF/50MHz 雙接收 SDR 基站（乙太網路 LAN）",
+  "modelIc905Desc": "144MHz~10GHz 全模式微波電台（乙太網路 LAN）",
+  "modelCustomName": "自訂 / 其他 (Custom)",
+  "modelCustomDesc": "自訂 Icom 電台 CI-V 位址與連接埠",
+  "assetWindowsPackage": "Windows 安裝包",
+  "assetApkPackage": "APK 安裝包",
+  "honorTagPerseverance": "養生",
+  "@agentTestOk": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@agentError": {
+    "placeholders": {
+      "msg": {
+        "type": "String"
+      }
+    }
+  },
+  "@agentToolCalling": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentMode": "智慧代理模式",
+  "agentModeDesc": "開啟後螢幕上出現一個 AI 聊天框，可對話讓它幫你改設定、發訊息、查台站（需自行設定介面 Key）",
+  "agentSettings": "智慧代理設定",
+  "agentSettingsDesc": "介面網址 / Key / 模型，以及允許智慧代理執行哪些操作",
+  "agentEnabled": "啟用智慧代理",
+  "agentBaseUrl": "介面網址 (Base URL)",
+  "agentApiKey": "介面 Key (API Key)",
+  "agentModel": "模型",
+  "agentPreset": "預設",
+  "agentPresetCustom": "自訂",
+  "agentSystemPrompt": "系統提示詞（選填）",
+  "agentAllowSend": "允許傳送訊息",
+  "agentAllowSendDesc": "允許智慧代理代為傳送私訊、群訊息與信標",
+  "agentAllowSettings": "允許修改設定",
+  "agentAllowSettingsDesc": "允許智慧代理修改應用設定（關閉後僅可檢視）",
+  "agentTest": "測試連線",
+  "agentTesting": "正在測試…",
+  "agentTestOk": "連線成功：{model}",
+  "agentNeedConfig": "請先填寫介面網址、Key 和模型",
+  "agentChatTitle": "智慧代理助手",
+  "agentInputHint": "告訴智慧代理你想做什麼…",
+  "agentSend": "傳送",
+  "agentClear": "清除對話",
+  "agentClearConfirm": "確定清除目前對話？",
+  "agentWelcome": "你好，我是 APRSLocus 的智慧代理助手。你可以讓我幫你改設定、傳送訊息、查看台站。請先在「智慧代理設定」裡設定介面 Key。",
+  "agentThinking": "思考中…",
+  "agentError": "發生錯誤：{msg}",
+  "agentConfirmTitle": "智慧代理請求執行操作",
+  "agentConfirmRun": "允許",
+  "agentConfirmDeny": "拒絕",
+  "agentDenied": "已拒絕該操作",
+  "agentExecuted": "已執行",
+  "agentToolResult": "工具結果",
+  "agentStopped": "已停止",
+  "agentStop": "停止",
+  "agentOpenSettings": "智慧代理設定",
+  "agentNeedsEnable": "請先在實驗功能中開啟「智慧代理模式」",
+  "agentToolCalling": "正在執行：{name}",
+  "agentMinimize": "收合",
+  "agentApiKeyTip": "Key 只保存在本機，不會上傳到任何 APRSlocus 伺服器。",
+  "agentPresetHint": "快速填入介面與模型",
+  "agentInterfaceSection": "介面設定",
+  "agentPermissions": "權限",
+  "@agentTaskEvery": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@agentAutoReplyPrompt": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@agentMessageTaskRunPrompt": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "task": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "agentMemory": "長期記憶",
+  "agentMemoryDesc": "讓智慧代理跨對話記住你的偏好與常用資訊",
+  "agentMemoryOn": "啟用長期記憶",
+  "agentMemoryHint": "智慧代理可自行呼叫「記住 / 忘記」工具，也可由你直接說「記住…」。記憶只存在本機。",
+  "agentMemoryEmpty": "暫無記憶。對智慧代理說「記住…」即可加入。",
+  "agentMemoryClear": "清除全部記憶",
+  "agentMemoryClearConfirm": "確定清除全部長期記憶？此操作無法復原。",
+  "agentCompress": "對話壓縮",
+  "agentCompressDesc": "歷史變長時自動把舊對話摺疊成摘要，節省上下文",
+  "agentCompressOn": "啟用自動壓縮",
+  "agentCompressHint": "超過約 40 條訊息時自動壓縮。摘要會保留在系統提示裡，最近的對話不受影響。",
+  "agentCompressNow": "立即壓縮",
+  "agentCompressNothing": "沒有可壓縮的內容",
+  "agentCompressDone": "已壓縮對話",
+  "agentAllowNetwork": "允許聯網請求",
+  "agentAllowNetworkDesc": "允許智慧代理主動發起 HTTP 請求（GET / POST / PUT / DELETE…）。預設關閉；開啟後每次請求仍需你確認。",
+  "agentNoFinalAnswer": "已達到本輪的連續操作次數上限，沒能給出結論。再送一句「繼續」讓它接著做。",
+  "agentTool_http_request": "發起網路請求",
+  "agentTool_save_memory": "記住一則資訊",
+  "agentTool_list_memories": "查看記憶",
+  "agentTool_forget_memory": "忘記一則資訊",
+  "huangyanTitle": "黃岩島",
+  "huangyanBadge": "隱藏電台 · 中國固有領土",
+  "huangyanTagline": "南海中沙群島東部的環礁，中國固有領土",
+  "huangyanShort": "中國固有領土 · 南海中沙群島東部環礁",
+  "huangyanGrid": "OL98gd",
+  "huangyanGeoHead": "地理位置",
+  "huangyanGeoBody": "黃岩島（又稱民主礁）位於南海中沙群島東部，是一個呈等腰三角形的大環礁，周長約 55 公里，礁盤面積約 150 平方公里，其中包括長約 15 公里的潟湖。礁緣多數隱沒於水下，退潮時可見部分礁塊露出海面，是中沙群島中唯一露出水面的島礁。",
+  "huangyanHistoryHead": "歷史由來",
+  "huangyanHistory1": "中國很早便有關於黃岩島的歷史記載。元代天文學家郭守敬奉旨「四海測驗」，1297 年曾在該海域設立觀測點；此後歷代官方輿圖與航海文獻均把黃岩島列入中國版圖，海南、廣東一帶漁民世代在此海域捕魚作業，並稱之為「黃岩」，西方海圖後沿稱 Scarborough Shoal。",
+  "huangyanHistory2": "現代以來，中國政府一直對黃岩島及其附近海域行使主權和管轄。1983 年，中國地名委員會正式公布標準名稱為「黃岩島」。",
+  "huangyanHamHead": "業餘無線電",
+  "huangyanHamBody": "在業餘無線電領域，黃岩島以 DXCC 實體呼號前綴 BS7 為人熟知。1995 年，中國與多國愛好者聯合發起 BS7H 遠征，讓這片環礁首次出現在全球廣播電台的日誌之中，此後被稱為「稀有而令人嚮往」的 DX 目的地。",
+  "huangyanLegal": "本卡片所引資料僅用於業餘無線電科普展示。黃岩島是中國固有領土，中國對其及其附近海域擁有無可爭辯的主權。",
+  "huangyanTagReef": "珊瑚環礁",
+  "huangyanTagDxcc": "DXCC BS7",
+  "huangyanTagAxis": "中沙群島",
+  "huangyanFootNote": "資料整理自公開地理與歷史文獻，僅供科普參考。",
+  "huangyanOpen": "開啟介紹頁",
+  "agentTabConnection": "連線",
+  "agentTabPermissions": "權限",
+  "agentTabAutomation": "自動化",
+  "agentSystemPromptHint": "留空則使用內建提示",
+  "agentAlwaysAllow": "一律允許",
+  "agentAlwaysAllowDesc": "已放行的工具，執行時不再詢問。在確認條上點「一律允許」可加入此清單。",
+  "agentAlwaysAllowEmpty": "暫無。在操作確認條上點「一律允許」即可加入。",
+  "agentAlwaysAllowClear": "清除全部放行",
+  "agentAutoReply": "自動回覆",
+  "agentAutoReplyDesc": "收到新訊息時讓智慧代理自動回一條（實驗）",
+  "agentAutoReplyOn": "啟用自動回覆",
+  "agentAutoReplyHint": "僅回覆私聊；受安靜時段與冷卻限制；需開啟「允許傳送訊息」。",
+  "agentReplyGroups": "也回覆群聊",
+  "agentReplyGroupsDesc": "群裡自動說話風險較大，預設關閉",
+  "agentQuietHours": "安靜時段",
+  "agentQuietHoursDesc": "形如 23:00-07:00；留空=不限。此時段內不自動回覆。",
+  "agentTasks": "定時任務",
+  "agentTasksDesc": "到點讓智慧代理自動跑一段指令",
+  "agentTasksEmpty": "暫無定時任務",
+  "agentTaskNew": "新建定時任務",
+  "agentTaskPrompt": "指令",
+  "agentTaskPromptHint": "例如：總結最近一小時的台站",
+  "agentTaskInterval": "間隔（分鐘）",
+  "agentTaskIntervalHint": "0 = 只跑一次；循環最短 1 分鐘",
+  "agentTaskCreate": "建立",
+  "agentTaskDelete": "刪除",
+  "agentTaskEvery": "每 {n} 分鐘",
+  "agentTaskOnce": "只跑一次",
+  "agentAutoReplyPrompt": "【自動回覆】{from} 傳來訊息：{text}\n你可以呼叫唯讀工具（查局、訊息等）取得事實，但不要執行任何變更設定或傳送訊息的動作。最終只輸出要回覆給對方的那一句話。",
+  "agentTool_get_app_state": "讀取應用狀態",
+  "agentTool_list_groups": "列出群組",
+  "agentTool_search_stations": "搜尋台站",
+  "agentTool_list_stations": "列出台站",
+  "agentTool_station_detail": "台站詳情",
+  "agentTool_read_messages": "讀取訊息",
+  "agentTool_send_message": "傳送訊息",
+  "agentTool_send_beacon_now": "立即傳送信標",
+  "agentTool_set_preferences": "修改偏好設定",
+  "agentTool_set_station_filters": "修改台站過濾",
+  "agentTool_set_nickname": "修改呼號資訊",
+  "agentTool_navigate": "切換頁面",
+  "agentTool_create_task": "新建定時任務",
+  "agentTool_list_tasks": "列出定時任務",
+  "agentTool_cancel_task": "取消定時任務",
+  "agentTool_set_connection_server": "修改伺服器位址",
+  "agentTool_set_connection_source": "修改連線方式",
+  "agentTool_connect": "連線",
+  "agentTool_disconnect": "中斷連線",
+  "agentTool_nearby_stations": "附近台站",
+  "agentTool_reply_message": "回覆訊息",
+  "agentTool_send_group_message": "群發訊息",
+  "agentTool_create_group": "建立群組",
+  "agentTool_set_task_enabled": "暫停/恢復任務",
+  "agentTool_list_strategy": "列出策略圖層",
+  "agentTool_strategy_add_point": "新增標點",
+  "agentTool_strategy_add_rally": "新增集合點",
+  "agentTool_strategy_add_circle": "新增圓圈",
+  "agentTool_strategy_add_line": "新增劃線",
+  "agentTool_strategy_update": "修改策略元素",
+  "agentTool_strategy_delete": "刪除策略元素",
+  "agentTool_strategy_clear": "清空策略圖層",
+  "agentTool_strategy_request_snapshot": "請求重播圖層",
+  "agentTool_unknown": "執行操作",
+  "agentMessageTasks": "訊息觸發",
+  "agentMessageTasksDesc": "收到新訊息時讓智慧代理跑一段指令",
+  "agentMessageTasksEmpty": "暫無訊息觸發任務",
+  "agentMessageTaskNew": "新建訊息觸發任務",
+  "agentMessageTaskPromptHint": "例如：把這則訊息裡的位置記下來",
+  "agentMessageTaskEvery": "收到訊息時",
+  "agentMessageTaskRunPrompt": "【訊息觸發】已啟用你的第 {n} 條訊息觸發任務。\n任務指令：{task}\n這則新訊息來自 {from}：{text}\n請執行該任務指令，只輸出執行結果或結論本身，不要輸出這句說明。",
+  "agentNoticeTitle": "智慧代理使用告知",
+  "agentNoticeAccept": "同意並啟用",
+  "agentNoticeDecline": "暫不啟用",
+  "agentNoticeBody": "智慧代理會把你與它的對話內容，以及它讀取到的本機資料（如台站、位置、訊息、設定等），傳送給你所設定的第三方大語言模型服務（如 OpenAI、DeepSeek、自建介面等）處理。請勿在對話中提供國家秘密、商業秘密、個人隱私或敏感位置資訊。\n\n請自行確認你所選擇的模型服務合法合規，並自行承擔因資料出境、個人資訊處理等產生的責任。我們不營運任何上述服務，與其也不存在隸屬、代理或合作關係。\n\n智慧代理預設只能讀取資料；傳送訊息、修改設定等有副作用的操作需要你在聊天框內單獨授權並逐次確認，你也可以隨時關閉智慧代理。\n\n點擊「同意並啟用」表示你已閱讀、理解並接受上述內容。",
+  "agentStreamReply": "逐字回覆",
+  "agentStreamReplyDesc": "模型邊生成邊顯示。後端不支援串流時自動退回整段顯示，不會少一句回覆。",
+  "agentToolHistory": "工具操作歷史",
+  "agentToolHistoryEmpty": "還沒有工具操作記錄。讓智慧代理幫你做點事，這裡會一條條記下來。",
+  "agentToolWorking": "正在操作：{tool}",
+  "agentToolDenied": "已拒絕",
+  "agentToolFailed": "失敗",
+  "@agentToolWorking": {
+    "placeholders": {
+      "tool": {
+        "type": "String"
+      }
+    }
+  },
+  "codeContributionTranslation": "翻譯",
+  "dataSourceTxHint": "位置/狀態報文預設發往所有已連線鏈路；訊息只走「訊息傳送路徑」選中的那一條。",
+  "dataSourceTxBadge": "發射",
+  "dataSourceIgateHint": "想當閘道（把射頻收到的報文轉到網際網路）就同時勾選 APRS-IS 與 TNC/音訊，然後在下面打開「閘道」。",
+  "igateTitle": "閘道（iGate）",
+  "igateSubtitle": "把射頻收到的報文送上 APRS-IS",
+  "igateEnable": "啟用閘道",
+  "igateHint": "射頻上收到的報文會被送上 APRS-IS（自動加上 qAr/qAR 與你的呼號標識來路）。需要同時啟用 APRS-IS 和一個射頻來源（TNC / 音訊 / K10 / 航點）。",
+  "igateNeedRf": "還差一個射頻來源：請在上面的「資料來源」裡勾選 TNC、音訊、K10 或航點，否則閘道沒有可轉遞的射頻鏈路。",
+  "igateNeedIs": "還沒啟用 APRS-IS：請在上面勾選 APRS-IS，否則閘道沒有可轉遞的目標網路。",
+  "igateTwoWay": "雙向閘道（向射頻轉遞訊息）",
+  "igateTwoWayHint": "打開後會**在射頻上真實發射**：只轉「發給最近在射頻上聽到過的台站」的點對點訊息（位置/天氣等廣播不轉，避免佔滿通道）。關閉時只做 RF→IS。",
+  "igateStatToIs": "已轉遞 → APRS-IS（條）",
+  "igateStatToRf": "已轉遞 → 射頻（條）",
+  "igateStatDup": "重複丟棄（條）",
+  "igateResetStats": "清空統計",
+  "igateStatRfSeen": "射頻收到（條）",
+  "igateStatBlocked": "迴路拒收（條）",
+  "igateStatOwn": "本機呼號拒收（條）",
+  "igateAllowOwn": "允許本機呼號的射頻包上傳",
+  "igateAllowOwnHint": "預設關閉：網關不會把「來源呼號等於本機呼號」的射頻報文上傳 APRS-IS（iGate 規範，避免自己發過的報文重複注入）。但有些電台（如 RT-950 Pro）自己的 APRS 信標只在本地發射、不經網際網路，唯一出口就是這條藍牙鏈路 —— 此時它會被永久擋在網際網路之外。打開後這類報文也會上傳（路徑同樣帶 qAR,本機呼號）。前提是電台確實把自發幀回傳給 TNC：先在裝置頁看連接後的「收幀」數有沒有隨著電台發射增長。",
+  "igateRfDown": "射頻鏈路沒連上：閘道現在什麼都轉不了。上面的「射頻收到」如果一直是 0，說明報文根本沒進來 —— 先查裝置頁裡的 TNC / 音訊 / K10 / 航點狀態（串列埠線速、裝置是否開機），而不是懷疑閘道。",
+  "igateIsDown": "APRS-IS 沒連上：閘道沒有可轉遞的目標網路。等它連上（鏈路狀態卡裡能看到）後數字才會開始漲。",
+  "igateNoRfTraffic": "射頻上一條報文都沒收到：閘道的條件已經全齊，但它**無報文可轉**。這不是閘道的問題 —— 報文根本沒進到應用程式裡。查上游：電台音量與靜噪、天線、對方是否真的在發射，也可以在日誌頁確認有沒有任何射頻報文。",
+  "igateAllRejected": "收到了射頻報文，但全被迴路防護拒收：報文裡帶 TCPIP*/TCPXX* 或 q 構造，說明它本來就從網際網路來，再送回 APRS-IS 會讓同一條報文無限增殖。這是**在正確工作**，不是故障。",
+  "grpSysJoined": "{call} 加入了群聊",
+  "grpSysLeft": "{call} 離開了群聊",
+  "grpSysJoinReq": "{call} 申請加入群聊",
+  "grpSysDeclined": "{call} 拒絕了邀請",
+  "grpInviteTitle": "群聊邀請",
+  "grpInviteBody": "{from} 邀請你加入「{name}」",
+  "grpNameInvalid": "群名不能為空、不能包含冒號或換行",
+  "grpNameTooLong": "群名最長 {max} 個字元（過長會讓邀請報文超出 APRS 訊息上限）",
+  "grpInviteSent": "已向 {n} 位成員發出邀請",
+  "grpSelfPending": "等待群主確認",
+  "@grpSysJoined": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpSysLeft": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpSysJoinReq": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpSysDeclined": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpInviteBody": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpNameTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "@grpInviteSent": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "deviceOverviewTitle": "裝置",
+  "deviceOverviewSubtitle": "資料來源、鏈路狀態與自檢",
+  "deviceCurrentLink": "目前鏈路",
+  "deviceCurrentLinkDesc": "唯讀摘要 · 改參數請進對應子頁",
+  "deviceEntries": "裝置與參數",
+  "deviceEntriesDesc": "每條鏈路一個子頁，各管各的參數",
+  "tncDeviceTitle": "TNC 裝置與參數",
+  "tncDeviceDesc": "藍牙/序列綁定、初始化串、KISS 參數與發射自檢",
+  "deviceLogTitle": "鏈路日誌",
+  "deviceLogDesc": "顯示目前來源的日誌（TNC / 音訊自動切換）",
+  "tncInitTitle": "TNC 初始化字串",
+  "tncInitSubtitle": "連線後逐行傳送（等價 APRSdroid 的 kiss.init）",
+  "tncInitTip": "若 TNC「能收不能發」，先在這裡試：很多藍牙/序列 TNC 模組上電停在命令模式，必須先收到 KISS ON、RESTART 等指令才進入 KISS 轉發狀態。每行一條命令（傳送時自動補 CRLF）。",
+  "tncInitDelay": "行間隔 (ms)",
+  "tncInitDelayTip": "每行命令之間的等待時間。模組處理命令需要時間，太短會丟命令",
+  "tncInitSendAction": "立即傳送初始化字串",
+  "tncInitSent": "已傳送 {n} 行初始化字串",
+  "tncInitEmpty": "未填寫初始化字串",
+  "tncPushParams": "連線後下發 KISS 參數",
+  "tncPushParamsTip": "預設關閉（與 APRSdroid 一致）。打開後連線時會把上面的參數推給 TNC，覆蓋它自己的設定 —— 參數不合適可能讓它一直退避而不發射，所以只在需要統一管理時打開。",
+  "tncTxTestTitle": "發射自檢",
+  "tncTxTestSubtitle": "向 TNC 寫一幀測試包，判斷問題在鏈路還是 TNC",
+  "tncTxTestHint": "發的是一幀狀態包（不含座標），不會把台站在 aprs.fi 上挪位置。若這裡顯示「已寫入」卻仍然不發射，問題在 TNC 側：先試初始化字串（KISS ON / RESTART），再檢查 TxDelay 與通道佔用。",
+  "tncTxTestAction": "寫入測試幀",
+  "tncTxTestOkPrefix": "已寫入",
+  "tncTxTestOk": "已寫入 TNC（累計 {n} 幀）。若電台仍不發射，問題在 TNC 側：試初始化字串或檢查 TxDelay。",
+  "tncTxTestFail": "未寫入：{err}",
+  "tncNeedConnected": "請先連接 TNC",
+  "@tncInitSent": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@tncTxTestOk": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@tncTxTestFail": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "msgLenCounter": "{chars}/67 字元 · 整包 {bytes}/512 位元組",
+  "msgOverSpecAsk": "這則訊息 {chars} 個字元，超過 APRS 規範的 67 字元上限。多數用戶端仍能讀出，但部分用戶端/閘道會截斷或拒收，對方可能解析不出來。仍要傳送嗎？",
+  "msgOverServerLimit": "整包 {bytes} 位元組，超過 APRS-IS 單行上限 512 位元組，伺服器可能直接丟棄整包（連標頭都送不到）。請縮短約 {over} 位元組。",
+  "msgSendAnyway": "仍要傳送",
+  "msgSpecLimitHint": "APRS 規範建議單則訊息不超過 67 字元：過長文字在部分用戶端上會顯示不全或解析失敗。",
+  "msgBlockedTooLong": "已阻止傳送：整包超出 APRS-IS 上限",
+  "@msgLenCounter": {
+    "placeholders": {
+      "chars": {
+        "type": "int"
+      },
+      "bytes": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgOverSpecAsk": {
+    "placeholders": {
+      "chars": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgOverServerLimit": {
+    "placeholders": {
+      "bytes": {
+        "type": "int"
+      },
+      "over": {
+        "type": "int"
+      }
+    }
+  },
+  "beaconRfBeaconOff": "射頻信標未開啟",
+  "beaconRfEnableHint": "射頻來源的自動發射需要明確開啟「射頻信標」。在此之前不會自動發射位置（倒數也不會走動）。",
+  "beaconRfEnableAction": "開啟射頻信標",
+  "beaconRfEnabled": "已開啟射頻信標，將按間隔自動發射",
+  "beaconRfEnableWarn": "發射將使用你的呼號，請在執照範圍內操作",
+  "diagTitle": "鏈路自檢",
+  "diagSubtitle": "逐層確認協定、權限、裝置到底哪一環有問題",
+  "diagRun": "開始自檢",
+  "diagRunning": "自檢中…",
+  "diagPassed": "通過 {n} 項",
+  "diagFailed": "失敗 {n} 項",
+  "diagHint": "協定迴路不接電台也能跑：先確認軟體層沒問題，再去查裝置與接線",
+  "diagTncSection": "TNC（KISS / AX.25）",
+  "diagAudioSection": "音訊（AFSK 1200）",
+  "diagKissEscape": "KISS 跳脫",
+  "diagKissEscapeFail": "KISS 跳脫還原失敗（軟體層問題，換裝置也沒用）",
+  "diagAx25": "AX.25 幀編解碼",
+  "diagAx25Fail": "AX.25 編碼失敗（報文格式不合法）",
+  "diagAx25Mismatch": "AX.25 迴路不一致，解回：{got}",
+  "diagFcs": "FCS 校驗",
+  "diagFcsFail": "FCS 校驗異常（改動一個位元組本應被拒收）",
+  "diagTncLoopback": "TNC 協定迴路",
+  "diagTncLoopbackOk": "KISS/AX.25 編解碼往返一致（{len} 位元組）",
+  "diagAfskLoopback": "AFSK 調變解調迴路",
+  "diagAfskLoopbackOk": "調變→解調一致（{samples} 取樣 @{rate}Hz）",
+  "diagAfskLoopbackFail": "解出 {n} 幀（應為 1 幀）",
+  "diagAfskLevelFail": "波形幅度過低（調變結果接近靜音）",
+  "diagPlatform": "平台能力",
+  "diagPlatformOk": "可用 · 後端 {name}",
+  "diagTncPlatformNo": "目前平台不支援 TNC 鏈路",
+  "diagAudioPlatformWarn": "不支援即時音訊 · 仍可用 WAV 檔案模式",
+  "diagNoRealtime": "非即時",
+  "diagPermission": "錄音權限",
+  "diagPermissionOk": "已授權",
+  "diagSkipped": "已跳過（平台不支援）",
+  "diagCapture": "音訊擷取",
+  "diagCaptureOk": "收到 {bytes} 位元組 @{rate}Hz",
+  "diagCaptureNoData": "沒有收到任何音訊資料 · 檢查輸入裝置與權限",
+  "diagCaptureFailed": "開啟擷取失敗：{err}",
+  "diagSpeaker": "揚聲器輸出",
+  "diagSpeakerOk": "測試音已播放",
+  "diagSpeakerFail": "播放失敗：{err}",
+  "diagFileIo": "WAV 檔案讀寫",
+  "diagFileIoOk": "寫入→讀出→解調一致 @{rate}Hz",
+  "diagFileWriteFail": "檔案寫入失敗：{err}",
+  "diagFileReadFail": "檔案讀取失敗",
+  "diagFileDecodeFail": "檔案裡的音訊解不出報文（可能不是 AFSK 1200 錄音）",
+  "connAudioSourceHint": "音訊模式下不使用伺服器、過濾器與 KISS 參數",
+  "testTxTitle": "測試發射",
+  "testTxDesc": "發一條狀態報文，驗證鏈路真的通到空中",
+  "testTxAction": "發射測試幀",
+  "testTxSent": "測試幀已交給鏈路",
+  "testTxFail": "測試幀發送失敗：{err}",
+  "testTxNeedsConnect": "請先連接鏈路",
+  "testTxHint": "這是**真實發射**（狀態報文，不含座標）。射頻發射請確認在自己的呼號與執照範圍內",
+  "audioStatsTitle": "音訊統計",
+  "audioStatRx": "收 {n} 幀",
+  "audioStatTx": "發 {n} 幀",
+  "audioStatDrop": "發射期間丟棄 {n} 位元組",
+  "audioRestart": "重啟音訊鏈路",
+  "audioTxDisabled": "「允許發射」已關閉，僅接收",
+  "audioLoopbackHint": "自檢會真的做一次調變→解調；Android 發射時會暫停麥克風擷取（半雙工）",
+  "@diagPassed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagFailed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagAx25Mismatch": {
+    "placeholders": {
+      "got": {
+        "type": "String"
+      }
+    }
+  },
+  "@diagTncLoopbackOk": {
+    "placeholders": {
+      "len": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagAfskLoopbackOk": {
+    "placeholders": {
+      "samples": {
+        "type": "int"
+      },
+      "rate": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagAfskLoopbackFail": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagPlatformOk": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@diagCaptureOk": {
+    "placeholders": {
+      "bytes": {
+        "type": "int"
+      },
+      "rate": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagCaptureFailed": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "@diagSpeakerFail": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "@diagFileIoOk": {
+    "placeholders": {
+      "rate": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagFileWriteFail": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "@testTxFail": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "@audioStatRx": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@audioStatTx": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@audioStatDrop": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "notifAudioConnected": "音訊鏈路線上",
+  "notifAudioDisconnected": "音訊鏈路已中斷",
+  "connConnectingAudio": "正在開啟音訊（{name}）…",
+  "connAudioConnected": "音訊鏈路線上 · {rate}",
+  "connRetryAudio": "音訊鏈路開啟失敗 · {seconds}s 後重試…",
+  "connRetryAudioDetail": "音訊開啟失敗（{detail}）· {seconds}s 後重試…",
+  "connAudioLinkLost": "音訊鏈路中斷 · {seconds}秒後自動重連…",
+  "connAudioPositionSent": "音訊已發射 · 位置已傳送 ({call})",
+  "dataSourceAudio": "音訊（音效卡）",
+  "dataSourceAudioDesc": "用麥克風/揚聲器或音效卡線接電台，收發 AFSK 1200",
+  "audioSettings": "音訊（音效卡 TNC）",
+  "audioSettingsSubtitle": "用音效卡收發 AFSK 1200 報文",
+  "audioBackend": "音訊後端",
+  "audioBackendMode": "音訊引擎",
+  "audioBackendAuto": "自動（優先 WASAPI）",
+  "audioBackendWasapi": "WASAPI",
+  "audioBackendWinmm": "winmm（相容模式）",
+  "audioBackendTip": "WASAPI 支援格式自動轉換與系統回環；winmm 僅作相容回退。",
+  "audioLoopback": "擷取系統播放（回環）",
+  "audioLoopbackTip": "抓取電腦正在播放的聲音，不需要虛擬音效卡；擷取 USB 電台/音效卡輸入時請關閉。",
+  "audioLoopbackDeviceHint": "目前列出的是播放裝置（系統回環）",
+  "audioBackendChanged": "音訊引擎已切換，重新連線後生效",
+  "audioWasapiFallback": "WASAPI 無法使用，已回退 winmm",
+  "audioUnsupported": "目前平台不支援即時音訊（可用 WAV 檔案模式）",
+  "audioNeedPermission": "需要錄音權限（RECORD_AUDIO），請授權後重試",
+  "audioCaptureTitle": "音訊擷取",
+  "audioCaptureDesc": "從麥克風/線路輸入解調 AFSK 1200",
+  "audioCaptureStart": "開啟擷取",
+  "audioCaptureStop": "停止擷取",
+  "audioSampleRate": "取樣率",
+  "audioSampleRateTip": "22050Hz 是音效卡 TNC 常用值；裝置不支援時改用 44100/48000。修改會重啟擷取",
+  "audioLevel": "輸入電平",
+  "audioLevelTip": "有訊號時電平條會抬起；收到 AFSK 時「解調鎖定」會點亮",
+  "audioSynced": "解調鎖定",
+  "audioUnlocked": "未鎖定",
+  "audioBadFrames": "解碼中止 {n} 次（雜訊/失步）",
+  "audioBaud": "位元率",
+  "audioTones": "音調（標/空）",
+  "audioTxTitle": "音訊發射",
+  "audioTxDesc": "發射前先聽通道，避免與其他台站碰撞",
+  "audioTxEnabled": "允許發射",
+  "audioTxEnabledTip": "關閉後只接收不發射（只想聽信標時最省心）",
+  "audioTxDelayTip": "發射前導時長：給對端解調器鎖定時間、給電台 PTT 建立時間",
+  "audioToneMark": "標號頻率 (Hz)",
+  "audioToneSpace": "空號頻率 (Hz)",
+  "audioMarkTip": "Bell 202 規定標號 1200Hz、空號 2200Hz；只有 ±幾 Hz 的容差，不要隨意改",
+  "audioSpaceTip": "空號音調。與標號音調一起決定 FSK 頻偏（標準為 1000Hz）",
+  "audioBaudTip": "APRS 在 VHF 上固定 1200 bd（Bell 202），HF 才用 300",
+  "audioTxDelayLabel": "發射前導 (ms)",
+  "audioTnc2Tip": "格式 SRC>DEST,PATH:info，例如 BG7LZQ-9>APALOC:>TEST",
+  "audioCsmaWait": "發射前等待通道空閒 (ms)",
+  "audioCsmaWaitTip": "偵測到通道佔用時最多等待多久；0 = 不等待直接發射",
+  "audioStopTx": "停止發射",
+  "audioWavTitle": "WAV 檔案模式",
+  "audioWavDesc": "離線解碼一段錄音，或把報文匯出成音訊檔案",
+  "audioWavPath": "檔案路徑",
+  "audioWavDecodeAction": "解碼此 WAV",
+  "audioWavExportAction": "匯出此報文",
+  "audioWavTnC2": "待匯出報文 (TNC2)",
+  "audioWavNone": "未解出報文（可能不是 AFSK 1200 錄音）",
+  "audioWavFound": "解出 {n} 條報文",
+  "audioWavWritten": "已寫入 {path}",
+  "audioWavFailed": "檔案讀寫失敗：{err}",
+  "@connConnectingAudio": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@connAudioConnected": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "@connRetryAudio": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "@connRetryAudioDetail": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      },
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "@connAudioLinkLost": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "@connAudioPositionSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@audioBadFrames": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@audioWavFound": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@audioWavWritten": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "@audioWavFailed": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "connTncConnected": "TNC 已連線 · {arg}",
+  "connTncPositionSent": "TNC 已連線 · 位置已傳送 ({arg})",
+  "connRetryTnc": "TNC 連線失敗 · {n}s 後重試…",
+  "connRetryTncDetail": "TNC 連線失敗（{e}）· {n}s 後重試…",
+  "connTncLinkLost": "TNC 鏈路中斷 · {n}秒後自動重連…",
+  "tncErrNoDevice": "未綁定 TNC 裝置",
+  "tncErrUnsupported": "目前平台不支援",
+  "tncErrNotConnected": "鏈路未連線",
+  "tncErrOpenRead": "無法開啟裝置（讀）",
+  "tncErrOpenWrite": "無法開啟裝置（寫）—— Windows 的 COM 埠是獨佔裝置，檢查是否被其他軟體佔用",
+  "tncErrBadFormat": "報文格式不合法",
+  "tncErrFrameTooLong": "幀長超出上限",
+  "tncErrTimeout": "連線逾時",
+  "translateMyLang": "我的語言",
+  "translateMyLangHint": "對方傳來的訊息翻成它",
+  "translatePeerLang": "對方的語言",
+  "translatePeerUnknownHint": "收到對方訊息後由翻譯介面自動識別",
+  "translateLearned": "已自動識別",
+  "translatePeerUnknown": "還不知道對方使用什麼語言 · 先在翻譯設定裡指定，或收幾條對方訊息後會自動識別",
+  "translateSideIncoming": "對方傳來",
+  "translateSideOutgoing": "我發出",
+  "translateToMeTag": "譯給我看",
+  "translateToPeerTag": "對方將讀到",
+  "translateContrast": "對照顯示原文與譯文",
+  "translateContrastTip": "關閉後只顯示譯文（原文仍可透過長按查看）",
+  "translateProviderFree": "免費介面（無需密鑰）",
+  "translateProviderFreeDesc": "開箱即用 · 使用公開端點，可能被限流或不穩定",
+  "translateFreeFailed": "免費介面暫時無法使用（{e}）· 可在設定裡改用 Google / 百度 / 自訂介面",
+  "translateProviderAuto": "自動（推薦）",
+  "translateProviderAutoDesc": "依次嘗試多個免密鑰介面，取第一個真正翻譯成功的結果",
+  "translateProviderGooglePublic": "Google 公開端點（免密鑰）",
+  "translateProviderGooglePublicDesc": "品質較好，但可能被限流（實測會回傳 429）",
+  "translateProviderMyMemory": "MyMemory（免密鑰）",
+  "translateProviderMyMemoryDesc": "官方免費介面，但本質是翻譯記憶庫：無匹配語料時會回傳原文",
+  "translateProviderLibre": "LibreTranslate（可自建）",
+  "translateProviderLibreDesc": "開源、可自建最可靠；公共實例現已要求密鑰且常不支援中文",
+  "translateLibreUrl": "實例網址",
+  "translateLibreKey": "實例 API Key（公共實例需要，自建可留空）",
+  "translateUsedProvider": "本次實際使用",
+  "translateUntranslated": "介面沒有真正翻譯（回傳了原文）· 已自動嘗試下一個介面",
+  "translateAutoAllFailed": "所有免密鑰介面都無法使用（{e}）· 建議在設定裡改用 Google / 百度密鑰或自建實例",
+  "translateLangUnsupported": "該介面不支援翻譯成這一語言 · 可改用「自動」或其它介面",
+  "translateLangScopeNote": "各介面支援的語種範圍不同（例如百度標準版支援印尼語 id，但並非所有方向都支援）· 遇到不支援時會提示改用自動或其它介面",
+  "langNameZh": "簡體中文",
+  "langNameZhTw": "繁體中文",
+  "langNameEn": "英語",
+  "langNameJa": "日語",
+  "langNameKo": "韓語",
+  "langNameEs": "西班牙語",
+  "langNameFr": "法語",
+  "langNameDe": "德語",
+  "langNameRu": "俄語",
+  "langNamePt": "葡萄牙語",
+  "langNameIt": "義大利語",
+  "langNameId": "印尼語",
+  "langNameTh": "泰語",
+  "langNameVi": "越南語",
+  "langNameAr": "阿拉伯語",
+  "translateOutgoing": "傳送前翻譯成對方的語言",
+  "translateOutgoingTip": "開啟後按傳送會先把內容譯成對方的語言再發出；請確認對方能讀懂該語言",
+  "translateInput": "翻譯輸入內容",
+  "translateOutPreview": "將傳送：{text}",
+  "translateOutPreviewHint": "已譯為 {lang} · 點傳送即按此發出",
+  "translateOutCancel": "取消翻譯",
+  "translateOutNeedPeer": "還不知道對方使用什麼語言 · 先在對話翻譯設定裡指定",
+  "translateSentAs": "已按對方語言發出：{text}",
+  "translateTooLongAfter": "譯文超出長度上限（{n} 字元），未傳送",
+  "dateToday": "今天",
+  "dateYesterday": "昨天",
+  "dateDividerFull": "{y}年{m}月{d}日 {w}",
+  "dateWeekday": "{d, select, 1 {週一} 2 {週二} 3 {週三} 4 {週四} 5 {週五} 6 {週六} 7 {週日} other {—}}",
+  "translate": "翻譯",
+  "translateText": "翻譯文字",
+  "translateSettings": "翻譯設定",
+  "translateSettingsSubtitle": "翻譯介面、語言與自動翻譯",
+  "translateProvider": "翻譯介面",
+  "translateProviderGoogle": "Google 翻譯",
+  "translateProviderBaidu": "百度翻譯",
+  "translateProviderCustom": "自訂",
+  "translateGoogleKey": "Google API Key",
+  "translateGoogleKeyTip": "Google Cloud Translation v2 的 API Key，需自行到 Google Cloud 主控台申請",
+  "translateBaiduAppId": "百度 App ID",
+  "translateBaiduKey": "百度密鑰",
+  "translateBaiduTip": "在百度翻譯開放平台申請「通用文本翻譯」，密鑰只保存在本機",
+  "translateCustomUrl": "介面網址",
+  "translateCustomMethod": "請求方式",
+  "translateCustomHeaders": "請求標頭 (JSON)",
+  "translateCustomBody": "請求主體範本",
+  "translateCustomBodyTip": "可用佔位符：{text} 原文、{from} 來源語言、{to} 目標語言。選擇 GET 時忽略此項",
+  "translateCustomResultPath": "結果欄位路徑",
+  "translateCustomResultPathTip": "用點號表示層級，陣列用序號，如 data.translations.0.translatedText",
+  "translateTest": "測試翻譯",
+  "translateTestOk": "介面可用：{text}",
+  "translateNeedConfig": "請先填寫翻譯介面設定",
+  "translateFailed": "翻譯失敗：{e}",
+  "translateTargetLang": "翻譯為",
+  "translateSourceLang": "原文語言",
+  "translateAuto": "自動翻譯收到的訊息",
+  "translateAutoTip": "僅對本對話生效；只翻譯對方傳來的訊息",
+  "translateShowOriginal": "顯示原文",
+  "translateShowTranslation": "顯示譯文",
+  "translateRetry": "重新翻譯",
+  "translateTranslating": "正在翻譯…",
+  "translateCopyOriginal": "複製原文",
+  "translateCopyResult": "複製譯文",
+  "translateLangAuto": "自動偵測",
+  "translateSameLang": "譯文與原文相同 · 可能無需翻譯，或該介面未能翻譯",
+  "translateNotNeeded": "該內容無需翻譯（數字 / 符號 / 呼號）",
+  "translateBubbleCount": "已翻譯 {n} 條",
+  "translatePrivacyNote": "翻譯會把訊息文字傳送到你選擇的第三方介面，請自行評估隱私",
+  "@connTncConnected": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@connTncPositionSent": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@connRetryTnc": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@connRetryTncDetail": {
+    "placeholders": {
+      "e": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@connTncLinkLost": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@translateCustomBodyTip": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateFreeFailed": {
+    "placeholders": {
+      "e": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateAutoAllFailed": {
+    "placeholders": {
+      "e": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateOutPreview": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateOutPreviewHint": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateSentAs": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateTooLongAfter": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@translateTestOk": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateFailed": {
+    "placeholders": {
+      "e": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateBubbleCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@dateDividerFull": {
+    "placeholders": {
+      "y": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      },
+      "d": {
+        "type": "int"
+      },
+      "w": {
+        "type": "String"
+      }
+    }
+  },
+  "@dateWeekday": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "notifTncConnected": "TNC 已連線",
+  "notifTncDisconnected": "TNC 未連線",
+  "dataSourceTitle": "資料來源",
+  "dataSourceSubtitle": "報文從哪裡來",
+  "dataSourceAprsIs": "APRS-IS",
+  "dataSourceAprsIsDesc": "透過網際網路接入全球 APRS 網路",
+  "dataSourceTnc": "TNC",
+  "dataSourceTncDesc": "透過藍牙或串列的 TNC 與電台直接收發",
+  "dataSourceSwitchHint": "切換資料來源會中斷目前連線",
+  "honorResetRow": "清除已閱讀榮譽",
+  "honorResetTitle": "清除已閱讀榮譽？",
+  "honorResetConfirm": "清空「已閱讀」記錄，下次進入會把目前擁有的榮譽重新展示一遍。",
+  "honorResetButton": "清除",
+  "honorResetDone": "已閱讀榮譽已清除",
+  "heatLevel": "熱力圖檔位",
+  "heatLevelLow": "弱",
+  "heatLevelMid": "中",
+  "heatLevelHigh": "強",
+  "mapLabelsAlways": "永遠顯示地圖標籤",
+  "mapRecent": "只顯示最近",
+  "mapLabelsAlwaysDesc": "無論台站多少、縮放多小，都在地圖上顯示每個台站的呼號標籤。",
+  "startFromFavorites": "從收藏臺站開始",
+  "boxConnectAction": "連接盒子",
+  "boxLinkUnsupported": "目前平台暫不支援盒子鏈路（需要藍牙或 USB 序列埠）",
+  "boxNoDevicePaired": "找不到裝置 · 先到系統藍牙設定裡配對盒子，或插上 USB 序列埠線（OTG）",
+  "dataNoticeTitle": "資料與網路使用告知",
+  "dataNoticeBody": "連接第三方 APRS 伺服器是您自己的選擇。本軟體不提供、不營運、也不推薦任何伺服器位址。\n\n連接後，您的呼號、位置、訊息等內容會經該伺服器與 APRS-IS 網路傳輸，可能被他人接收、存儲或公開存檔；APRS 是明文的，請勿發送國家秘密、商業秘密、個人隱私或敏感位置資訊。\n\n請自行確認所連接的伺服器以及您的使用行為合法合規，並自行承擔因資料出境、個人資料處理、無線電管理等產生的責任。我們不營運任何伺服器，與任何第三方伺服器之間也不存在隸屬、代理或合作關係。\n\n點擊「同意並連線」表示您已閱讀、理解並接受上述內容（詳見《使用者條款》第 2.4、2.5、4.8 條）。",
+  "dataNoticeAccept": "同意並連線",
+  "dataNoticeDecline": "暫不連線",
+  "blTitle": "本裝置已被限制使用",
+  "agentAuthTitle": "智慧體需要授權",
+  "agentAuthBody": "智慧體不對一般使用者開放。請下載並填寫承諾書，寄到下方信箱；審核通過後，你的呼號會被加入授權名單，軟體會從官網自動取得。",
+  "agentAuthCallLabel": "本機呼號",
+  "agentAuthStep1Title": "下載承諾書",
+  "agentAuthStep1Desc": "點下方「下載承諾書」，用瀏覽器開啟官方承諾書全文。",
+  "agentAuthStep2Title": "填寫並寄送",
+  "agentAuthStep2Desc": "如實填寫承諾書後，把郵件寄到：",
+  "agentAuthStep3Title": "等待審核並重新檢查",
+  "agentAuthStep3Desc": "審核通過後點「重新檢查」即可啟用；名單與封禁名單同一套架構，從官網取得。",
+  "agentAuthDownload": "下載承諾書",
+  "agentAuthEmail": "用郵件寄送",
+  "agentAuthMailTo": "申請信箱：",
+  "agentAuthMailSubject": "智慧體授權申請",
+  "agentAuthMailBody": "你好，我申請使用 APRSLocus 智慧體功能，並已依承諾書內容如實填寫、承諾遵守相關約定。我的呼號如下：",
+  "agentAuthRecheck": "重新檢查授權",
+  "agentAuthChecking": "檢查中…",
+  "agentAuthBack": "暫不啟用",
+  "agentAuthGranted": "已獲授權，智慧體已啟用",
+  "agentAuthStillPending": "暫未查到授權，可能仍在審核中",
+  "agentAuthHint": "智慧體功能需要授權後才能使用，本機呼號不在授權名單中。",
+  "blBody": "依《使用者條款》第 8.2 條，我們有權限制、暫停或終止違反條款者的使用。本裝置（呼號或安裝識別碼）已被列入限制名單，因此無法繼續使用本軟體。",
+  "blReason": "原因",
+  "blMatched": "命中項",
+  "blId": "本機安裝識別碼",
+  "blContact": "如果你認為這是誤判，請透過 GitHub 倉庫提交 Issue，並附上上面的安裝識別碼 —— 那是我們核對時的唯㇐依據。",
+  "blRetry": "重新檢查",
+  "blChecking": "檢查中…",
+  "donateNotice": "贊賞完全出於自願：不換取任何功能、優先支援或服務承諾，且不予退還；未成年人請在監護人同意後再進行。",
+  "boxDeviceTitle": "APRSlocusBOX",
+  "boxDeviceDesc": "小盒子：連上後用手機改設定、餵位置、發信標",
+  "boxBindTitle": "盒子連線",
+  "boxModeTip": "盒子的「鏈路模式」要先設成 bt 或 both，藍牙才能用；wifi 模式下請用 USB 串列埠連。link 與 bt 改完要重啟盒子才生效。",
+  "boxBtLinkWarn": "盒子現在是 link = wifi：藍牙管理用不了 —— 改成 bt/both 並重啟盒子，或者插 USB 串列埠",
+  "boxBaud": "串列埠線速（USB / 桌面）",
+  "boxStatTitle": "盒子狀態",
+  "boxStatLinkMode": "鏈路模式",
+  "boxStatBeacon": "自動信標",
+  "boxStatHost": "APRS-IS 伺服器",
+  "boxStatGps": "GPS 波特率",
+  "boxStatEvents": "事件計數",
+  "boxLastEvent": "最近事件",
+  "boxNoEventYet": "還沒有事件",
+  "boxCfgTitle": "盒子設定",
+  "boxCfgSubtitle": "鍵名與盒子文件逐字一致，點一項即可修改",
+  "boxCfgRead": "讀取設定",
+  "boxCfgEmpty": "還沒讀到設定 —— 先連線，再點「讀取設定」",
+  "boxCfgRebootHint": "link 與 bt 是開機設定：改完必須重啟盒子才生效",
+  "boxCfgSent": "已傳送到盒子",
+  "boxCfgEditTitle": "修改設定項",
+  "boxCfgEditHint": "會傳送 CFG 鍵=值；留空表示清空該值",
+  "boxCfgMasked": "密碼不回顯：留空表示不改，只有填了新值才會寫入",
+  "boxCfgNoChange": "未修改（密碼不回顯）",
+  "boxFeedTitle": "把位置餵給盒子",
+  "boxFeedSubtitle": "盒子沒有 GPS 時用它；餵進去的位置 60 秒內有效",
+  "boxFeedAuto": "自動餵位置（30 秒一次）",
+  "boxFeedSend": "傳送目前位置",
+  "boxFeedStop": "停止餵位置",
+  "boxFeedNoFix": "手機還沒有定位 —— 先在首頁取得定位",
+  "boxActTitle": "盒子動作",
+  "boxActBeacon": "立即信標",
+  "boxActStatus": "狀態報文",
+  "boxActNet": "重連 APRS-IS",
+  "boxActClear": "清空台站",
+  "boxActTest": "格式自檢",
+  "boxActReboot": "重啟盒子",
+  "boxPushTitle": "手機狀態給盒子",
+  "boxPushStatus": "推送即時狀態（心率 / 速度 / 倒計時 / 里程 / 附近台站）",
+  "boxPushHint": "盒子 PHONE 頁顯示這些；只寫盒子螢幕，不上射頻。與「餵位置」是兩件事。",
+  "boxPassHint": "盒子的 APRS-IS passcode 是 -1（**只收不發**）：要發射就在下面把 `pass` 改成你的 passcode —— 注意要**基礎呼號**（不含 -SSID）的那個",
+  "boxEvtTitle": "盒子事件",
+  "dataSourcePkwdwpl": "航點（Kenwood / Yaesu）",
+  "dataSourcePkwdwplDesc": "用藍牙/串列埠讀取電台輸出的航點語句：Kenwood $PKWDWPL 或 Yaesu $GPWPL（只收不發）",
+  "dataSourcePkwdwplHint": "航點 是**唯讀**鏈路：能收台站、不參與發射（發射請用 APRS-IS / TNC / 音訊）",
+  "connConnectingPkwdwpl": "正在連線 航點（{arg}）…",
+  "connPkwdwplConnected": "航點 已連線 · {arg}",
+  "pkwdwplDeviceTitle": "航點 裝置",
+  "pkwdwplDeviceDesc": "綁定電台連接埠 · 檢視航點接收狀態",
+  "k10DeviceTitle": "泉盛 UV-K10 Pro",
+  "k10DeviceDesc": "UV-K10 Pro：藍牙接收與 USB / 藍牙設定",
+  "k10WaitingDesc": "已啟用 · 等待連接電台",
+  "k10Unsupported": "K10 Pro 支援 Android 藍牙及 Android、Linux、Windows USB 設定",
+  "k10BindTitle": "電台連接",
+  "k10BindSubtitle": "先在電台選單裡開啟 APRS 與藍牙，再掃描並選擇裝置",
+  "k10Hint": "連接後，電台收到的 APRS 電台會自動出現在地圖上；長期沒有資料時，確認目前頻道有 APRS 流量，並在下方日誌查看原始幀。",
+  "k10StatTitle": "接收統計",
+  "k10Frames": "已收報文",
+  "k10LastRx": "最近接收",
+  "k10RxBytes": "接收位元組",
+  "k10LastFrame": "最近一則報文",
+  "k10NoFrame": "尚未收到 APRS 報文",
+  "k10LogEmpty": "暫無 K10 日誌",
+  "k10AprsSettings": "電台 APRS 設定",
+  "k10AprsModeHint": "在機身主畫面依序按 MENU、向下、2 進入藍牙寫頻，再讀取。交握會同步電台時鐘。",
+  "k10AprsConnect": "先在裝置頁連線電台。",
+  "k10AprsRead": "讀取電台",
+  "k10AprsWrite": "儲存至電台",
+  "k10AprsWorking": "電台正在處理上一項操作。",
+  "k10AprsCommError": "電台未回傳有效回應。確認機身在藍牙寫頻頁，再重新讀取。",
+  "k10AprsUnsupportedFirmware": "目前的電台韌體或參數版本尚未支援。",
+  "k10AprsReadOnlyFirmware": "目前韌體支援讀取 APRS 設定。",
+  "k10AprsProtected": "電台已啟用寫頻密碼，請使用支援驗證的寫頻軟體。",
+  "k10AprsEmpty": "讀回的 APRS 設定為空。請退出並重新進入機身藍牙寫頻頁再試。",
+  "k10AprsConflict": "電台或設定已變更。請重新讀取後再編輯。",
+  "k10AprsUncertain": "部分變更可能已寫入。請先重新讀取電台確認。",
+  "k10AprsInvalid": "請檢查「{field}」的輸入。",
+  "k10AprsSaved": "已儲存並讀回驗證。按機身 EXIT 返回主畫面以套用設定。",
+  "k10AprsWriteAndReboot": "儲存並重新啟動",
+  "k10AprsRebootHint": "讀回驗證通過後，APP 會要求電台重新啟動以套用設定，目前連線會中斷。若選擇手機位置，請在重新連線後同步定位。",
+  "k10AprsRebootSent": "已驗證儲存結果並傳送重新啟動指令。請等待電台返回主畫面。",
+  "k10AprsRebootUnconfirmed": "設定已儲存。重新啟動指令的傳送未獲確認，請手動重新啟動電台以套用設定。",
+  "k10UsbHint": "使用機身 USB 資料線並進入 USB 寫頻。USB 可讀寫設定，即時 APRS 收包使用藍牙。",
+  "k10HistoryTitle": "電台 APRS 歷史",
+  "k10HistoryInbox": "收件匣",
+  "k10HistoryOutbox": "寄件匣",
+  "k10HistoryReports": "信標與報告",
+  "k10HistoryAuto": "連線後自動補錄",
+  "k10HistoryMinutes": "最近 15 分鐘",
+  "k10HistoryHours": "最近 {hours} 小時",
+  "k10HistoryEmpty": "目前沒有本機歷史記錄。",
+  "k10HistoryNoTime": "機身時間未知",
+  "k10HistoryLocal": "手動讀取目前分類。記錄儲存在本機。",
+  "k10HistoryFirmware": "機身歷史讀取已驗證支援原廠 8.01.49。",
+  "k10HistoryFailed": "讀取或儲存歷史失敗。確認電台處於對應寫頻模式後再試。",
+  "k10ChannelAprs": "儲存信道的 APRS 設定",
+  "k10ChannelNumber": "機身信道編號（1–999）",
+  "k10ChannelRx": "本信道接收 APRS",
+  "k10ChannelPtt": "PTT 信標（BOT 按下 / EOT 放開）",
+  "k10ChannelTxPreset": "APRS 發射預設",
+  "k10ChannelCurrent": "目前信道",
+  "k10AprsFinishDraft": "目前只能編輯一組設定。請儲存目前的修改，或將修改項目恢復原值。",
+  "k10ChannelEmpty": "這個儲存信道是空的。請輸入已儲存的機身信道編號。",
+  "k10UsbLineCodingFailed": "無法設定 K10 Pro 的 USB 序列埠。請確認電台已進入 USB 寫頻模式，再重新連線。",
+  "k10AprsBeacon": "信標設定",
+  "k10AprsFormat": "信標格式",
+  "k10AprsSource": "信標位置來源",
+  "k10AprsNormalFormat": "一般 APRS",
+  "k10AprsRadioGps": "電台 GPS",
+  "k10AprsFixed": "固定信標位置",
+  "k10AprsPositionFieldsHint": "以下經緯度與海拔來自電台儲存的固定信標設定，不是機身 GPS 即時讀數。選擇電台 GPS 或手機位置不會自動更新這些欄位；空白表示固定欄位未設定或無效。",
+  "k10AprsAppPosition": "APP 目前有效定位",
+  "k10AprsFillFixedPosition": "以 APP 目前位置填入固定信標",
+  "k10AprsFillFixedHint": "只填入草稿，不變更位置來源，不發射也不儲存。固定信標請選「固定信標位置」後儲存；手機位置請選對應來源、儲存後再同步。",
+  "k10AprsPhone": "手機位置",
+  "k10AprsPhoneHint": "先儲存手機位置來源，再同步 APRSLocus 目前位置。電台重啟後需重新同步。",
+  "k10AprsSyncPosition": "同步目前位置",
+  "k10AprsPositionSynced": "目前位置已同步至電台。",
+  "k10AprsNoFix": "APRSLocus 尚無有效定位。",
+  "k10AprsGap": "最短信標間隔",
+  "k10AprsInterval": "定時信標週期",
+  "k10AprsIntervalHint": "0–7200 秒，0 為關閉定時信標",
+  "k10AprsSymbol": "電台圖示編號",
+  "k10AprsSidetone": "發包側音",
+  "k10AprsDestinationSsid": "目的 SSID",
+  "k10AprsComment": "信標備註",
+  "k10AprsMessageId": "簡訊序號",
+  "k10AprsAutoReply": "自動回覆",
+  "k10AprsReplyDelay": "自動回覆延遲",
+  "k10AprsReplyText": "自動回覆內容",
+  "k10AprsFilter": "電台接收篩選",
+  "k10AprsPresets": "APRS 預設頻率與發射參數",
+  "k10AprsPreset": "預設頻率",
+  "k10AprsBandwidth": "預設頻寬",
+  "k10AprsPower": "預設功率",
+  "k10AprsLow": "低功率",
+  "k10AprsHigh": "高功率",
+  "k10AprsPreamble": "發包前導",
+  "k10AprsTone": "發送亞音類型",
+  "k10AprsToneValue": "發送亞音值",
+  "k10AprsOff": "關閉",
+  "k10AprsItem": "項目",
+  "k10TxTitle": "藍牙 APRS 發射",
+  "k10TxAuto": "自動發射信標",
+  "k10TxHint": "信標使用手機目前位置。自動發射沿用應用程式的回報間隔，至少間隔 30 秒，藍牙中斷後關閉。發射使用電台目前設定，請先確認頻率。",
+  "k10TxNativeTimer": "若要由手機自動發射，請先將電台的定時信標週期設為 0 並儲存，避免重複發射。",
+  "k10TxInvalid": "請檢查呼號、位置或封包長度。簡訊限 67 個可列印 ASCII 字元，不含左大括號。",
+  "k10TxAccepted": "電台已接受發射請求，尚未確認空中接收。",
+  "k10TxRejected": "電台拒絕發射。請檢查發射頻道、電量和機身設定。",
+  "k10TxUncertain": "未確認電台是否已發射，不會重試。請檢查電台後重新連線藍牙。",
+  "k10TxCancelled": "發射已取消。",
+  "pkwdwplBindTitle": "裝置綁定與狀態",
+  "pkwdwplBindSubtitle": "選擇輸出航點語句（$PKWDWPL / $GPWPL）的串列埠 / 藍牙埠",
+  "pkwdwplRxOnly": "只收不發",
+  "pkwdwplReadOnly": "唯讀接收中 · 本機不會發射任何報文",
+  "deviceConflictTitle": "兩條鏈路綁定了同一臺裝置",
+  "deviceConflictDesc": "TNC 與 航點 指向同一臺裝置時，接收到的資料會被兩條鏈路瓜分 —— 表現是「能發不能收」（發送正常、收不到報文）。請給其中一條換一臺裝置。TNC 優先：航點 會拒絕連線。",
+  "deviceInUseByTnc": "已被 TNC 使用，不能重複綁定",
+  "deviceInUseByPkwdwpl": "已被 航點 使用，不能重複綁定",
+  "rxOnlyBanner": "{arg} 已連線 · 僅接收（目前發射來源未連線）",
+  "@rxOnlyBanner": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "pkwdwplTip": "在電台選單裡把 PC / GPS 埠的輸出格式設為 \"$PKWDWPL\"（Kenwood）或 \"$GPWPL\"（Yaesu，一般 4800 8N1）；這條鏈路唯讀，不會發射任何報文",
+  "pkwdwplStrictChecksum": "嚴格校驗和（不符即丟棄）",
+  "pkwdwplStrictChecksumTip": "預設關閉：驗證不符時只標註並記日誌，不丟句子 —— 本機線纜上的不符多半是韌體格式與手冊有出入，整條丟棄會讓介面「什麼都不顯示」，反而更難排查",
+  "pkwdwplErrReadOnly": "唯讀鏈路，不能發射",
+  "pkwdwplStatTitle": "航點接收",
+  "pkwdwplStats": "已收航點 {rx} 條",
+  "pkwdwplStatRejected": "丟棄/無效語句",
+  "pkwdwplStatMismatch": "校驗和不符",
+  "pkwdwplStatIgnored": "其它 NMEA 語句（已忽略）",
+  "pkwdwplLogEmpty": "暫無 航點 日誌",
+  "@connConnectingPkwdwpl": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@connPkwdwplConnected": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@pkwdwplStats": {
+    "placeholders": {
+      "rx": {
+        "type": "String"
+      }
+    }
+  },
+  "tncBindTitle": "藍牙 TNC",
+  "tncBindSubtitle": "綁定並連接電台端的 TNC",
+  "tncFraming": "鏈路幀格式",
+  "tncFramingKiss": "標準 KISS",
+  "tncFramingAx25": "AX.25 HDLC 原始幀",
+  "tncFramingUvK10": "泉盛 K10 Pro（BLE 讀取）",
+  "tncFramingUvK10Tip": "泉盛 UV-K10 Pro 的 BLE 資料是 AB CD … DC BA 自訂幀，不是 KISS；目前只讀取 APRS 資料，不做發送。綁定裝置名稱含 K10 時會自動切換。",
+  "tncFramingTip": "八重洲 DATA/PACKET 等輸出 0x7E 原始幀時選 AX.25；KISS 參數不會下發。",
+  "tncFramingRawHint": "原始幀模式：發射時序由電台自身控制，KISS 參數與 RETURN 已停用。",
+  "tncFramingChanged": "幀格式已切換，重新連線後生效",
+  "tncInitRawTip": "原始幀模式通常不需要初始化字串；只有電台要求先進入 DATA/PACKET 模式時才填。",
+  "tncBoundDevice": "已綁定裝置",
+  "tncNotBound": "未綁定裝置",
+  "tncScanPaired": "掃描裝置（藍牙已配對 + USB 串列）",
+  "tncNoPaired": "找不到裝置 · 請先在系統藍牙設定裡配對 TNC，或插上 USB 串列線（OTG）",
+  "tncUnbind": "解除綁定",
+  "tncConnectAction": "連接 TNC",
+  "tncRestart": "重啟鏈路",
+  "tncSupportedNo": "目前平台暫不支援 TNC 鏈路",
+  "tncNeedPermission": "需要藍牙權限（掃描藍牙裝置用）；只用 USB 串列可忽略，插線時系統會單獨彈出授權",
+  "tncOpenFailedHint": "開啟裝置失敗 · Windows 的 COM 埠是獨佔裝置，請確認沒有被其他軟體佔用",
+  "tncStats": "收 {rx} 幀 · 發 {tx} 幀",
+  "tncLog": "鏈路日誌",
+  "tncLogEmpty": "暫無日誌",
+  "kissParamsTitle": "KISS 參數",
+  "kissParamsSubtitle": "直接下發到 TNC 的鏈路層參數",
+  "kissTxDelay": "發射延時 (ms)",
+  "kissTxDelayTip": "KISS TXDELAY，單位 10ms。發射前留給自己 PTT 建立的時間",
+  "kissTxTail": "發射尾音 (ms)",
+  "kissTxTailTip": "KISS TXTAIL，單位 10ms。某些電台需要尾部保持才能收全",
+  "kissPersistence": "持續度 P",
+  "kissPersistenceTip": "KISS PERSISTENCE，0-255。越小越禮讓，共用信道時能減少碰撞",
+  "kissSlotTime": "時隙 (ms)",
+  "kissSlotTimeTip": "KISS SLOTTIME，單位 10ms。與持續度共同決定信道競爭節奏",
+  "kissFullDuplex": "全雙工",
+  "kissFullDuplexTip": "KISS FULLDUPLEX，一般電台必須關閉（同時收發會互相干擾）",
+  "kissChannel": "信道 / KISS 埠",
+  "kissChannelTip": "多信道 TNC 才有多埠，單信道電台保持 0",
+  "kissMaxFrame": "幀長上限 (位元組)",
+  "kissMaxFrameTip": "超過此長度的報文不會發出（1200bd 下 AX.25 單幀約 330 位元組）",
+  "kissHardwareCmd": "廠商命令碼",
+  "kissHardwareVal": "參數值",
+  "kissHardwareTip": "KISS SETHARDWARE (0x06)，廠商自訂；-1 表示不下發",
+  "kissApplyParams": "下發參數",
+  "kissParamsSent": "KISS 參數已下發",
+  "kissBackToCommand": "回到 TNC 命令模式",
+  "kissBackToCommandTip": "發送 RETURN (0x0F)。多數 KISS TNC 會就此停止轉發，需重啟鏈路才恢復",
+  "rfToCall": "ToCall（目的呼號）",
+  "rfToCallTip": "外部硬體/射頻報文頭裡的目的呼號。預設 APALOC；依 TNC/電台要求填，例如 APRS、APDW15。APRS-IS 仍使用 APALOC,TCPIP*。",
+  "kissRfPath": "射頻中繼路徑",
+  "kissRfPathTip": "射頻上使用的中繼，如 WIDE1-1,WIDE2-1；留空則不指定",
+  "kissRfBeacon": "允許射頻信標",
+  "kissRfBeaconTip": "打開後才會在射頻上定時發射位置。發射需以自己的呼號並在執照範圍內操作",
+  "kissAutoAck": "自動回覆 ACK",
+  "kissAutoAckTip": "關閉後不回覆收到的訊息回執，可減少射頻佔用",
+  "kissAutoReconnect": "斷開後自動重連",
+  "kissNeedConnected": "請先連接 TNC",
+  "tncSwitchOn": "已開啟",
+  "tncSwitchOff": "已關閉",
+  "connTncSourceHint": "TNC 模式下不使用伺服器與過濾器，相關設定已停用",
+  "connectTncBar": "點「連接」建立 TNC 鏈路",
+  "connectingToTnc": "正在連接 TNC · {name}",
+  "tncMsgTitle": "射頻（TNC）模式",
+  "tncMsgDesc": "射頻信道是共享資源，訊息能力相應受限",
+  "tncGroupDisabled": "射頻模式不支援群聊廣播",
+  "tncMsgLimitHint": "單條限 {n} 字元（APRS 訊息規範）",
+  "tncMsgTooLong": "超出射頻模式單條訊息長度上限",
+  "@tncStats": {
+    "placeholders": {
+      "rx": {
+        "type": "String"
+      },
+      "tx": {
+        "type": "String"
+      }
+    }
+  },
+  "@connectingToTnc": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@tncMsgLimitHint": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "licenseSection": "許可證宣告",
   "licenseName": "GNU GPL v3",
   "licenseStatement": "本軟體依據 GNU GPL v3 開源許可證釋出。你可以在遵守許可證條款的前提下執行、研究、修改和再分發本軟體；修改和再分發時須遵守 GPL v3 的相應義務。本軟體不附帶任何擔保。",
@@ -342,8 +1852,9 @@
   "features": "功能特性",
   "openSource": "開源致謝",
   "feedback": "使用者反饋",
+  "feedbackEntryDesc": "到倉庫提 Issue",
+  "openLinkFailed": "開啟連結失敗",
   "officialWebsite": "官方網站",
-  "qqGroup": "QQ 群組",
   "projectRepo": "專案倉庫",
   "testMembers": "測試成員",
   "aiSupport": "AI 算力支援",
@@ -364,9 +1875,9 @@
   "chatSettings2": "聊天設定",
   "dataSettings2": "資料設定",
   "advancedSettings2": "高階設定",
-  "connectionSettings2": "連線設定",
+  "connectionSettings2": "伺服器",
   "myCallsign": "我的呼號",
-  "beaconEnabled": "啟用位置信標",
+  "beaconEnabled": "自動上報",
   "smartBeacon": "智慧信標(依速度分檔)",
   "packetConsole": "資料包控制檯",
   "rawMode": "原始模式",
@@ -412,7 +1923,7 @@
   "showAll": "全部顯示",
   "otherType": "其他",
   "zoomLevel": "縮放 {z}",
-  "datumGcj": "高德火星",
+  "datumGcj": "GCJ-02",
   "datumWgs": "WGS-84",
   "distKm": "距離 {d}km",
   "noStationInView": "該區域暫無臺站 · 點選顯示全部",
@@ -425,7 +1936,7 @@
   "mapHelpLocate": "定位：點選右下角「定位到我」回到目前位置",
   "mapHelpSearch": "搜尋：頂部搜尋框輸入呼號可快速定位臺站",
   "allChangelog": "全部更新日誌",
-  "tapToView": "點選檢視",
+  "tapToView": "雙擊信標查看更多",
   "beaconNow": "手動上報",
   "meLabel": "我",
   "mapZoomIn": "放大",
@@ -433,7 +1944,7 @@
   "mapHome": "回到中心",
   "mapLocate": "定位",
   "mapLayers": "圖層",
-  "featureLiveMap": "高德地圖",
+  "featureLiveMap": "線上地圖",
   "featureLiveMapDesc": "GCJ-02 座標，流暢的縮放與拖拽體驗",
   "featureGps": "GPS 定位",
   "featureGpsDesc": "原生 Android 定位，無需 Google 服務",
@@ -481,7 +1992,129 @@
   "callSymbolDesc": "符號隨位置信標一起傳送",
   "autoReply": "自動應答",
   "sendBeacon": "傳送信標",
-  "mapTypeDesc": "「地圖 2.0（向量）」使用客戶端即時向量渲染，資料量小、縮放清晰；高德向量/衛星為線上柵格瓦片。",
+  "mapTypeDesc": "「地圖 2.0（向量）」使用客戶端即時向量渲染，資料量小、縮放清晰；柵格圖源為線上圖磚，畫質取決於網路。",
+  "offlineLoading": "載入中…",
+  "offlineMap": "離線地圖",
+  "offlineMapDesc": "先把地圖圖磚下載到本機，沒有網路時也能看地圖",
+  "offlineMapFooter": "圖磚只保存在本機，不會上傳；不同圖源的圖磚分開快取",
+  "offlineRegions": "離線區域",
+  "offlineRegionsDesc": "已下載的區域可在地圖上離線檢視",
+  "offlineNew": "新建區域",
+  "offlineNoRegions": "還沒有離線區域",
+  "offlineNoRegionsHint": "點右上角「新建區域」，把常去的地方下載下來",
+  "offlineCacheUsage": "圖磚快取",
+  "offlineCacheUsageDesc": "瀏覽地圖時自動快取，也可手動下載區域",
+  "offlineClearCache": "清除全部圖磚快取",
+  "offlineClearCacheConfirm": "清除全部已下載的地圖圖磚？",
+  "offlineClearCacheConfirmBody": "已下載的圖磚會被刪除，區域記錄會保留（需要重新下載才能離線檢視）。",
+  "offlineAreaHint": "目前畫面範圍就是下載範圍",
+  "offlineSource": "圖源",
+  "offlineName": "名稱",
+  "offlineNameHint": "例如：家附近",
+  "offlineStartDownload": "開始下載",
+  "offlineStatusPending": "等待下載",
+  "offlineStatusRunning": "下載中",
+  "offlineStatusPaused": "已暫停",
+  "offlineStatusDone": "已完成",
+  "offlineStatusCanceled": "已取消",
+  "offlineStatusFailed": "下載失敗",
+  "offlinePause": "暫停",
+  "offlineResume": "繼續",
+  "offlineCancelDownload": "取消",
+  "offlineDeleteKeepTiles": "僅刪除記錄（保留已下載圖磚）",
+  "offlineDeleteWithTiles": "刪除記錄並刪除圖磚",
+  "offlineDownloadBusy": "已有下載任務在進行，請先等待或取消",
+  "offlineCacheSwitch": "快取地圖圖磚",
+  "offlineCacheSwitchDesc": "瀏覽地圖時把圖磚存到本機，之後可離線檢視",
+  "offlineOnlySwitch": "僅使用離線圖磚",
+  "offlineOnlySwitchDesc": "不再從網路載入圖磚，只用已下載/已快取的圖（省流量）",
+  "offlineCacheDisabled": "圖磚快取無法使用（目前平台不支援）",
+  "offlineSwitchFirst": "請先開啟「快取地圖圖磚」",
+  "offlineOnlyWarn": "已開啟「僅使用離線圖磚」，地圖可能顯示不全",
+  "offlineTilesDownloaded": "已下載 {n} 張圖磚",
+  "@offlineTilesDownloaded": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineZoomLevels": "{min}–{max} 級",
+  "@offlineZoomLevels": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineEstimate": "約 {tiles} 張圖磚 · 約 {size}",
+  "@offlineEstimate": {
+    "placeholders": {
+      "tiles": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineTooManyTiles": "範圍太大（約 {tiles} 張圖磚），請縮小範圍或降低最大層級",
+  "@offlineTooManyTiles": {
+    "placeholders": {
+      "tiles": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineDeleteRegionConfirm": "刪除離線區域「{name}」？",
+  "@offlineDeleteRegionConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineDeleteTileCount": "將刪除約 {n} 張圖磚",
+  "@offlineDeleteTileCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineDeletingTiles": "正在刪除 {done}/{total}",
+  "@offlineDeletingTiles": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineFailedCount": "{n} 張失敗",
+  "@offlineFailedCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineTileProgress": "{done}/{total} 張",
+  "@offlineTileProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
   "msgHistory": "訊息記錄",
   "statistics": "統計",
   "clearData": "清除資料",
@@ -489,7 +2122,7 @@
   "favoriteStations": "收藏臺站",
   "manualStations": "手動臺站",
   "wgs84": "WGS-84",
-  "gcj02": "高德火星",
+  "gcj02": "GCJ-02",
   "onlyWgs84": "僅標準 WGS-84",
   "contactList": "聯絡人",
   "contactDesc": "訊息/聯絡人相關的篩選規則",
@@ -505,6 +2138,9 @@
   "clearMessages": "清空全部聊天記錄",
   "clearPackets2": "清除資料包",
   "clearStations": "清除臺站清單",
+  "stationListDesc": "收到的臺站與它們的軌跡，保存在本機",
+  "clearStationsConfirm": "確定要清除全部臺站嗎？共 {n} 個，清除後無法復原（訊息 / 日誌 / 資料包不受影響）。",
+  "stationsCleared": "已清除臺站清單",
   "clearCache": "清除快取",
   "resetAll": "重置全部設定",
   "resetAllDesc": "還原出廠設定",
@@ -580,8 +2216,8 @@
   "disconnect": "斷開連線",
   "connectAprsIs": "連線 APRS-IS",
   "packetsReceived": "收包",
-  "passcodeUnverified": "Passcode 未驗證",
-  "passcodeWarning": "登入密碼可能錯誤，無法正常收發訊息",
+  "passcodeUnverified": "登入未驗證",
+  "passcodeWarning": "Passcode 或帳號口令可能不對，無法正常收發訊息",
   "goSettings": "去設定",
   "connectingServer": "正在連線伺服器…",
   "notConnectedAprsServer": "未連線 APRS-IS 伺服器",
@@ -590,7 +2226,6 @@
   "connectAction": "連線",
   "backgroundRunTip": "背景執行提示：為保證背景執行時持續定位上報，請到系統設定中允許 APRSlocus 背景執行、關閉省電最佳化，並允許自啟動。",
   "connectedAprsIs": "已連線 APRS-IS",
-  "qqGroupDesc": "APRSlocus 軟體 · 反饋問題/交流使用",
   "reselectPoint": "重新選點",
   "disableClustering": "關閉聚合",
   "enableClustering": "開啟聚合",
@@ -639,18 +2274,18 @@
   "copiedAprslocusInfo": "已複製 APRSlocus 資訊",
   "trackPoints": "軌跡 ({count} 點)",
   "sendMessageTo": "發訊息給 {call}…",
-  "navigationUnavailable": "未安裝高德地圖，且無法開啟其他地圖應用程式",
+  "navigationUnavailable": "未安裝地圖應用程式，且無法開啟其他地圖應用程式",
   "stationNoData": "臺站 {call} 尚未收到資料",
   "software": "軟體",
   "close": "關閉",
   "nameLabel": "名稱",
   "viewSponsorDetails": "檢視作者與贊助詳情 →",
   "thanks": "感謝",
-  "qqSoftwareName": "APRSlocus 軟體",
   "usageNotice": "本軟體僅供業餘無線電愛好者學習交流使用\n請遵守當地無線電管理法規",
   "licenseNotice": "GNU GPL v3 開源協議 · Copyright © BG7LZQ",
   "appInfoText": "APRSlocus v{version}\n作者: BG7LZQ (Darion)\n網站: Theez.top",
   "eggBg7lzq": "哎呦你幹嘛~",
+  "eggCuriosityWorld": "請保持你的好奇心探索世界。",
   "eggBg7pgw": "鬧呢？",
   "eggBg7lmw": "默不作聲...",
   "eggBg7osl": "你的膽子肥嘟嘟的",
@@ -689,6 +2324,9 @@
   "inviteMembers": "邀請成員",
   "deleteGroup": "刪除群組",
   "deleteGroupConfirm": "確定刪除「{name}」？此操作無法復原。",
+  "deleteConversation": "刪除會話",
+  "deleteConversationConfirm": "確定刪除與 {call} 的聊天記錄嗎？該會話將從列表中移除，此操作不可恢復。",
+  "clearGroupChatConfirm": "確定清空「{name}」的聊天記錄嗎？此操作不可恢復。",
   "memberOnlineCount": "{members} 名成員 · {online} 線上",
   "leaveGroup": "離開群組",
   "leaveGroupConfirm": "確定離開「{name}」？你將不再收到該群組的訊息。",
@@ -1000,7 +2638,7 @@
   "mapTypeAmap": "高德地圖",
   "mapTypeAmapSatellite": "高德衛星",
   "mapTypeVector": "向量地圖",
-  "amapGroup": "高德",
+  "amapGroup": "國內地圖",
   "domesticMaps": "國內地圖",
   "internationalMaps": "國際地圖",
   "metricUnits": "公制 (km/h, m)",
@@ -1025,11 +2663,19 @@
   "locModeGps": "純 GPS",
   "locModeGpsDesc": "僅衛星定位，更省電",
   "locModeGpsNetwork": "GPS + 網路",
-  "locModeGpsNetworkDesc": "網路輔助，定位更快",
-  "beaconingSection": "信標上報",
+  "locModeGpsNetworkDesc": "網路僅作兜底（GPS 停更時），粗定位不寫軌跡",
+  "locModeNetwork": "純網路",
+  "locModeNetworkDesc": "僅基地台 / Wi-Fi，誤差百公尺級；最省電，適合沒有 GPS 的裝置",
+  "locModeNetworkHint": "純網路模式下只有基地台 / Wi-Fi 定位：誤差常在幾百公尺，且**不會**寫進軌跡與歷史；除非開啟「強制接受網路定位自動上報」，否則不會自動發信標。",
+  "beaconingSection": "自動上報",
   "beaconIntervalTip": "位置信標的傳送間隔，至少 5 秒",
+  "beaconNetInterval": "純網路上報間隔（秒）",
+  "beaconNetIntervalTip": "純網路模式使用固定間隔；網路定位沒有可靠速度，不使用智慧信標（依速度 / 距離 / 轉彎）",
   "beaconContent": "信標上報內容",
   "beaconContentDesc": "隨位置信標一起傳送",
+  "beaconTripMileage": "本次里程",
+  "beaconTotalMileage": "累計里程",
+  "iosFeatureUnsupported": "iOS 不支援經典藍牙 / USB 序列埠鏈路（僅 MFi 認證配件可用），此功能無法開啟；可改用 APRS-IS 連網接入。",
   "phoneBattery": "手機電量",
   "locationStatus": "定位狀態",
   "relocate": "重新定位",
@@ -1089,7 +2735,7 @@
   "oobePasscodeMissingDesc": "Passcode 是 APRS-IS 登入驗證碼，用於識別你的呼號。\n\n使用預設值 -1（未驗證）雖然可以連線，但將無法正常收發訊息與群組。\n\n建議在 https://aprs.cool/AprsPG 輸入呼號查詢正確 Passcode 後填寫。",
   "continueAnyway": "仍然繼續",
   "fillPasscode": "去填寫",
-  "oobeMapFeatureDesc": "高德地圖圖磚，檢視附近 APRS 臺站與軌跡",
+  "oobeMapFeatureDesc": "線上地圖圖磚，檢視附近 APRS 臺站與軌跡",
   "oobeGpsFeatureDesc": "自動取得位置並傳送信標到 APRS-IS",
   "oobeMsgFeatureDesc": "與臺站收發訊息，支援自動應答",
   "oobeIsFeatureDesc": "連線公共伺服器，接收全球 APRS 臺站資料",
@@ -1149,6 +2795,7 @@
   "vectorMapLoadFailed": "向量地圖載入失敗\n{error}",
   "loadingVectorMap": "載入向量地圖…",
   "updateChannel": "更新管道",
+  "updateChannelQinglingHint": "自建鏡像通道（清零）",
   "serverReturned": "伺服器回傳 {code}",
   "invalidResponseData": "回傳資料格式錯誤",
   "noVersionsFound": "找不到任何版本",
@@ -1530,7 +3177,7 @@
   "settingsStationIdentitySubtitle": "呼號、SSID 與備註",
   "settingsDisplayInfoSubtitle": "我的符號與目前定位",
   "settingsLocSourceSubtitle": "選擇座標來源",
-  "settingsBeaconSubtitle": "傳送間隔與上報內容",
+  "settingsBeaconSubtitle": "上報開關、間隔與內容",
   "settingsManualLocSubtitle": "無定位時可手動輸入或選點",
   "settingsManualLocHint": "無法自動定位時，可手動輸入經緯度或用地圖選點，用於信標上報與臺站距離計算。",
   "settingsConnStatusSubtitle": "連線狀態與資訊",
@@ -1555,6 +3202,9 @@
   "deviceFilter": "裝置篩選",
   "lookupQrz": "QRZ 呼號",
   "lookupAprsFi": "aprs.fi 位置",
+  "aprsTv": "APRS.tv",
+  "aprsTvInfo": "詳細頁",
+  "aprsTvMap": "在地圖上查看",
   "linkOpenFailed": "無法開啟連結",
   "beaconAutoAskTitle": "連線成功，自動上報位置？",
   "beaconAutoAskDesc": "是否讓 APRSlocus 在連線後自動定時上報你的位置（信標）？行動臺建議開啟；若只想接收訊息與檢視周邊臺站，可關閉（隨時可手動上報一次）。",
@@ -1573,6 +3223,52 @@
   "weatherPanelSub": "和風天氣 · 當前位置",
   "weatherRefresh": "重新整理",
   "weatherPowered": "資料由和風天氣提供 · APRSlocus",
+  "hfTitle": "短波傳播",
+  "hfSixMeter": "6m 波段",
+  "hfEs": "Es 偶發 E 層",
+  "hfAurora": "極光",
+  "hfF2": "F2 層",
+  "hfBand": "波段",
+  "hfDay": "日間",
+  "hfNight": "夜間",
+  "hfNow": "現在",
+  "hfSfi": "太陽通量",
+  "hfKp": "地磁 Kp",
+  "hfAIndex": "A 指數",
+  "hfSunspots": "太陽黑子",
+  "hfXray": "X 射線",
+  "hfSolarWind": "太陽風速",
+  "hfGeomag": "地磁",
+  "hfNoise": "底噪",
+  "hfMuf": "最高可用頻率",
+  "hfNoData": "暫無短波傳播資料：連網後自動取得",
+  "hfUnavailable": "短波傳播服務暫時無法使用",
+  "hfQGood": "好",
+  "hfQFair": "一般",
+  "hfQPoor": "差",
+  "hfQClosed": "未開通",
+  "hfPowered": "傳播資料由 hamqsl.com（N0NBH）提供 · 全球平均，非本地實測",
+  "hfTipStorm": "地磁暴（Kp≥5）：極區短波路徑衰減明顯，跨極地 DX 幾乎中斷；改走低緯度路徑或轉本地 VHF/UHF",
+  "hfTipGeomagActive": "地磁較活躍：短波高緯度路徑不如平時穩定，DX 通聯建議留出更多呼叫時間",
+  "hfTipLowSfi": "太陽活動偏低（SFI<100）：白天高頻段（15m/12m/10m）機會少，優先 40m/30m/20m",
+  "hfTipHighSfi": "太陽活動活躍（SFI≥150）：白天高頻段（15m/12m/10m）有機會遠距離 DX",
+  "hfTipHighNoise": "底噪偏高：弱信號接收困難，建議收窄頻寬、降低前置增益，必要時用窄帶模式",
+  "hfTipBandGood": "{b} 傳播條件好：本時段優先使用這一段呼叫",
+  "@hfTipBandGood": {
+    "placeholders": {
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "hfTipBandPoor": "{b} 條件偏差：換到其他波段，或等日落/日出灰線再試",
+  "@hfTipBandPoor": {
+    "placeholders": {
+      "b": {
+        "type": "String"
+      }
+    }
+  },
   "weatherCurLoc": "當前位置",
   "weatherNoLoc": "暫無定位：請在「我的電台」開啟位置服務後查看天氣",
   "weatherUnavail": "天氣服務暫時不可用",
@@ -1802,7 +3498,7 @@
   "chatRecords": "聊天記錄",
   "chatRecordsCleared": "聊天記錄已清空",
   "deviceCat": "裝置",
-  "deviceCatDesc": "電台裝置 · 待開放",
+  "deviceCatDesc": "資料來源 · 鏈路與閘道",
   "deviceSettings2": "裝置設定",
   "deviceSettingsSubtitle": "連接你的電台裝置",
   "underConstruction": "前方施工，尚未開放",
@@ -1824,24 +3520,2416 @@
   "accountHonors": "帳號榮譽",
   "achievementsSection": "成就",
   "notLit": "未點亮",
+  "honorCriteriaLine": "獲得條件：{c}",
   "badgeFallback": "徽章",
   "honoredBadges": "已點亮 {n}/{m} 徽章",
-  "@honoredBadges": {"placeholders": {"n": {"type": "String"}, "m": {"type": "String"}}},
+  "@honoredBadges": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
   "achievementsProgress": "{n}/{m} 成就",
-  "@achievementsProgress": {"placeholders": {"n": {"type": "String"}, "m": {"type": "String"}}},
+  "@achievementsProgress": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
   "beaconNotConnected": "未連線",
   "beaconWaitingFix": "等待定位",
+  "beaconNeedConfirm": "待確認上報",
+  "reportStartNow": "開始上報",
   "beaconSoon": "即將",
   "beaconNextIn": "距下次上報 {s}",
-  "@beaconNextIn": {"placeholders": {"s": {"type": "String"}}},
+  "@beaconNextIn": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      }
+    }
+  },
   "beaconImminent": "即將上報…",
   "notifConnected": "已連線",
   "notifConnecting": "連線中",
   "notifDisconnected": "未連線",
+  "notifIcomLanConnected": "{name} 已連線",
+  "notifIcomLanDisconnected": "{name} 未連線",
   "notifOnline": "{n} 在線",
-  "@notifOnline": {"placeholders": {"n": {"type": "String"}}},
+  "@notifOnline": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "notifRx": "收 {n}",
-  "@notifRx": {"placeholders": {"n": {"type": "String"}}},
+  "@notifRx": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "notifBeacon": "信標 {v}",
-  "@notifBeacon": {"placeholders": {"v": {"type": "String"}}}
+  "@notifBeacon": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "selectAll": "全選",
+  "deselectAll": "取消全選",
+  "selectedCount": "已選 {n} 項",
+  "deleteSelected": "刪除 ({n})",
+  "deleteSelectedConfirm": "確定刪除選中的 {n} 個會話？此操作不可恢復。",
+  "chatManageHint": "點擊會話進行選擇，長按也可選中",
+  "conversationsDeleted": "已刪除 {n} 個會話",
+  "stationActions": "台站操作",
+  "deleteStation": "刪除台站",
+  "deleteStationConfirm": "確定刪除台站 {name} 嗎？刪除後將從台站列表移除；若再次收到其報文會重新出現。",
+  "unfavorite": "取消收藏",
+  "copyCallsign": "複製呼號",
+  "callsignCopied": "呼號已複製",
+  "stationDeleted": "已刪除台站",
+  "exportAdif": "匯出 ADIF",
+  "exportAdifDesc": "把會話匯出為 ADIF 日誌檔案，可匯入 Log4OM、N3FJP 等日誌軟體",
+  "export": "匯出",
+  "adifHint": "每筆記錄只含呼號與首則訊息時間（UTC），不含模式與頻段",
+  "adifNoSelection": "請先選擇要匯出的會話",
+  "adifExported": "已匯出 {n} 筆記錄",
+  "adifExportDone": "匯出完成",
+  "adifExportFailed": "匯出失敗，請檢查儲存權限或剩餘空間",
+  "adifSavedTo": "已儲存至：{path}",
+  "adifCopyPath": "複製路徑",
+  "adifPathCopied": "路徑已複製",
+  "chatShortLabel": "單聊",
+  "adifLogFile": "會話匯出為日誌檔案",
+  "adifOptions": "匯出選項",
+  "adifMode": "模式（MODE）",
+  "adifNotWritten": "不寫",
+  "adifModePkt": "PKT（資料包，推薦）",
+  "adifModeFm": "FM（語音）",
+  "adifModeData": "DATA（資料）",
+  "adifSubModeAprs": "附加 SUBMODE=APRS",
+  "adifBand": "頻段（BAND）",
+  "adifStripSsid": "只寫基礎呼號（去掉 -SSID）",
+  "adifPreview": "預覽（將寫出的記錄）",
+  "adifModeRequiredHint": "多數日誌軟體（含 QRZ）要求 MODE，缺少會被拒收",
+  "adifFreq": "頻率（FREQ）",
+  "adifFreqHint": "單位 MHz，留空則不寫",
+  "adifFreqInvalid": "請輸入 MHz 數字，如 144.640",
+  "sysTitle": "系統狀態",
+  "sysLinkOff": "未啟用",
+  "sysRx": "收 {n}",
+  "@sysRx": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sysTx": "發 {n}",
+  "@sysTx": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sysBeacon": "信標 {t}",
+  "@sysBeacon": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "sysStations": "臺站 {n}",
+  "@sysStations": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sysFixOk": "已定位",
+  "sysLinkAudio": "音訊",
+  "sysEmpty": "開啟 APRSlocus 並連線後，這裡會顯示臺站執行狀態",
+  "backupTitle": "備份與還原",
+  "backupSubtitle": "匯出或匯入設定與資料",
+  "backupEntryDesc": "打包設定與資料為 JSON 檔",
+  "backupDesc": "備份檔是 JSON 文字，換機或重裝後可還原；匯入會依分組覆蓋，無法復原。",
+  "backupExport": "匯出備份",
+  "backupExportDesc": "選擇要包含的內容，再存成檔案或複製到剪貼簿",
+  "backupExportToFile": "存成檔案",
+  "backupCopyJson": "複製到剪貼簿",
+  "backupExportDone": "備份已匯出",
+  "backupExportFailed": "匯出失敗，請檢查儲存權限或剩餘空間",
+  "backupCopyDone": "備份內容已複製到剪貼簿",
+  "backupSavedTo": "已儲存到：{path}",
+  "@backupSavedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "backupCatSettings": "設定",
+  "backupCatSettingsDesc": "電台、信標、地圖、篩選、資料來源、伺服器、歷史軌跡",
+  "backupCatStations": "臺站與聯絡人",
+  "backupCatStationsDesc": "我的最愛、手動新增的聯絡人與備註",
+  "backupCatMessages": "訊息記錄",
+  "backupCatMessagesDesc": "單聊訊息與已讀位置",
+  "backupCatChats": "群組聊天",
+  "backupCatChatsDesc": "群組、成員與已讀狀態",
+  "backupCatTranslate": "翻譯設定",
+  "backupCatTranslateDesc": "翻譯介面、金鑰與語言偏好",
+  "backupCatHonors": "成就與榮譽",
+  "backupCatHonorsDesc": "解鎖記錄、計數與預設徽章",
+  "backupItems": "{n} 項",
+  "@backupItems": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "backupSelectAll": "全選",
+  "backupNoSelection": "請至少選擇一個分組",
+  "backupImport": "匯入備份",
+  "backupImportDesc": "選擇先前匯出的 JSON 備份檔",
+  "backupPickFile": "選擇備份檔",
+  "backupPaste": "從剪貼簿貼上",
+  "backupPasteEmpty": "剪貼簿裡沒有文字",
+  "backupPreview": "備份內容",
+  "backupFromVersion": "來源版本 {v}",
+  "@backupFromVersion": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "backupExportedAt": "匯出時間 {t}",
+  "@backupExportedAt": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "backupImportSelected": "匯入所選",
+  "backupImportConfirmTitle": "確認匯入？",
+  "backupImportConfirm": "所選分組會被備份內容覆蓋，且無法復原。建議先匯出一次目前的資料。",
+  "backupImported": "已匯入 {n} 項",
+  "@backupImported": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "backupSkipped": "略過 {n} 項（本版本不認識的內容）",
+  "@backupSkipped": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "backupImportNothing": "備份裡不包含所選分組的資料",
+  "backupRestartTitle": "匯入完成",
+  "backupRestartHint": "資料已寫入，重新啟動後才會完全生效（成就、翻譯、伺服器連線等）。",
+  "backupRestartNow": "結束應用程式",
+  "backupLater": "稍後",
+  "backupSecurityTip": "備份檔包含呼號、伺服器密碼與 API 金鑰，請妥善保管。",
+  "backupWebHint": "Web 版請用「複製到剪貼簿 / 從剪貼簿貼上」匯入匯出。",
+  "backupErrNotJson": "檔案不是有效的 JSON",
+  "backupErrNotBackup": "這不是 APRSlocus 的備份檔",
+  "backupErrSchemaNewer": "備份來自較新版本的 APRSlocus，請先更新應用程式",
+  "backupErrEmpty": "備份裡沒有可匯入的內容",
+  "backupErrTooLarge": "備份檔超過 32 MB，無法讀取",
+  "backupErrRead": "讀取備份檔失敗",
+  "backupErrUnsupported": "目前平台不支援選擇檔案，請改用剪貼簿貼上",
+  "themeTitle": "主題",
+  "themeEntryDesc": "自訂顏色、圖示與文字",
+  "themeSubtitle": "把介面配色、圖示與常用文案改成你自己的",
+  "themePresets": "預設與我的主題",
+  "themePresetTag": "預設",
+  "themeActive": "使用中",
+  "themePresetDefault": "預設",
+  "themePresetOcean": "海洋",
+  "themePresetForest": "森林",
+  "themePresetMidnight": "暗夜",
+  "themePresetSunset": "日落",
+  "themePresetContrast": "高對比",
+  "themeBuiltinHint": "預設主題不可修改，複製為我的主題後即可自由編輯",
+  "themeColors": "顏色",
+  "themeColorsDesc": "逐項覆寫配色；未修改的項跟隨預設",
+  "themeRadius": "卡片圓角",
+  "themeRadiusDesc": "作用於卡片與輸入框（小徽標等不受影響）",
+  "themeIcons": "圖示",
+  "themeIconsDesc": "為底部頁籤與設定入口換圖示",
+  "themeTexts": "文字",
+  "themeTextsDesc": "覆寫常用文案（按鈕與錯誤提示不開放，避免介面變得不可操作）",
+  "themeNew": "新增主題",
+  "themeDuplicate": "複製為我的主題",
+  "themeRename": "重新命名",
+  "themeDelete": "刪除主題",
+  "themeDeleteConfirm": "刪除主題「{name}」？此操作無法復原。",
+  "@themeDeleteConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "themeReset": "恢復預設",
+  "themeResetAll": "重設本主題",
+  "themeSaved": "主題已儲存",
+  "themeNameHint": "主題名稱",
+  "themePickColor": "選擇顏色",
+  "themePickIcon": "選擇圖示",
+  "themePickIconSearch": "搜尋圖示名稱（英文）",
+  "themeEditText": "修改文字",
+  "themeTextHint": "留空即恢復預設",
+  "themeIconImport": "從圖片匯入",
+  "themeIconImportHint": "PNG/JPG/WebP/GIF/BMP/SVG，≤2MB",
+  "themeIconImportDone": "已匯入圖示：{name}",
+  "@themeIconImportDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "themeIconWebHint": "Web 版不支援匯入圖片，請使用內建圖示庫",
+  "themeIconErrFormat": "不支援的圖片格式（支援 PNG/JPG/WebP/GIF/BMP/SVG）",
+  "themeIconErrTooLarge": "圖片超過 2MB，請先壓縮",
+  "themeIconErrFailed": "匯入圖示失敗",
+  "themeIconErrUnsupported": "目前平台不支援匯入圖片",
+  "themeIo": "匯入與匯出",
+  "themeIoDesc": "主題是 JSON 文字，可以分享給別人，也可以手動編輯",
+  "themeExport": "匯出此主題",
+  "themeExportAll": "匯出全部主題",
+  "themeImport": "匯入主題",
+  "themeImportPaste": "從剪貼簿匯入",
+  "themeImportDone": "已匯入 {n} 個主題",
+  "@themeImportDone": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "themeErrNotJson": "檔案不是有效的 JSON",
+  "themeErrNotTheme": "這不是 APRSlocus 主題檔",
+  "themeErrSchemaNewer": "主題來自較新版本的 APRSlocus，請先更新應用程式",
+  "themeErrEmpty": "檔案裡沒有可用的主題",
+  "themeFixedPrimary": "目前主題已固定主色，請到「主題」頁修改",
+  "themeTokenPrimary": "主色",
+  "themeTokenSurface": "卡片表面",
+  "themeTokenBackground": "頁面背景",
+  "themeTokenBackgroundSoft": "次層背景",
+  "themeTokenTextPrimary": "主文字",
+  "themeTokenTextSecondary": "次要文字",
+  "themeTokenTextMuted": "弱化文字",
+  "themeTokenDivider": "分隔線",
+  "themeTokenSuccess": "成功/上線",
+  "themeTokenWarning": "警告",
+  "themeTokenDanger": "危險/離線",
+  "themeTokenInfo": "資訊/強調",
+  "themeBg": "背景圖",
+  "themeBgDesc": "用一張圖片做整個介面的底；卡片會自動變得半透明",
+  "themeBgPick": "選擇圖片",
+  "themeBgReplace": "更換圖片",
+  "themeBgRemove": "移除背景圖",
+  "themeBgOpacity": "不透明度",
+  "themeBgOpacityDesc": "同時決定遮罩濃度：調高更看見圖，也更容易看不清文字",
+  "themeBgBlur": "模糊",
+  "themeBgBlurDesc": "模糊能把照片的細節壓掉，讓上面的文字更清楚",
+  "themeBgFit": "填滿方式",
+  "themeBgFitCover": "鋪滿",
+  "themeBgFitContain": "完整顯示",
+  "themeBgFitStretch": "拉伸",
+  "themeBgFitTile": "並排",
+  "themeBgNone": "未設定",
+  "themeBgErrTooLarge": "背景圖超過 8MB，請先壓縮（圖示上限是 2MB）",
+  "themeBgLocalOnly": "背景圖只存在本機：主題檔裡只記錄引用，不含圖片本身，分享給別人後對方會看到無背景的主題。",
+  "themeBgDisabledHint": "目前主題未使用背景圖，介面底為純色",
+  "themeExportWithImages": "匯出時包含圖片",
+  "themeExportWithImagesHint": "匯出檔會包含圖片本體（約 {size}），對方匯入後能直接看到同樣的背景與圖示；檔案因此不再適合手動編輯。",
+  "@themeExportWithImagesHint": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "themeExportNoImages": "目前主題沒有引用圖片，匯出檔只含配色與文字",
+  "themeExportClipboardTooBig": "圖片較大，無法透過剪貼簿傳遞，請用「匯出全部主題」存成檔案",
+  "themeImportImagesSkipped": "有 {n} 張圖片未匯入（過大或格式不支援）",
+  "@themeImportImagesSkipped": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "backupThemeImagesHint": "備份會包含主題引用的圖片本體；不包含時，換機還原後主題會回退成內建圖示",
+  "backupThemeImagesOff": "不含圖片：備份更小，但換機還原後主題會缺少背景與自訂圖示",
+  "themeSurface": "卡片表面",
+  "themeSurfaceDesc": "有背景圖時，卡片要多透才既看得見圖又讀得清字",
+  "themeSurfaceAlpha": "不透明度（越低越透）",
+  "themeSurfaceAlphaDesc": "0.85 左右既保留遮蓋力又透出一點背景；低於 0.6 文字容易糊",
+  "themeSurfaceNoBg": "目前沒有背景圖，這一項暫時看不出效果",
+  "themeLayout": "介面鬆緊與字體",
+  "themeLayoutDesc": "只作用於卡片與輸入框的留白，不改各處細節間距",
+  "themeDensity": "鬆緊",
+  "themeDensityCompact": "緊湊",
+  "themeDensityNormal": "標準",
+  "themeDensityComfortable": "寬鬆",
+  "themeDensityHint": "改的是卡片內邊距；若某項看起來沒變，說明那處留白是單獨寫死的",
+  "themeFont": "字體",
+  "themeFontDefault": "跟隨系統",
+  "themeFontSystem": "系統介面字體",
+  "themeFontMono": "等寬",
+  "themeFontHint": "只使用系統已裝的字體；某台裝置沒裝時會自動回退，不會變方框",
+  "themeTabs": "強調色",
+  "themeTabsDesc": "入口卡片的漸變色，以及每個頁籤自己的強調色",
+  "themeUniformAccent": "統一入口卡片配色",
+  "themeAccentFrom": "漸變起始色",
+  "themeAccentTo": "漸變結束色",
+  "themeOverridden": "已自訂",
+  "themeFollowsPrimary": "跟隨主色",
+  "themeBgAlign": "對齊",
+  "themeAlignCenter": "置中",
+  "themeAlignTop": "上",
+  "themeAlignBottom": "下",
+  "themeAlignLeft": "左",
+  "themeAlignRight": "右",
+  "themeAlignTopLeft": "左上",
+  "themeAlignTopRight": "右上",
+  "themeAlignBottomLeft": "左下",
+  "themeAlignBottomRight": "右下",
+  "themeBgScale": "縮放",
+  "themeBgScaleDesc": "1.0 = 原始尺寸；放大可用於「只取畫面一角」",
+  "themeAuthor": "作者",
+  "themeDescription": "說明",
+  "themeSkinInfo": "皮膚資訊",
+  "themeSkinInfoDesc": "分享給別人時，這兩項會跟著皮膚一起走",
+  "themeAuthorHint": "你的呼號或暱稱",
+  "themeDescHint": "一句話說明這套皮膚",
+  "themePreviewSwatches": "預覽色板",
+  "themePresetGraphite": "石墨",
+  "themePresetSakura": "櫻花",
+  "themePresetTerminal": "終端",
+  "themePresetAmber": "琥珀",
+  "sysRecentLabel": "最近收到",
+  "audioWavImportAction": "選擇 WAV 檔案",
+  "audioWavExportToDownloads": "匯出到下載目錄",
+  "audioWavSavedTo": "已儲存到 {path}",
+  "@audioWavSavedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "audioWavCopyPath": "複製路徑",
+  "audioWavPathCopied": "路徑已複製",
+  "audioWavCanceled": "已取消（未選擇檔案）",
+  "audioWavVerifyFailed": "匯出前的自檢失敗：生成的音訊解不出本報文（請回報）",
+  "audioWavMobileHint": "Android 不能寫任意目錄：匯出會存到「下載/APRSlocusAudio」，無需填路徑；複製到電腦後即可餵給 Direwolf 或電台",
+  "audioWavPickHint": "桌面端請在下方填寫 WAV 路徑",
+  "audioTxLevel": "發射電平",
+  "audioTxLevelTip": "發射前系統會把媒體音量拉到最大、並暫停麥克風擷取；峰值太低或削頂都會讓對端解不出",
+  "audioTxPeak": "峰值 {p}% · {sec}s · 前導 {flags} flag",
+  "@audioTxPeak": {
+    "placeholders": {
+      "p": {
+        "type": "int"
+      },
+      "sec": {
+        "type": "String"
+      },
+      "flags": {
+        "type": "int"
+      }
+    }
+  },
+  "audioTxLevelClip": "波形削頂：請把「輸出幅度」調到 0.8 以下（削頂會產生諧波）",
+  "audioTxLevelLow": "電平偏低：對方可能解不出，請調高「輸出幅度」與裝置音量",
+  "audioWiringHint": "接電台請用音訊線（耳機孔 → 電台資料孔/麥克風）；手機喇叭在 2200Hz 衰減很大，對著麥克風很難解出。對端是電腦上的 Direwolf 時，先用「匯出」出的 WAV 驗證一遍，能解出就說明問題在音訊通路而不是協定",
+  "packetLimitRf": "整包 {bytes} 位元組 · 射頻單幀上限 {max} 位元組",
+  "@packetLimitRf": {
+    "placeholders": {
+      "bytes": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "packetLimitIs": "整包 {bytes} 位元組 · APRS-IS 單行上限 512 位元組",
+  "@packetLimitIs": {
+    "placeholders": {
+      "bytes": {
+        "type": "int"
+      }
+    }
+  },
+  "packetTcpipWarning": "含 TCPIP*：射頻上會被自動剔除（那是 APRS-IS 的路徑）",
+  "packetSent": "已交給鏈路發送：{line}",
+  "@packetSent": {
+    "placeholders": {
+      "line": {
+        "type": "String"
+      }
+    }
+  },
+  "packetSendFailed": "未發送：{err}",
+  "@packetSendFailed": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "tncSerialBaud": "串列埠線速 (bd)",
+  "tncSerialBaudTip": "USB 串列線與電台資料埠必須同速，否則一個位元組都收不到。常見值：9600 / 19200 / 38400 / 57600 / 115200。藍牙 SPP 沒有線速概念，綁藍牙裝置時此項不生效。",
+  "tncSerialBaudHint": "改完線速後需要重新連線才會生效（點「下發參數」會自動重連一次）",
+  "tncSerialBaudBluetooth": "目前綁的是藍牙裝置：藍牙 SPP 沒有線速概念，此項不生效",
+  "uiMaterial": "介面材質",
+  "uiMaterialDesc": "讓卡片、頂欄與彈窗半透明，並在她們背後做真實模糊",
+  "uiMaterialOff": "關閉（實色）",
+  "uiMaterialOffDesc": "表面實色，與舊版完全一致",
+  "uiMaterialGlass": "磨砂玻璃",
+  "uiMaterialGlassDesc": "更透、模糊更強：像 Windows 11 的壓克力（Acrylic）",
+  "uiMaterialMica": "雲母",
+  "uiMaterialMicaDesc": "更實、模糊較輕，帶一層主色色調：像 Windows 11 的雲母（Mica）",
+  "uiMaterialHint": "材質只作用於應用程式自己的表面（卡片、頂欄、導覽列、彈窗、地圖浮層），不是系統視窗的透明。模糊要佔顯卡：舊機型上可能不如關閉時順暢。",
+  "uiMaterialBgHint": "目前主題用了背景圖：材質不再另畫底色，只把頂欄與浮層做成磨砂。",
+  "uiMaterialPreview": "預覽",
+  "uiLayout": "介面佈局",
+  "uiLayoutDesc": "2.0 把地圖當成整個介面的底：其餘頁面收進底部可上滑的卡片",
+  "uiLayoutClassic": "經典佈局（1.0）",
+  "uiLayoutClassicDesc": "寬螢幕左側欄 + 窄螢幕底部導覽，與舊版完全一致",
+  "uiLayoutSheet": "地圖為基底（2.0）",
+  "uiLayoutSheetDesc": "地圖常駐整螢幕；台站 / 訊息 / 資料包 / 設定收進底部可拖曳卡片，上滑或點把手即可展開",
+  "uiLayoutHint": "切換後立即生效，兩種佈局的設定各自保留；卡片收起時地圖上的按鈕會自動上移",
+  "linkNotConnected": "未連線",
+  "linkTapForSettings": "點一下查看伺服器設定",
+  "uiMaterialGlassFull": "滿血磨砂玻璃",
+  "uiMaterialGlassFullDesc": "最透、最糊，而且**小元件也一起糊**（工具鈕 / 圖例 / 小提示都有磨砂）—— 觀感最重，也最吃顯卡",
+  "posAccuracy": "位置精度",
+  "locationStill": "靜止",
+  "dataSourceAudioShort": "音訊",
+  "historyTracks": "歷史軌跡",
+  "historyTracksDesc": "按天記錄自己的速度與里程，儲存在本機",
+  "historyEmpty": "還沒有歷史軌跡。開始定位並移動後會自動記錄。",
+  "historyTotalDistance": "總里程",
+  "historyMaxSpeed": "最高速度",
+  "historyMovingTime": "移動時長",
+  "historyPoints": "軌跡點",
+  "historyClearDay": "刪除這一天的記錄",
+  "historyCleared": "已刪除該天記錄",
+  "historyClearAll": "清空全部歷史軌跡",
+  "historyClearAllConfirm": "確定要清空全部歷史軌跡嗎？此操作無法復原。",
+  "historyClearedAll": "已清空全部歷史軌跡",
+  "sensorAssist": "感測器輔助定位",
+  "sensorAssistDesc": "用加速度計判斷是否真的在移動、用指南針補正低速航向，讓軌跡打點更準（僅 Android 生效）。",
+  "historyTapDay": "點按某一天可查看地圖與回放",
+  "historyPlay": "播放",
+  "historyPause": "暫停",
+  "historyReplay": "重播",
+  "historyFollow": "跟隨",
+  "locationCoarse": "網路定位（粗）",
+  "locModeNetHint": "網路/基地台定位誤差常在幾百公尺。為免地圖上的「我」來回跳，只有 GPS 停更 5 分鐘後才用它兜底；粗定位點不寫進軌跡與歷史，也不會觸發自動上報。",
+  "tierMinDist": "移動距離 (公尺)",
+  "tierMinDistHint": "自上次上報以來移動超過這個距離，就補報一次；0 = 關閉（只按間隔）",
+  "orMoveM": "或移動 {dist} m",
+  "@orMoveM": {
+    "placeholders": {
+      "dist": {
+        "type": "String"
+      }
+    }
+  },
+  "tierMinTurn": "航向變化 (度)",
+  "tierMinTurnHint": "轉過這個角度就補報一次（可填 10~180）；0 = 關閉。只在行駛中生效（停著不動時航向是雜訊）",
+  "orTurnDeg": "或轉 {deg}°",
+  "@orTurnDeg": {
+    "placeholders": {
+      "deg": {
+        "type": "String"
+      }
+    }
+  },
+  "inputTapHint": "點擊輸入",
+  "callCommentEmpty": "未填寫 · 點這裡輸入",
+  "noticeTitle": "公告",
+  "noticeEmpty": "暫無公告",
+  "noticeLoading": "正在取得…",
+  "noticeReadMore": "查看全文",
+  "noticeCached": "快取 · {ago}",
+  "@noticeCached": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeOfflineCache": "離線快取 · {time}（連網後會自動更新）",
+  "@noticeOfflineCache": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "timeJustNow": "剛剛",
+  "refresh": "重新整理",
+  "noticeEntryDesc": "查看官網發布的最新公告",
+  "ossLicenseSection": "開源與授權",
+  "creditsSection": "致謝名單",
+  "guideTitle": "功能導覽",
+  "guideGotIt": "知道了",
+  "guideShowAgain": "重看本頁引導",
+  "guideHomeTitle": "主頁 · 地圖與臺站",
+  "guideHomeBody": "點一個臺站看它的軌跡與詳情；底部按鈕把你的位置送出去（需先連線）。",
+  "guideImmersiveTitle": "沉浸地圖",
+  "guideImmersiveBody": "全螢幕看臺站：雙指縮放、單指拖曳，左下角可切換「跟隨自己」，左上角返回。",
+  "guideMessagesTitle": "訊息",
+  "guideMessagesBody": "輸入呼號即可開聊；右上角能建群組、發廣播。收不到回覆時，先確認頂部已連線。",
+  "guideDeviceTitle": "裝置與資料來源",
+  "guideDeviceBody": "選資料從哪來（APRS-IS / TNC / 音效卡）以及用哪條鏈路發射。藍牙 TNC 要先去「裝置」子頁配對。",
+  "guideSettingsTitle": "設定",
+  "guideSettingsBody": "八類入口：電台、信標、連線、顯示、裝置、資料、進階、更新。改完的設定立刻生效，不需要重啟。",
+  "guideOfflineMapTitle": "離線地圖",
+  "guideOfflineMapBody": "框選一塊區域下載圖磚，沒網路也能看地圖。下載可隨時暫停，之後接著下。",
+  "guideLogTitle": "系統日誌",
+  "guideLogBody": "收發包與鏈路事件都記在這裡。排查問題時先看這裡，右上角可以複製全部日誌。",
+  "guideBackupTitle": "備份與還原",
+  "guideBackupBody": "匯出設定檔，換機後一鍵還原。圖磚與翻譯快取不在備份內，需重新下載。",
+  "guideExportAdifTitle": "匯出 ADIF",
+  "guideExportAdifBody": "把收到的臺站位置匯出成 ADIF 檔，供日誌軟體匯入。可選時間範圍與模式。",
+  "guidePacketsTitle": "資料封包",
+  "guidePacketsBody": "原始收發報文列表，用來核對解析結果。點一行可以看到完整內容。",
+  "guideResetRow": "重新查看功能導覽",
+  "guideResetTitle": "重新查看功能導覽？",
+  "guideResetConfirm": "清空「已看過」記錄，各頁頂部的小提示卡會再出現一次。",
+  "guideResetButton": "重新顯示",
+  "guideResetDone": "功能導覽已重設",
+  "guideStationsTitle": "臺站列表",
+  "guideStationsBody": "收到的臺站都在這裡，可搜尋、排序、依距離篩選；列表與地圖共用同一份篩選條件。",
+  "guideTrackHistoryTitle": "軌跡回放",
+  "guideTrackHistoryBody": "依日期回放某個臺站當天走過的路線，拖動時間軸可以看每一段。",
+  "guideThemeTitle": "主題與介面",
+  "guideThemeBody": "換配色、背景圖、介面材質與縮放；改完立刻生效，可以在同一頁對比。",
+  "guideTranslateTitle": "翻譯",
+  "guideTranslateBody": "設定聊天自動翻譯的目標語言與介面。沒設介面時不會翻譯，這裡會說明怎麼設。",
+  "guideAudioTitle": "音效卡 TNC",
+  "guideAudioBody": "用耳機孔 / 音效卡收發 AFSK 報文：選音訊裝置、調音量與增益，先「測試音」再連線。",
+  "guideTncDeviceTitle": "藍牙 TNC",
+  "guideTncDeviceBody": "搜尋並配對藍牙 TNC；配對後回到「鏈路」頁把它選作資料來源。",
+  "guidePkwdwplTitle": "航點 連接器",
+  "guidePkwdwplBody": "透過串列埠讀取電台輸出的航點語句（$PKWDWPL / $GPWPL）：選連接埠與鮑率，連上後地圖上會出現對方台站。",
+  "guideMoreInSettings": "之後可在「設定 → 重新查看功能導覽」裡再看",
+  "beaconCoarseFix": "網路定位中 · 暫不自動上報",
+  "beaconCoarseHint": "目前定位來自網路（粗，誤差常達幾百公尺）—— 自動上報已暫停，GPS 恢復後自動繼續；期間仍可手動上報。",
+  "locationGarmin": "佳明 LiveTrack",
+  "hrCardTitle": "心率",
+  "hrCardSubtitle": "藍牙心率帶（標準心率服務），可隨信標一起上報",
+  "hrIncludeInBeacon": "信標附帶心率",
+  "hrIncludeHint": "開啟後在位置包的備註裡加 HR=nn（APRS 的通行寫法，第三方地圖會當備註顯示）。沒有讀數時不會發 HR=0 —— 那會被收端當成「心率 0」而不是「沒測」。",
+  "hrConnected": "已連線 {name}",
+  "hrWaitReading": "等待讀數（把心率帶貼緊皮膚）",
+  "hrSearch": "搜尋心率裝置",
+  "hrScanning": "正在搜尋…",
+  "hrStopScan": "停止搜尋",
+  "hrNoDevice": "沒有找到心率裝置。確認心率帶正在廣播（多數胸帶貼上電極片就開始廣播），並讓它離手機近一些。",
+  "hrConnect": "連線",
+  "hrDisconnect": "斷開",
+  "hrForget": "忘記該裝置",
+  "hrNotSupported": "本機不支援藍牙心率（該功能在 Android / iOS 版提供）",
+  "hrConflictWithTnc": "這個裝置正被 TNC / 航點 的藍牙鏈路使用，不能同時當心率帶",
+  "hrStrapHint": "支援標準心率服務（0x180D）的胸帶／臂帶都行，例如 Polar H10、Garmin HRM、邁金、Coospo。TNC 走經典藍牙、心率走 BLE，兩條鏈路互不干擾。",
+  "garminCardTitle": "佳明 LiveTrack",
+  "garminCardSubtitle": "把佳明手錶的活動即時位置接進來，隨信標上報",
+  "garminUrlLabel": "分享連結",
+  "garminPaste": "從剪貼簿貼上",
+  "garminStart": "開始追蹤",
+  "garminStop": "停止追蹤",
+  "garminRunning": "追蹤中",
+  "garminStats": "已轉發 {n} 個點 · 最後更新 {t}",
+  "garminBadUrl": "連結格式不對。請貼上完整的 LiveTrack 分享連結（含 /session/…/token/…）",
+  "garminNoPoints": "還沒有取到點。活動可能剛開始，或連結已過期。",
+  "garminError": "抓取失敗：{error}",
+  "garminHowTo": "怎麼拿到連結：在佳明 Connect App 裡打開該活動 → 分享 → 選「APRSlocus」（本應用已註冊系統分享入口），連結會自動填到這裡並開始追蹤；也可以手動複製連結後貼到上面。",
+  "garminSharedToast": "已收到佳明分享連結",
+  "garminOpen": "去設定",
+  "garminWebUnsupported": "Web 版不支援（瀏覽器的跨域限制），請在 Android / Windows 版使用",
+  "hrForTncNote": "心率帶與 TNC 用的是兩套藍牙（BLE / 經典），可以同時連線",
+  "garminUrlHint": "livetrack.garmin.com/session/…/token/…",
+  "beaconGarminSource": "佳明 LiveTrack 上報中",
+  "beaconGarminNext": "佳明上報 · {s} · ❤{hr}",
+  "@beaconGarminNext": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      },
+      "hr": {
+        "type": "String"
+      }
+    }
+  },
+  "posSourceLabel": "位置來源",
+  "hrSourceLabel": "心率來源",
+  "ownSourcePhoneGps": "手機 GPS",
+  "positionBeaconDetail": "位置信標 · 網格 {grid} · {detail}",
+  "beaconAttachedHr": "心率 {hr}",
+  "beaconAttachedNone": "未附帶心率",
+  "@positionBeaconDetail": {
+    "placeholders": {
+      "grid": {
+        "type": "String"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "@beaconAttachedHr": {
+    "placeholders": {
+      "hr": {
+        "type": "String"
+      }
+    }
+  },
+  "posSourceIdle": "未追蹤（未啟動定位）",
+  "ownSourceGarminLive": "追蹤中（手機 GPS 已讓位）",
+  "ownSourceGarminStale": "連結有效，但佳明沒有新點（暫時用不到）",
+  "ownSourceHrIdle": "未連線（點一下連線心率帶）",
+  "hrLineHr": "心率 {hr}",
+  "@hrLineHr": {
+    "placeholders": {
+      "hr": {
+        "type": "String"
+      }
+    }
+  },
+  "garminShareNoLink": "分享的內容裡沒有找到佳明 LiveTrack 連結",
+  "hrFromGarmin": "心率來自佳明 LiveTrack（手錶）",
+  "sourceMovedHint": "電台鏈路（TNC、WLAN 電台、音效卡）在「設定 → 裝置」裡啟用",
+  "posSourcePrecedence": "同時可用時的優先順序：模擬/手動位置 › 外接 GPS 模組 › 佳明（手錶有即時資料時）› 手機 GPS",
+  "posSourceUsing": "目前使用：{src}",
+  "posSrcSim": "模擬/手動位置",
+  "posSrcGarmin": "佳明 LiveTrack",
+  "posSrcPhone": "手機 GPS",
+  "posSrcNone": "未定位",
+  "@posSourceUsing": {
+    "placeholders": {
+      "src": {
+        "type": "String"
+      }
+    }
+  },
+  "garminNotStarted": "未開啟追蹤",
+  "garminAutoFilled": "已自動填入分享連結",
+  "garminLinkOk": "連結有效",
+  "beaconForceCoarse": "強制接受網路定位自動上報",
+  "beaconForceCoarseHint": "預設不開啟：網路定位（基地台 / Wi-Fi）常偏幾百公尺，自動發出去等於向全網宣告一個錯座標。只有裝置沒有 GPS（平板 / 只有網路定位）時才建議打開 —— 打開後粗定位也會自動發射；地圖與軌跡仍照原樣過濾粗點，不會因此變亂。手動「立即上報」不受這個開關影響。",
+  "beaconCoarseForced": "網路定位（粗）· {s}",
+  "beaconCoarseForcedNote": "正在用網路定位（粗）上報",
+  "@beaconCoarseForced": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      }
+    }
+  },
+  "advancedMenu": "進階設定",
+  "aprsStatus": "獨立狀態報文",
+  "aprsStatusHint": "這一點發的是**獨立一幀**狀態報文（`>` 開頭、不含座標、不會移動你在 aprs.fi 上的位置），與上面那行備註是兩種不同的 APRS 報文。留空則傳送內建的 APRSlocus 在線幀。",
+  "beaconAltLabel": "高度（公尺，留空跟隨定位）",
+  "beaconAltNone": "隨定位自動傳送 · 目前沒有海拔",
+  "beaconAltTip": "填了就用手填的這個海拔（更可靠：無氣壓計機型、室內、只有網路定位時 GPS 海拔常不可用），留空則跟隨定位的海拔。傳送時按英尺編成 `/A=aaaaaa` 六位；這是臺站**海拔**，與下面 PHG 裡的「天線高度」（高於當地平均地面）是兩個不同的量。",
+  "beaconAltWillSend": "目前將發出：",
+  "beaconAntHeightLabel": "天線高度（英尺）",
+  "beaconGainLabel": "增益（dB）",
+  "beaconPhgPreview": "報文中將包含：{phg}",
+  "@beaconPhgPreview": {
+    "placeholders": {
+      "phg": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconPhgTip": "功率 / 天線高度 / 增益同屬一個 PHG 資料擴充，填了任一項就一起編碼送出（規範裡它是固定的 7 位元組欄位）。功率取不超過實際值的最大檔：25 W 報 25、30 W 也只報 25 —— 寫大了等於虛報覆蓋範圍。天線高度是「高於當地平均地面」，與上面自動傳送的 /A= 海拔是兩個不同的量。",
+  "phgTitle": "PHG 天線資訊",
+  "phgPower": "功率",
+  "phgHeight": "天線高度",
+  "phgGain": "增益",
+  "phgDirection": "方向",
+  "phgOmni": "全向",
+  "beaconPowerLabel": "功率（瓦）",
+  "txButton": "發射",
+  "txPartPosition": "位置報文",
+  "txPartStatus": "狀態報文",
+  "txSent": "已發射：{parts}",
+  "@txSent": {
+    "placeholders": {
+      "parts": {
+        "type": "String"
+      }
+    }
+  },
+  "txNoFixKeptStatus": "已發射：{parts}（還沒有定位，帶 PHG 的位置報文沒能發出）",
+  "connStatusSent": "已連線 · 狀態報文已發送 ({call})",
+  "connTncStatusSent": "TNC 已連線 · 狀態報文已發送 ({arg})",
+  "connAudioStatusSent": "音訊已發射 · 狀態報文已發送 ({call})",
+  "@txNoFixKeptStatus": {
+    "placeholders": {
+      "parts": {
+        "type": "String"
+      }
+    }
+  },
+  "@connStatusSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@connTncStatusSent": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@connAudioStatusSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "codeContribution": "貢獻程式碼",
+  "historyCharts": "折線圖",
+  "historyChartsShow": "顯示折線圖",
+  "historyChartsHide": "隱藏折線圖",
+  "historyChartHr": "心率",
+  "historyChartSpeed": "速度",
+  "historyChartDist": "里程",
+  "audioOutDevice": "播放裝置",
+  "audioInDevice": "擷取裝置",
+  "audioDeviceDefault": "系統預設",
+  "audioDeviceHint": "裝置已儲存；重新連接音訊連結後生效",
+  "tncTxSerial": "發射串口",
+  "tncTxSerialDefault": "與接收同一個",
+  "tncTxSerialHint": "已儲存。預設與接收共用一個埠；分開埠可避免 Windows 上讀寫爭用同一 COM 埠。",
+  "beaconBarStyle": "上報狀態列",
+  "beaconBarClassic": "經典",
+  "beaconBarDetailedOption": "詳細",
+  "beaconBarStyleTip": "經典＝一行（狀態 + 立即上報）；詳細＝多一行判據：目前檔位、還差多少秒、距離打點還差多少公尺、轉彎還差多少度，並每秒更新一次。",
+  "beaconBarTierNetwork": "網路定位固定間隔",
+  "beaconBarTierSmart": "智能檔",
+  "beaconBarTierSmartFrom": "智能檔 · ≥{speed} km/h",
+  "@beaconBarTierSmartFrom": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarTierFixed": "固定間隔",
+  "beaconBarTimeLeft": "時間 {time}",
+  "@beaconBarTimeLeft": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarDistLeft": "距離 {dist}",
+  "@beaconBarDistLeft": {
+    "placeholders": {
+      "dist": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarTurnLeft": "轉彎 {cur}° / {need}°",
+  "@beaconBarTurnLeft": {
+    "placeholders": {
+      "cur": {
+        "type": "String"
+      },
+      "need": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarTurnLowSpeed": "轉彎待機 · 需 ≥{speed} km/h",
+  "@beaconBarTurnLowSpeed": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarTurnWait": "轉彎待機 · {time} 後可判",
+  "@beaconBarTurnWait": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "netSymbol": "網路定位時的臺站圖示",
+  "netSymbolHint": "純網路定位的點可能偏幾百公尺到幾公里，換一個圖示能讓別人一眼看出「這是網路標的位」。預設跟隨「我的符號」。",
+  "netSymbolFollow": "跟隨我的符號",
+  "extGpsStandby": "外接 GPS 優先時手機 GPS 待機",
+  "extGpsStandbyTip": "外接 GPS（Garmin LiveTrack）推送資料時，停掉手機的定位以省電；外接失效時會自動切回手機 GPS，並在狀態列與日誌中說明。關掉它也不會讓位置變錯——位置優先順序本來就是「外接優先」。",
+  "sponsorEntry": "贊助與鳴謝",
+  "sponsorEntryDesc": "名單與贊助方式（伺服器與地圖流量都靠它）",
+  "connectingGitHub": "正在連線 GitHub",
+  "expandNotes": "展開全部",
+  "collapseNotes": "收合",
+  "hrAlarmCard": "心率異常告警",
+  "hrAlarmCardSub": "讀數越界時彈警告，可一鍵撥號或向附近臺站求助",
+  "hrAlarmEnabled": "啟用異常告警",
+  "hrAlarmEnabledTip": "只提醒，不代替你行動：撥號與發求助都必須你親手按（誤報的代價不對稱）。判定用的是即時讀數，讀數過期時不會報警。",
+  "hrAlarmHighLabel": "上限（bpm）",
+  "hrAlarmHighTip": "讀數達到或超過即告警。取值 80~240。這是「明顯不正常」而非運動區間，一般運動心率不該設在 150 以下。",
+  "hrAlarmLowLabel": "下限（bpm）",
+  "hrAlarmLowTip": "讀數達到或低於即告警（取值 20~100）。靜息心率偏低的人應向醫師確認後再改這個值。",
+  "hrAlarmTelLabel": "緊急號碼",
+  "hrAlarmTelTip": "告警時「撥打」用這個號碼，預設 120。不同地區/情境可改成 112 或隊友的號碼。",
+  "hrAlarmTitle": "心率異常",
+  "hrAlarmBody": "偵測到心率 {bpm} bpm，超出你設定的 {low}~{high} 範圍。\n\n如果身體不適，請立即撥打急救電話；也可以向附近 100 公里內的臺站發出求助訊息，附近有火腿收到就能看到。",
+  "@hrAlarmBody": {
+    "placeholders": {
+      "bpm": {
+        "type": "String"
+      },
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      }
+    }
+  },
+  "hrAlarmDismiss": "我沒事",
+  "hrAlarmCall": "撥打急救電話",
+  "hrAlarmSendNearby": "向附近臺站求助",
+  "hrAlarmNoDialer": "這台裝置不能打電話",
+  "hrAlarmNoNearby": "附近 100 公里內沒有已知臺站",
+  "hrAlarmSendConfirmTitle": "確認傳送求助",
+  "hrAlarmSendConfirmBody": "將向最近的 {n} 個臺站各發一則訊息：\n{calls}\n\n這些訊息會出現在對方的手機上，請確認後再發。",
+  "@hrAlarmSendConfirmBody": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "calls": {
+        "type": "String"
+      }
+    }
+  },
+  "hrAlarmSent": "已向 {n} 個臺站發出求助",
+  "@hrAlarmSent": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "hrAlarmNotif": "心率異常 {bpm} bpm",
+  "@hrAlarmNotif": {
+    "placeholders": {
+      "bpm": {
+        "type": "String"
+      }
+    }
+  },
+  "locExtGpsActive": "外接 GPS 供位 · 手機 GPS 已待機",
+  "locExtGpsLost": "外接 GPS 已失效 · 改用導航手機 GPS",
+  "locPhoneGpsActive": "手機 GPS 已接管",
+  "linkNoServer": "還沒填伺服器位址 · 點一下去設定裡填",
+  "linkNoPasscode": "還沒填驗證碼 · 點一下去設定裡填",
+  "lifeGuard": "生命守護",
+  "lifeGuardSubtitle": "心率異常告警與求助入口",
+  "lifeGuardEntryDesc": "心率異常時告警、撥打急救、向附近臺站求助",
+  "lifeGuardBeta": "測試功能",
+  "lifeGuardIntroTitle": "這是什麼",
+  "lifeGuardIntroBody": "連接外接心率裝置（藍牙心率帶或 Garmin LiveTrack）時，讀數越過你設的上/下限會彈出告警，並出現在系統通知列。告警裡給兩條路：撥打緊急電話，或向附近的臺站發出求助訊息。\n\n它只提醒、不代替你行動 —— 撥號與發求助都必須你親手按。誤報的代價是不對稱的：靜默不動只是錯過一次提醒，而自動發出去的求救會讓一群人真的出動。",
+  "lifeGuardCondTitle": "開啟條件",
+  "lifeGuardCondSubtitle": "滿足這些條件它才會說話",
+  "lifeGuardCondBody": "① 上面的開關打開；② 外接心率裝置已連接、且在正常推送資料；③ 讀數**達到或越過**你設的上/下限；④ 距上次告警超過 3 分鐘。\n\n讀數過期時不報警（裝置斷開、Garmin 停止推送時讀數會被清空），恢復正常後告警自動收起 —— 不用管它。",
+  "lifeGuardNearbyNote": "「向附近臺站求助」只在告警彈窗裡手動觸發：取 100 公里內**最近的 5 個**臺站各發一則簡訊 （`SOS HR=… 座標`），傳送前會再確認一次。它不會自動廣播，也不會代替你判斷該不該求助。",
+  "lifeGuardMovedHint": "已移到「設定 → 生命守護」",
+  "hrAlarmCurrent": "目前生效",
+  "hrAlarmRangeNote": "可填範圍：上限 80~240、下限 20~100。這兩條線是「明顯不正常」，不是運動區間 —— 一般運動心率不該把上限設在 150 以下。",
+  "beaconIncludeSteps": "步數",
+  "stepsTodayLabel": "今日步數",
+  "stepsCount": "{n} 步",
+  "@stepsCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "stepsUnsupported": "這台裝置沒有計步感測器",
+  "stepsNeedPermission": "需要授權才能讀取",
+  "stepsGrant": "授予「身體活動」權限",
+  "stepsGranted": "已授權，開始計步",
+  "stepsDenied": "未授權，步數讀不到",
+  "stepsHint": "步數來自手機的計步感測器（硬體計數，比用加速度計估算準）。可以隨信標一起發出（`STEPS=`），對方也是 APRSlocus 時就能在運動排行榜裡看到你。",
+  "sportRank": "運動排行榜",
+  "sportRankDesc": "今日步數排行（基於信標裡的 STEPS=）",
+  "sportRankToday": "今日",
+  "sportRankEmpty": "今天還沒收到帶步數的 APRSlocus 信標。",
+  "sportRankNote": "**口徑要說清**：這裡的排名只統計**本機收到的報文**（APRS-IS 的過濾範圍、射頻接收範圍決定你能看到誰），而且**對方要在信標裡開啟「步數」**才會出現 —— 所以這是一份「我聽得到的鄰居」的排行，不是全網排行。你自己那一行來自手機計步感測器。",
+  "sportRankNoSteps": "未附帶步數",
+  "sportRankMe": "我",
+  "sportRankEntryDesc": "今日步數排行（只統計本機收到的報文）",
+  "sportRankGateTitle": "要先自己打開才看得到",
+  "sportRankGateSubtitle": "這是一份互相可見的榜單",
+  "sportRankGateBody": "榜單上每一個數字都是**別人主動發出來的**（信標備註裡的 `STEPS=`）。只收不發的人拿得到別人的步數，卻不貢獻自己那一份 —— 所以這裡改成互相可見：**你開了上傳，才看得到別人上傳的**。",
+  "sportRankGateWhatSent": "打開後會發出什麼：信標備註裡多一個 `STEPS=<今天步數>`（與 `TRV:`/`ODO:` 同類的非標準欄位，只在真有步數時發）。對方也是 APRSlocus 時才看得懂。",
+  "sportRankGateEnable": "打開上傳，查看榜單",
+  "downloadAlreadyRunning": "已經有一個下載在進行",
+  "downloadCancel": "取消下載",
+  "downloadCanceled": "已取消下載",
+  "downloadBackgroundHint": "可以離開這一頁或把應用切到背景，下載會繼續（進度也在通知列裡）。但應用程式行程被系統結束時會中斷。",
+  "notifUpdateDownload": "正在下載更新 {tag} · {pct}%",
+  "@notifUpdateDownload": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      },
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "notifUpdateReady": "更新包已下載 · 開啟更新頁安裝",
+  "notifUpdateFailed": "更新包下載失敗",
+  "sportRankGateNoSensor": "這台裝置沒有計步感測器：開關打開也**不會真的發出步數**（本來就沒有步數可發）。打開它只是讓你能看別人的榜單 —— 這沒問題，看得到別人是因為你同意了「互相可見」這套規則。",
+  "stepsWaiting": "等待步數資料 · 走幾步就會出現",
+  "crashCard": "碰撞與摔倒偵測",
+  "crashCardSub": "用手機加速度判斷，偵測到就提醒（測試）",
+  "crashEnabled": "啟用碰撞/摔倒提醒",
+  "crashHowItWorks": "判據分兩種：**摔倒**要①先有一段自由落體（失重，總加速度接近 0）②落地衝擊③之後連續 12 秒幾乎沒有運動；**碰撞**沒有失重可依據，就要求那次衝擊**明顯更狠**（約為靈敏度的兩倍），再加「之後連續 12 秒幾乎不動」。\n\n為什麼要這些條件：只看一個尖峰的話，**把手機放在桌上稍微使勁、過減速帶、甩一甩**全都算 —— 一天響好幾次就沒人再看了。區分「摔倒（有失重）」與「碰撞（無失重、要更狠）」正是為了擋掉「放手機」這類日常動作。代價是**輕微碰撞不會提醒** —— 這個功能的定位是「人已經動不了了」，不是「發生過撞擊」。",
+  "crashNoSensor": "這台裝置沒有加速度計，無法偵測",
+  "crashPending": "偵測到衝擊，正在觀察",
+  "crashFalsePositive": "**它會誤報**：過減速帶之後剛好停了 12 秒（等紅燈）就滿足兩段判據。提醒裡第一個按鈕就是「我沒事」，按掉即可，不影響其它功能。",
+  "crashAlarmTitle": "偵測到疑似碰撞或摔倒",
+  "crashAlarmBody": "手機偵測到一次強烈的衝擊，之後一直沒有明顯移動（約 12 秒）。\n\n如果你沒事，按「我沒事」即可；如果身體不適或無法行動，請立即撥打急救電話，或向附近 100 公里內的臺站發出求助訊息。\n\n**這是啟發式判斷，不是工程級碰撞偵測**。",
+  "crashNotif": "生命守護：偵測到疑似碰撞",
+  "icomLanTitle": "WLAN 電台直連",
+  "icomLanEnable": "啟用 WLAN 電台直連",
+  "icomLanHost": "電台 IP",
+  "icomLanPort": "控制埠",
+  "icomLanUsername": "使用者名稱（Network User）",
+  "icomLanPassword": "密碼（Network User）",
+  "icomLanHint": "在電台 WLAN 設定裡開啟遙控並設定 Network User 名稱/密碼，手機與電台保持同一網段。WLAN 電台區域網路音訊固定 12000 Hz。",
+  "codeContributionIcomLan": "WLAN 電台直連",
+  "honorCelebrateTitle": "恭喜獲得新榮譽",
+  "honorCelebrateOk": "太棒了",
+  "confirmSendToGroup": "確認傳送到 {group}？",
+  "@confirmSendToGroup": {
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "confirmInviteMember": "確認邀請 {call} 加入群聊？",
+  "@confirmInviteMember": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "confirmCreateGroup": "確認建立群聊並向 {n} 位成員發出邀請？",
+  "@confirmCreateGroup": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "choosePackage": "選擇安裝包",
+  "pkgRecommended": "建議",
+  "choosePackageHint": "64 位元套件用於絕大多數手機（應用程式內更新下載的是這個）；帶 _armeabi-v7a 的是 32 位元舊機型；_x86_64 只用於模擬器 / Chromebook。點一列會開啟該套件的下載網址。",
+  "lifeGuardStrongHint": "告警會透過**高優先級系統通知**提醒（響鈴 / 震動 / 鎖屏橫幅），不只是應用程式內彈窗 —— 手機放在口袋或沒看螢幕時，彈窗是看不見的。請確認系統允許本應用程式通知，並關閉該通知管道的勿擾。",
+  "crashSensitivity": "偵測靈敏度",
+  "crashSensGentle": "靈敏",
+  "crashSensStandard": "標準",
+  "crashSensFirm": "抗顛簸",
+  "crashSensHint": "靈敏度決定「多大的衝擊才算數」：摔倒按此閾值，碰撞則要求約兩倍。手機放褲袋騎車，正常顛簸就用「抗顛簸」；固定在車把上同理。預設「標準」。靈敏度只影響**偵測**（哪個撞擊算數），不影響後續的告警動作。",
+  "crashFallAlarmTitle": "偵測到疑似摔倒",
+  "crashFallAlarmBody": "手機先自由落體、隨後一次落地衝擊，再之後一直沒有明顯移動（約 12 秒）—— 這是摔倒的典型加速度特徵。\n\n如果你沒事，按「我沒事」即可；如果身體不適或無法行動，請立即撥打急救電話，或向附近 100 公里內的臺站發出求助訊息。\n\n**這是啟發式判斷，不是工程級偵測**。",
+  "crashKindHint": "會區分**碰撞**與**摔倒**：摔倒幾乎總是先有一段自由落體（失重，總加速度接近 0），再是落地衝擊；車禍撞擊沒有那一段。所以判據是 —— 有失重就按「摔倒」（用靈敏度閾值）；沒有失重就按「碰撞」，並要求衝擊約兩倍於閾值才認（這樣「把手機放在桌上」這類動作不會誤報）。這只是把判斷說得更準，兩類的處理方式完全一樣（都是我沒事 / 打電話 / 求助）。",
+  "stationRetention": "台站保留天數",
+  "stationRetentionTip": "超過這個天數沒再聽到的台站，會在啟動時自動清理。0 = 關閉自動清理（仍可手動清理）。收藏 / 手動新增 / 你自己的台站永不清理。",
+  "pruneOldData": "清理過時台站",
+  "pruneOldDataDesc": "依天數清理長期沒再聽到的台站，只留下還有用的",
+  "pruneHint": "只清理一般台站；收藏與手動新增的台站會保留。清理不可恢復。",
+  "pruneNone": "沒有需要清理的台站",
+  "pruneConfirm": "將清理 {n} 天沒再聽到的 {m} 個台站（收藏 / 手動新增的會保留），此操作不可恢復。",
+  "pruneDone": "已清理 {n} 個過時台站",
+  "retentionOff": "未啟用自動清理（保留天數為 0）；可手動清理，或先設定保留天數",
+  "@pruneConfirm": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "@pruneDone": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "prunePreview": "將清理 {n} 個",
+  "@prunePreview": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "nDays": "{n} 天",
+  "retentionDaysOff": "關閉（不自動清理）",
+  "pruneWithin": "清理多少天前的台站",
+  "pruneWithinTip": "手動清理使用的天數，與上面的自動清理保留天數**相互獨立** —— 選幾天就只清掉「這麼多天沒再聽到」的一般台站。",
+  "prunePickDays": "請先選擇天數",
+  "factoryReset": "清除所有資料並重新初始化",
+  "factoryResetDesc": "連呼號與所有設定一起清除，重新執行首次引導",
+  "factoryResetIntro": "把本應用程式恢復到「剛安裝」的狀態：",
+  "factoryResetCallsign": "呼號與 SSID",
+  "factoryResetSettings": "伺服器、信標、介面等全部設定",
+  "factoryResetWarn": "此操作不可恢復，且會重新執行首次引導。建議先匯出一次備份。",
+  "factoryResetButton": "清除所有資料並重新初始化",
+  "factoryResetConfirm": "將清除呼號、伺服器、信標與介面等**全部設定**，以及台站、訊息、日誌、軌跡等**全部資料**，然後重新執行首次引導。此操作**不可恢復**。確定繼續嗎？",
+  "@nDays": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "reportActions": "上報",
+  "reportNow": "立即上報",
+  "reportAutoStart": "開啟自動上報",
+  "reportAutoStop": "停止自動上報",
+  "reportTagAuto": "自動",
+  "reportTagOnce": "單次",
+  "reportStatusAuto": "自動上報中",
+  "reportStatusOnce": "單次上報",
+  "reportToggleHint": "點一下切換：自動上報＝按間隔 / 距離 / 轉彎自動發射；單次上報＝只有點「立即上報」才發射（兩者都可以隨時手動發一次）。",
+  "reportRfEnabledToast": "已開啟射頻信標並開始自動上報",
+  "reportEnabledToast": "已開啟自動上報",
+  "reportDisabledToast": "已停止自動上報，改為僅單次上報",
+  "autoReportEntryHint": "開關隨時可在主介面改：地圖左下/底部的「自動 / 單次」按鈕點一下即切換，旁邊「立即上報」立即發一次。",
+  "backupTracks": "包含 {n} 天的歷史軌跡",
+  "@backupTracks": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sendPositionBeacon": "發射位置信標",
+  "strategyMap": "策略地圖",
+  "strategyMapHint": "與同群隊友分享標點、路線與集合點（經 APRS 訊息）",
+  "strategyPickGroup": "選擇群組",
+  "strategyNeedGroup": "請先加入或選擇一個群組",
+  "strategyNoGroup": "先加入一個群組才能使用策略地圖",
+  "strategyAddPoint": "標點",
+  "strategyAddLine": "劃線",
+  "strategyAddCircle": "畫圈",
+  "strategyAddRally": "集合點",
+  "strategyNavigate": "導航",
+  "strategyEditInfo": "編輯資訊",
+  "strategyDeleteItem": "刪除",
+  "strategyClearAll": "清空圖層",
+  "strategyClearConfirm": "清空本群分享的全部標點、路線與集合點？此操作會同步給所有隊友。",
+  "strategyLabel": "名稱",
+  "strategyLabelHint": "為這個點起個名（可選）",
+  "strategyRadius": "半徑（公尺）",
+  "strategyRadiusHint": "半徑（公尺），例如 800",
+  "strategySend": "分享",
+  "strategyShared": "已分享至群組",
+  "strategyEmpty": "圖層還是空的 —— 用下方工具放一個標點或集合點",
+  "strategySnapshot": "同步",
+  "strategyLineHint": "依次點擊地圖放點（至少 2 個），點「完成」結束",
+  "strategyNeedTwoPoints": "劃線至少需要兩個點",
+  "strategyItemOf": "由 {call} 分享",
+  "@strategyItemOf": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "strategyPan": "平移",
+  "strategySendFailed": "已顯示，但未傳送成功（請檢查連線）",
+  "strategyTeammates": "隊友位置",
+  "strategyTeammateOf": "{call} 的位置",
+  "strategyColor": "顏色",
+  "strategyColorDefault": "預設",
+  "strategySeeInMap": "點擊查看策略地圖",
+  "strategySharedItem": "{call} 共享了一個{kind}",
+  "@strategyTeammateOf": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@strategySharedItem": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      },
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "strategyRetry": "重發未確認",
+  "strategyRetryAll": "重發全部",
+  "strategyAckPending": "{n} 幀未被確認（射頻丟包時點重發）",
+  "strategyAckOk": "隊友已確認收到",
+  "strategyRetryNone": "沒有未確認的幀",
+  "@strategyAckPending": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "groupRfNotice": "射頻模式：群聊與策略幀都按廣播發送，隊友守聽同一頻段即可收到。策略幀需隊友回執確認，丟包時在策略地圖頁點重發。",
+  "chatNeedConnect": "未連接伺服器，無法傳送；請先連接資料來源。",
+  "strategyUpdatedItem": "{call} 更新了{kind}",
+  "strategyDeletedItem": "{call} 刪除了{kind}",
+  "strategyClearedMsg": "{call} 清空了共享圖層",
+  "@strategyUpdatedItem": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      },
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "@strategyDeletedItem": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      },
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "@strategyClearedMsg": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "sendLocation": "傳送位置點",
+  "needFixToSendLocation": "還沒有定位，暫時無法傳送位置點",
+  "msgLocation": "位置點",
+  "locationTapToView": "點擊在地圖查看",
+  "locationPickTitle": "選點傳送位置點",
+  "locationPickHint": "在地圖上點擊要傳送的座標",
+  "locationMyPos": "我的位置",
+  "locationSendTo": "傳送給 {call}",
+  "@locationSendTo": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "chatMore": "更多",
+  "stationTapToView": "點擊查看台站",
+  "locationPickStations": "選擇台站",
+  "locationSearchHint": "搜尋呼號 / 別名",
+  "locationNoStation": "沒有符合的台站",
+  "locationPrevPage": "上一頁",
+  "locationNextPage": "下一頁",
+  "shareStation": "分享台站",
+  "shareStationPick": "傳送到哪個會話？",
+  "shareStationSent": "已分享 {call}",
+  "locationPageInfo": "第 {n} / {m} 頁",
+  "@locationPageInfo": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "@shareStationSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "packetSource": "來源",
+  "packetSrcLocal": "本機",
+  "packetSrcAprsIs": "APRS-IS",
+  "packetSrcTnc": "TNC",
+  "packetSrcAudio": "音效卡",
+  "packetSrcK10": "K10",
+  "packetSrcPkwdwpl": "Kenwood",
+  "audioTxAmplitude": "輸出幅度（0.05~1.0）",
+  "audioTxAmplitudeTip": "發射波形的相對幅度。削頂（≥99%）會產生諧波、直接毀掉 FSK 頻譜；過低則對端信噪比不夠。預設 0.6 留約 4dB 餘量；接電台時先試 0.5~0.7，再看「發射體檢」的峰值。",
+  "audioTxSourceRow": "發射來源",
+  "audioTxSourceYes": "是本鏈路",
+  "audioTxNotSourceWarn": "音訊鏈路已連上，但目前發射來源不是它 —— 訊息與信標會從「{src}」發出。需要從音訊發射時，去「設定 → 裝置」把音訊選為發射來源。",
+  "@audioTxNotSourceWarn": {
+    "placeholders": {
+      "src": {
+        "type": "String"
+      }
+    }
+  },
+  "audioTxPttHint": "音訊鏈路不會去按電台的 PTT —— 它只是播放一段 AFSK 音訊。要讓電台真的發射，必須由電台自己鍵控：把電台設為 VOX 聲控發射，或用支援聲控/資料埠PTT 的接線。若電台一直不發射，先查這一條。",
+  "updateChannelAliyunHint": "⚠️ 由開發團隊付費，請少量使用 🙏",
+  "connectingAliyun": "正在透過阿里雲 OSS 檢查更新 ☁️",
+  "icomAudioSampleRate": "音訊取樣率",
+  "icomAudioFmtValue": "12000 Hz (LPCM 16-bit 單聲道)",
+  "icomLanHotspotRoutingHint": "連上電台熱點後，電台資料會綁定到 Wi-Fi 區域網路，行動數據仍用於 APRS-IS 上網；若系統把這條熱點當成預設上網通道，請在該 Wi-Fi 的進階設定裡關閉「自動切換網路」。",
+  "posSrcSpp": "外接 GPS 模組",
+  "locationExtGps": "外接 GPS（藍牙）",
+  "dataSourceNmeaGps": "外接 GPS（藍牙）",
+  "dataSourceNmeaGpsDesc": "讀取 GPS 模組輸出的 NMEA 0183 定位語句，作為本機位置來源（只收不發）",
+  "dataSourceNmeaGpsHint": "這條鏈路供的是本機位置（不是別人的報文）：接上後位置優先用它，模組斷流 30 秒後自動交回手機 GPS",
+  "extGpsDeviceTitle": "外接 GPS",
+  "extGpsDeviceDesc": "藍牙 SPP / 串列埠上的 NMEA 0183 位置來源",
+  "extGpsBindTitle": "裝置與連線",
+  "extGpsBindSubtitle": "掃描已配對裝置並綁定（藍牙權限與其它鏈路共用）",
+  "extGpsTip": "接上後位置優先用模組（常架在車頂或窗外，比手機與手錶準）；拿不到新定位 30 秒後自動交回手機 GPS。",
+  "extGpsReadOnly": "只收不發：模組只輸出位置，不參與發射",
+  "extGpsStatTitle": "定位接收",
+  "extGpsStats": "已收定位 {rx} 條",
+  "extGpsStatNoFix": "語句有效但還沒定上",
+  "extGpsStatMismatch": "校驗和不符",
+  "extGpsStatRejected": "丟棄/無效語句",
+  "extGpsStatIgnored": "其它 NMEA 語句（已忽略）",
+  "extGpsSatellites": "衛星",
+  "extGpsAccuracy": "精度",
+  "extGpsWaitingFix": "已連線，正在搜星（還沒有一次可用定位）",
+  "extGpsSilent": "已連線，但沒有收到任何語句（檢查供電 / 是否被別的應用佔用）",
+  "extGpsLogEmpty": "暫無外接 GPS 日誌",
+  "ownSourceExtGpsLive": "外接模組供位（手機 GPS 已讓位）",
+  "deviceInUseByOther": "已被其它鏈路佔用，不能重複綁定",
+  "extGpsStrictChecksum": "嚴格校驗和（不符即丟棄）",
+  "extGpsStrictChecksumTip": "預設開啟：GPS 模組按標準送語句，校驗和不符基本上只有線路雜訊一種解釋 ——整條丟棄，別讓一個壞位元把定位帶偏。少數雜牌模組確實會送錯校驗和，那時把這裡關掉（丟棄條數與日誌會一直顯示）。",
+  "beaconSppSource": "外接 GPS 上報中",
+  "beaconSppNext": "外接 GPS 上報 · {s}",
+  "linkScanAction": "掃描裝置",
+  "linkConnectAction": "連接裝置",
+  "linkBoundDevice": "已綁定裝置",
+  "linkNotBound": "未綁定裝置",
+  "linkNoPaired": "未找到裝置 · 請先在系統藍牙設定裡配對，或插上 USB 序列埠線（OTG）",
+  "beaconIncludeSats": "衛星數",
+  "beaconSatsNow": "目前衛星數",
+  "beaconSatsHint": "衛星數來自正在供位的那個來源 —— 手機 GPS（Android）或外接 GPS 模組（GGA 語句）。SAT=nn 是非標準備註欄位（與 STEPS= 同類），第三方地圖只會當備註文字顯示；來源不提供這個值時不會發送，而不是發一個 0。",
+  "extGpsFixTitle": "目前定位",
+  "extGpsFixSubtitle": "模組最近報上來的這一條定位 —— 座標與齡期是這一頁最該盯的兩個數",
+  "extGpsFixAge": "最近定位",
+  "extGpsFixType": "定位類型",
+  "extGpsFixType2d": "二維定位（2D）",
+  "extGpsFixType3d": "三維定位（3D）",
+  "extGpsFixTypeNoFix": "未定位（GSA 說還沒定上）",
+  "extGpsFixTypeNone": "模組沒報（不發 GSA）",
+  "extGpsFixUtc": "模組時間（UTC）",
+  "extGpsFixSource": "觸發語句",
+  "extGpsFixRaw": "最近語句",
+  "extGpsFixHint": "精度是依 HDOP 估算的（≈ HDOP × 5 m），不是實測值；定位類型來自 GSA 語句，只發 RMC/GGA 的模組沒有這一項；「模組時間」來自衛星，可能還沒同步上。",
+  "beaconSatsUnknown": "目前來源未提供衛星數：網路定位（基地台 / Wi-Fi）本身沒有衛星，部分 Android 機型 / 系統也不返回該資料。",
+  "lockMapCenter": "鎖定地圖中心",
+  "unlockMapCenter": "取消鎖定地圖中心",
+  "partners": "夥伴",
+  "partnerAprsnetCnDesc": "信標不止，回響不息",
+  "serverMissing": "未設定",
+  "serverMissingWarning": "伺服器位址沒填 · 連不上 APRS-IS，先填一個伺服器位址再連線",
+  "historyExportGpx": "匯出 GPX",
+  "gpxRangeTitle": "選擇要匯出的時間範圍",
+  "gpxRangeToday": "今天",
+  "gpxRangeWeek": "最近 7 天",
+  "gpxRangeMonth": "最近 30 天",
+  "gpxRangeYear": "最近 1 年",
+  "gpxRangeCustom": "自訂時間",
+  "gpxRangeEmpty": "這個範圍裡沒有軌跡點。",
+  "gpxExported": "已匯出 {days} 天 · {points} 個軌跡點",
+  "gpxExportFailed": "匯出失敗，請檢查儲存權限或剩餘空間",
+  "gpxSavedTo": "已儲存到：{path}",
+  "@gpxExported": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "points": {
+        "type": "String"
+      }
+    }
+  },
+  "@gpxSavedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "permCheckTitle": "權限被關掉了",
+  "permCheckLocation": "定位權限沒開，地圖標不出位置，也不能上報。",
+  "permCheckNotify": "通知權限沒開，提醒和生命守護告警都看不到。",
+  "searchHistoryTitle": "最近搜過的",
+  "serverHistoryTitle": "最近連過的伺服器",
+  "serverAccountTitle": "帳號",
+  "serverAccountHint": "伺服器給的帳號",
+  "serverPasswordTitle": "口令",
+  "serverPasswordHint": "伺服器給的口令",
+  "serverAccountNote": "只有 APRSNETCN 這類伺服器要帳號和口令，標準 APRS-IS 留空就行。",
+  "acnSyncTitle": "同步 24 小時臺站",
+  "acnSyncLast": "上次同步",
+  "acnSyncDone": "伺服器上有 {total} 臺，新併入 {added} 臺",
+  "acnSyncNoAccount": "填了帳號和口令才能同步。",
+  "@acnSyncDone": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      },
+      "added": {
+        "type": "String"
+      }
+    }
+  },
+  "stationSource": "來源",
+  "acnCardTitle": "APRSNETCN SERVER",
+  "acnCardSubtitle": "基於 APRSNETCN SERVER 協定的伺服器，收發都能走它。",
+  "acnLinkSwitch": "APRSNETCN",
+  "acnLinkStatus": "連線狀態",
+  "acnLinkNote": "報文從你在鏈路卡片上勾選的那條發。這條鏈路收來的台站會標成來自伺服器，也不做閘道轉遞。",
+  "acnAccountNote": "伺服器發給白名單呼號的帳號密碼。留空就只按 passcode 收報文。",
+  "packetSrcAcn": "APRSNETCN",
+  "acnLoginTitle": "登入",
+  "acnLoginOk": "已驗證",
+  "acnLoginRejected": "帳號或密碼不對",
+  "acnSyncNow": "立即同步",
+  "acnSyncing": "同步中…",
+  "acnSyncHint": "按下按鈕才拉，連上鏈路不會自己拉。",
+  "sourceGroupInternet": "網際網路連結",
+  "sourceGroupRadio": "電台鏈路",
+  "acnPageLead": "一台基於 APRSNETCN SERVER 協定的 APRS-IS 伺服器。位址填在「設定 → 伺服器」裡，收發都走它。兩條鏈路可以同時在線，各收各的。",
+  "acnServerProto": "伺服器協定",
+  "acnServerRetention": "位置保留 {hours} 小時",
+  "acnDefaultFilter": "預設訂閱",
+  "acnAllPackets": "全部報文",
+  "acnOpenMap": "臺站地圖",
+  "@acnServerRetention": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "channelsSubtitle": "兩臺伺服器可以同時在線，報文兩邊各收一份。",
+  "acnOpenSettings": "位址與帳號",
+  "acnFilterTitle": "篩選",
+  "acnFilterSubtitle": "半徑內的臺站，加上你列的呼號。",
+  "acnFilterRadius": "半徑（公里）",
+  "acnFilterCalls": "再加上這些呼號",
+  "acnFilterCallsHint": "呼號，按 Enter 加上",
+  "txChannel": "發送渠道",
+  "txChannelHint": "報文只從這一條發。",
+  "translateProviderBili": "B 站 Index-Translate",
+  "translateProviderBiliDesc": "免金鑰，免費。B 站公開的翻譯模型，公共介面不保證一直可用。",
+  "translateBiliUrl": "介面位址",
+  "translateBiliModel": "模型",
+  "translateBiliTip": "公共介面可能限流。自己部署時把位址和模型換成自己的。",
+  "txSourcePick": "用這條鏈路發送",
+  "acnPasscodeHint": "留空就用 APRS-IS 那條鏈路的 passcode",
+  "aprsIsServerTitle": "APRS-IS 伺服器",
+  "aprsIsServerLead": "位址、埠與 passcode 都填在這裡。",
+  "aprsIsCardSubtitle": "登入參數與連線狀態",
+  "aprsIsEntryDesc": "位址、埠與 passcode",
+  "txKindPosition": "位置與狀態報文",
+  "notifLiveTitle": "即時通知",
+  "notifLiveHint": "開啟後，Android 16 會把常駐通知提成狀態列那一小條，iPhone 上顯示在靈動島和鎖屏；顯示什麼在下面選。系統不支援時還是普通常駐通知。",
+  "notifTitle": "通知",
+  "notifStyleTitle": "通知顯示樣式",
+  "notifStylePlain": "普通常駐通知",
+  "notifStylePlainDesc": "通知列裡一條常駐通知，展開看全部文字。",
+  "notifStyleLive": "即時更新",
+  "notifDiag": "通知診斷",
+  "notifDiagDesc": "看這台手機支援不支援即時更新、焦點通知，缺哪一環。",
+  "notifStyleFocus": "小米焦點通知",
+  "notifStyleFocusDesc": "小米、Redmi、POCO 上試小米的焦點通知（超級島）；沒有廠商許可時，照樣退回即時更新或普通通知。",
+  "notifLiveTextTitle": "即時更新的文字",
+  "notifLiveTextDefault": "預設",
+  "notifLiveTextCounts": "收發數",
+  "notifLiveTextGrid": "網格",
+  "notifLiveTextCourse": "朝向",
+  "notifLiveTextBeacon": "發射倒數",
+  "notifLiveOff": "這一檔暫時停用：在部分系統上它會把常駐通知弄沒。現在按普通常駐通知發。",
+  "notifLiveTextMsgs": "未讀訊息",
+  "notifLiveTextNear": "附近臺站",
+  "notifLiveTextSpeed": "速度",
+  "notifLiveTextAlt": "高度",
+  "notifLiveTextHr": "心率",
+  "notifLiveTextBatt": "電量",
+  "notifLiveTextTrip": "本次里程",
+  "notifLiveNearShort": "{n} 臺",
+  "@notifLiveNearShort": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "consentTitle": "上傳與發射的單獨同意",
+  "consentLead": "開啟上傳或發射之前，先單獨確認下面三件事。",
+  "consentNatureTitle": "信息性質",
+  "consentNatureBody": "你即將上傳的內容包含行蹤軌跡，屬於《個人信息保護法》下的敏感個人信息。",
+  "consentNeedTitle": "必要性",
+  "consentNeedBody": "APRS 功能依賴把位置發到公開網路，不存在不上傳就能實現同等功能的替代方式。",
+  "consentImpactTitle": "對個人權益的影響",
+  "consentImpactBody": "數據進入 APRS-IS 後由第三方伺服器存儲，部分公開伺服器對位置的留存可達 180 天或更久。數據一旦進入公開網路，無法撤回，也無法刪除。",
+  "consentAgree": "我同意",
+  "consentScopeInternet": "APRS-IS 信標上傳",
+  "consentScopeRf": "射頻信標發射",
+  "consentScopeIgate": "iGate 轉發",
+  "consentAccept": "同意並開啟",
+  "consentCancel": "暫不開啟",
+  "consentPickOne": "至少勾選一項要開啟的功能。",
+  "consentPickAgree": "請先勾選「我同意」。",
+  "consentSection": "單獨同意",
+  "consentSectionHint": "關掉一項，對應的功能立刻停止發送新的數據。已經發出去的數據收不回來。",
+  "consentLogTitle": "同意日誌",
+  "consentLogEmpty": "還沒有記錄。",
+  "consentLogClear": "清除同意日誌",
+  "consentLogClearHint": "只清日誌，已經作出的同意不受影響。",
+  "consentLogCleared": "同意日誌已清除",
+  "consentActGrant": "同意",
+  "consentActRevoke": "撤回",
+  "autoStartTitle": "打開軟體時",
+  "autoStartNone": "不做操作",
+  "autoStartConnect": "自動連線",
+  "autoStartReport": "自動上報",
+  "autoStartNoneHint": "打開軟體後什麼都不做。",
+  "autoStartConnectHint": "打開軟體後自動連上伺服器，上報仍然要你自己點。",
+  "autoStartReportHint": "打開軟體後自動連上伺服器，並直接開始上報位置。",
+  "autoStartAskTitle": "要開啟嗎",
+  "autoStartAskConnect": "以後每次打開軟體都會自動連線伺服器。",
+  "autoStartAskReport": "以後每次打開軟體都會自動連線伺服器，並開始上報位置。",
+  "autoStartAskOk": "開啟",
+  "autoStartAskCancel": "取消",
+  "mvTitle": "需要更新",
+  "mvBody": "本版本已停止支援。更新到 {min} 或更高版本之後才能繼續使用。",
+  "mvCurrent": "目前版本",
+  "mvRequired": "最低版本",
+  "mvReason": "說明",
+  "mvUpdate": "去更新",
+  "mvExit": "結束應用程式",
+  "mvChecking": "正在檢查…",
+  "@mvBody": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      }
+    }
+  },
+  "featureCat": "功能",
+  "featureCatDesc": "自選模組與精簡模式",
+  "featureLite": "精簡模式",
+  "featureLiteDesc": "只留 APRS 收發，介面換成極簡版面。",
+  "featureModules": "模組",
+  "featureLiteBlocks": "精簡模式下模組都關著，關掉精簡模式再選。",
+  "featureWeather": "天氣",
+  "featureTranslate": "翻譯",
+  "manualTitle": "使用手冊",
+  "ssidCustom": "自訂後綴",
+  "ssidCustomHint": "1–2 位數字或字母",
+  "ssidInvalid": "後綴只能是 1–2 位數字或字母",
+  "ssidUse": "用這個",
+  "icomTxTailLabel": "發射後置延遲 (Post TX Delay, ms)",
+  "cracCertTitle": "操作證書查詢",
+  "cracCertName": "姓名",
+  "cracCertNumber": "證書編號",
+  "cracCertId": "身分證件 ID",
+  "cracCertPrivacy": "姓名和證書編號只用於這次查詢驗證。伺服器不收集，軟體也不收集，結果只留在本機。",
+  "cracCertQuery": "查詢",
+  "cracCertQuerying": "查詢中…",
+  "cracCertResult": "查詢結果",
+  "cracCertNeedName": "先填姓名",
+  "cracCertNeedKey": "證書編號要填",
+  "cracCertNotFound": "沒有查到記錄",
+  "cracCertFailed": "查詢失敗：",
+  "cracCertSaved": "已記到呼號 {call}",
+  "cracCertOtherCall": "這條登記的是 {call}，沒記到目前呼號",
+  "cracCertType": "證書類別",
+  "cracCertCall": "呼號",
+  "cracCertPassDate": "通過日期",
+  "cracCertIssueDate": "核發日期",
+  "cracCertRegion": "地點",
+  "cracCertValid": "有效期至",
+  "cracCertBadge": "{type} 類操作證",
+  "@cracCertSaved": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@cracCertOtherCall": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@cracCertBadge": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "cracCertInfo": "認證資訊",
+  "cracCertChecked": "查詢時間",
+  "cracCertClear": "清除認證資訊",
+  "cracCertClearAsk": "清除後這一頁不再顯示認證資訊，可以重新查。",
+  "cracCertClearDone": "已清除認證資訊",
+  "devLockTitle": "開發人員密碼",
+  "devLockTip": "已鎖定，長按輸入密碼",
+  "devLockWrong": "密碼不對",
+  "cracCertVerified": "已認證",
+  "gpsSampleTitle": "GPS 取樣間隔",
+  "gpsSampleSec": "{s} 秒",
+  "@gpsSampleSec": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      }
+    }
+  },
+  "historyRecord": "記錄歷史軌跡",
+  "historyEmptyOff": "記錄沒開。打開上面的開關才會記。",
+  "cracCertClosed": "暫不開放",
+  "cracCertWhyRequired": "APRS-IS 協議 軟體開發者有責任與義務驗證軟體使用者為業餘無線電愛好者",
+  "cracCertEntry": "操作證驗證",
+  "cracCertVoluntary": "驗證自願，不驗證也能照常用。",
+  "cracCertLocal": "查詢由程式直接完成，沒有任何人工作業。結果只回本機，只保留是否通過和證書類別。",
+  "oobeCallInvalid": "呼號格式不對。常見的寫法是 BG7LZQ 或 JA1AA。",
+  "oobeSsidInvalid": "後綴只能是一位或兩位數字、字母。",
+  "oobeFinishLocal": "完成",
+  "oobeDoneTitle": "設定完成",
+  "oobeDoneLocalNote": "位址留空，現在是純本機模式。要連網去設定裡的伺服器。",
+  "oobeDoneConnectNote": "點完成後會連線 {link}。",
+  "oobeDoneSymbolLabel": "符號",
+  "oobeDoneUnset": "未填",
+  "oobeDoneMap": "看臺站",
+  "oobeDoneMapDesc": "地圖和臺站兩個頁籤裡是附近的臺站。",
+  "oobeDoneBeacon": "發位置",
+  "oobeDoneBeaconDesc": "連上之後，地圖頁底部有開始上報的按鈕。",
+  "oobeDoneManualDesc": "設定裡有使用手冊。裝置怎麼接、發不出去怎麼查都寫在裡面。",
+  "@oobeDoneConnectNote": {
+    "placeholders": {
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "oobeRestore": "從備份還原",
+  "trayCloseToTray": "關閉視窗時最小化到系統匣",
+  "trayMenuShow": "顯示主視窗",
+  "trayMenuHide": "隱藏到系統匣",
+  "trayMenuQuit": "結束 APRSLocus",
+  "beaconFuzz": "定位模糊",
+  "beaconFuzzOff": "關",
+  "beaconFuzz200m": "約 200 公尺",
+  "beaconFuzz2km": "約 2 公里",
+  "beaconFuzz20km": "約 20 公里",
+  "subsTitle": "訂閱",
+  "subsLead": "盯住一個臺站、一個中繼，或者報文裡的一個詞。命中記在下面。",
+  "subsAdd": "加一條訂閱",
+  "subsKindStation": "臺站",
+  "subsKindDigi": "中繼",
+  "subsKindKeyword": "關鍵詞",
+  "subsFieldStation": "呼號，可省略 SSID",
+  "subsFieldDigi": "中繼或閘道呼號",
+  "subsFieldKeyword": "報文裡出現的詞",
+  "subsEmpty": "還沒有訂閱",
+  "subsEmptyNote": "加一條之後，命中的報文會出現在這裡。",
+  "subsHitsTitle": "命中記錄",
+  "subsNoHits": "還沒有命中。",
+  "subsHitsCount": "{n} 條",
+  "subsClear": "清空",
+  "subsAdded": "已訂閱 {v}",
+  "subsExists": "{v} 已經訂閱過了",
+  "subsRemoved": "已取消訂閱",
+  "subsMenuOn": "訂閱這個臺站",
+  "subsMenuOff": "取消訂閱",
+  "subsCopied": "已複製報文",
+  "@subsHitsCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@subsAdded": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "@subsExists": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "msgSendId": "傳送 ID",
+  "msgOtherSsid": "該訊息由其他 SSID 接收，可以選用 {to} 或本機 ID 傳送。",
+  "@msgOtherSsid": {
+    "placeholders": {
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconIncludeLoad": "電腦 CPU 與記憶體佔用",
+  "myOtherSsidLabel": "我的其他 SSID",
+  "ssidCmdActivate": "啟用",
+  "ssidCmdBeacon": "發信標",
+  "ssidCmdStop": "停止上報",
+  "ssidCmdSent": "已發給 {call}：{cmd}",
+  "ssidCmdNoLink": "鏈路沒連上，指令發不出去",
+  "@ssidCmdSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      },
+      "cmd": {
+        "type": "String"
+      }
+    }
+  },
+  "msgRecvTitle": "訊息接收",
+  "msgRecvSsid": "其他 SSID 的訊息也收",
+  "subsRoleTitle": "看它做什麼",
+  "subsRoleSource": "自己發出的",
+  "subsRolePath": "經它中繼的",
+  "subsPacketTitle": "報文",
+  "subsPacketAll": "全部",
+  "subsPacketBeacon": "信標",
+  "subsPacketMessage": "訊息",
+  "subsHitSource": "發出",
+  "subsHitPath": "中繼",
+  "myOtherSsidNone": "還沒收到同一呼號的其他 SSID",
+  "subsEdit": "修改訂閱",
+  "subsNotify": "系統通知",
+  "subsNotifyTitle": "訂閱命中 · {value}",
+  "subsNotifyMore": "另有 {n} 條",
+  "@subsNotifyTitle": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@subsNotifyMore": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "coordFormat": "經緯度格式",
+  "coordFormatDec": "十進制度",
+  "coordFormatDm": "度分",
+  "coordFormatDms": "度分秒",
+  "mapCenterCoord": "中心經緯度",
+  "oobeServerSkip": "跳過，稍後在設定裡填",
+  "advChannels": "高階連線通道設定",
+  "codeContributionEncoding": "中文編碼相容",
+  "oobeFeatureTitle": "要哪些功能",
+  "oobeFeatureDesc": "關掉的模組不會出現在設定裡。以後想改，設定 → 功能。",
+  "historyOverlay": "歷史疊層",
+  "historyOverlayShare": "分享圖片",
+  "historyOverlayExport": "匯出圖片",
+  "historyOverlayExportFailed": "匯出圖片失敗",
+  "historyOverlayEmpty": "還沒有可疊加的軌跡。",
+  "historyOverlayAll": "全部顯示",
+  "historyOverlaySummary": "{days}/{total} 天 · {km}",
+  "@historyOverlaySummary": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "powerSave": "省電模式",
+  "powerSaveTip": "GPS 每 30 秒取一次位置，地圖上的臺站動畫停下。",
+  "lowBatteryWarn": "電量只剩 {level}%，開省電模式？",
+  "@lowBatteryWarn": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "syncTitle": "雲端同步",
+  "syncLead": "訊息與歷史軌跡存到伺服器上，換裝置再拉回來。",
+  "syncAccount": "帳號",
+  "syncPassword": "口令",
+  "syncLogin": "登入",
+  "syncLogout": "登出",
+  "syncLoggedIn": "已登入 {call}",
+  "syncNeedLogin": "請先登入",
+  "syncMode": "同步方式",
+  "syncModeOff": "關閉",
+  "syncModeManual": "手動",
+  "syncModeAuto": "自動",
+  "syncModeAutoHint": "自動那檔啟動時拉一次，之後按上面的間隔跑。",
+  "syncMessages": "訊息",
+  "syncTracks": "歷史軌跡",
+  "syncNow": "立即同步",
+  "syncRunDone": "同步完成",
+  "syncClear": "清空雲端資料",
+  "syncClearHint": "伺服器上這個呼號的訊息、軌跡與備份全部刪掉，本機不動。",
+  "syncClearAsk": "確認清空雲端資料？",
+  "syncClearDone": "雲端資料已清空",
+  "syncPlainHint": "連線是明文 HTTP，口令與內容不加密。",
+  "syncLastAt": "上次同步",
+  "syncNever": "還沒同步過",
+  "syncFailed": "同步失敗",
+  "syncTrackSummary": "{days} 天 · {points} 個點",
+  "syncMsgSummary": "{n} 條",
+  "syncBackupElsewhere": "雲端備份在「備份與還原」頁裡上傳與取回。",
+  "syncNoWeb": "網頁版不能用",
+  "syncBusy": "正在同步",
+  "backupCloud": "雲端備份",
+  "backupCloudUpload": "存到雲端",
+  "backupCloudRestore": "從雲端取回",
+  "backupCloudHint": "雲端備份不帶歷史軌跡，軌跡在「雲端同步」裡單獨存。",
+  "backupCloudDone": "已存到雲端",
+  "backupCloudEmpty": "雲端還沒有備份",
+  "backupCloudFailed": "雲端操作失敗",
+  "@syncLoggedIn": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncTrackSummary": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "points": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncMsgSummary": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "syncServer": "伺服器",
+  "syncServerNow": "目前位址",
+  "syncServerHint": "換位址要重新登入，舊位址上的資料不搬。",
+  "syncCloudData": "雲端資料",
+  "syncAccountHint": "帳號就是伺服器接入名單裡那條，與「APRSNETCN」鏈路頁填的是同一個。",
+  "syncContent": "同步內容",
+  "syncContentHint": "兩個都關掉就只登入，不傳也不收。",
+  "syncAutoEvery": "自動同步間隔",
+  "syncEveryMin": "{n} 分鐘",
+  "syncDevicesTitle": "登入的裝置",
+  "syncDeviceThis": "本機",
+  "syncDeviceRemove": "移除",
+  "syncDeviceRemoved": "這台裝置已移除，它下次同步要重新登入。",
+  "syncBackups": "雲端備份",
+  "syncBackupsCount": "共 {n} 份",
+  "syncDeviceHint": "列表裡是登入過這台伺服器的裝置。移除一台，它下次同步要重新登入。",
+  "@syncEveryMin": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncBackupsCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "syncNoServer": "先在上面填 APRSNETCN 伺服器位址。",
+  "acnHttpPort": "HTTP 埠",
+  "updatePkgWelcomeTitle": "歡迎更新到 {v}",
+  "updatePkgWelcomeBody": "新版本已經裝好了。這次下載的安裝包還在「下載」資料夾裡，留著可以裝到別的裝置，刪掉能騰出空間。",
+  "updatePkgInDownloads": "在「下載」資料夾",
+  "updatePkgRemember": "以後也這樣處理，不再詢問",
+  "updatePkgDelete": "刪除安裝包",
+  "updatePkgKeep": "保留安裝包",
+  "updatePkgKept": "安裝包留在「下載」資料夾",
+  "updatePkgSigOk": "簽名已校驗",
+  "updatePkgSigBad": "安裝包簽名與本機不一致，已經刪掉。請從官方管道重新下載。",
+  "updatePkgSigUnknown": "讀不出安裝包的簽名，已經刪掉。請重新下載。",
+  "updatePkgNoFile": "「下載」裡找不到這個安裝包，請重新下載。",
+  "updatePkgAction": "安裝包處理",
+  "updatePkgAfterUpdate": "裝上新版後",
+  "updatePkgActionAsk": "每次詢問",
+  "updatePkgActionDelete": "自動刪除",
+  "updatePkgActionKeep": "一直保留",
+  "@updatePkgWelcomeTitle": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "updatePkgSigChecking": "正在校驗簽名",
+  "updatePkgSigMismatch": "簽名與本機不一致",
+  "updateSigMismatchTitle": "簽名不一致，不能直接覆蓋安裝",
+  "updateSigMismatchHelp": "這個安裝包與手機上的 APRSLocus 簽名不同，系統會拒絕安裝。2.2.0 起更換過簽名：如果你還在 2.1.x 或更早版本，請先在「備份」裡匯出資料，再解除安裝舊版，然後安裝新包。",
+  "updateSigGoBackup": "先去備份",
+  "updatePkgSigUnchecked": "讀不出簽名",
+  "connectingChannel": "正在連 {name}",
+  "@connectingChannel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "updatePkgWhatsNew": "這一版改了什麼",
+  "updatePkgWelcomeHello": "新版本已經裝好了。",
+  "updatePkgDeleteTitle": "安裝包還要不要留",
+  "powerSaveOn": "省電模式已開啟",
+  "powerSaveTurnOff": "關掉省電模式",
+  "powerSaveNotice": "在介面上提示",
+  "msgResend": "訊息重發",
+  "msgResendTip": "對方沒回執時按下面的間隔重發。",
+  "msgResendGap": "重發間隔",
+  "msgResendTimes": "重發次數",
+  "msgResendSeconds": "每 {n} 秒",
+  "msgResendCount": "{n} 次",
+  "msgResendPlan": "每 {gap} 秒重發 · 最多 {max} 次",
+  "msgResendWaiting": "{s} 秒後重發 · 已重發 {done}/{max} 次",
+  "msgResendFailed": "已重發 {max} 次，未收到回執",
+  "msgResendOk": "重發 {times} 次後收到回執",
+  "@msgResendSeconds": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendPlan": {
+    "placeholders": {
+      "gap": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendWaiting": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      },
+      "done": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendFailed": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendOk": {
+    "placeholders": {
+      "times": {
+        "type": "String"
+      }
+    }
+  },
+  "lowBatteryAsk": "電量低時提示開啟",
+  "msgResendTapRetry": "點一下再發",
+  "msgResendNoLink": "現在沒有可用的鏈路，發不出去。",
+  "msgResendStopped": "已取消重發",
+  "rigLinkTitle": "Hamlib（電腦專用）",
+  "rigLinkLead": "透過 rigctld 控制頻率、模式與 PTT。本機 rigctld 只能跑在 Windows / Linux / macOS；手機可連同一區域網路裡電腦或樹莓派的 rigctld。",
+  "rigConnection": "連線",
+  "rigAddr": "位址",
+  "rigAddrHint": "跑 rigctld 的那台機器",
+  "rigStatus": "狀態",
+  "rigFreqMhz": "頻率 (MHz)",
+  "rigMode": "模式",
+  "rigControl": "控制",
+  "rigApply": "設定到電台",
+  "rigPttTest": "發射 3 秒",
+  "rigConnectNow": "連線",
+  "rigTxLink": "發報",
+  "rigKeyTxTitle": "發報時按下 PTT",
+  "rigTxMode": "發射模式",
+  "rigTxModeKeep": "不改變",
+  "rigTxFreq": "發報頻率",
+  "rigDaemonCard": "本機 rigctld（電腦專用）",
+  "rigDesktopOnlyHint": "手機 / 平板不能啟動本機 rigctld。請在下面的「連線」裡填執行 rigctld 的電腦或樹莓派位址（同一區域網路）；進階使用者也可在 Termux 裡自行執行 rigctld 後填 127.0.0.1。",
+  "rigDaemonSwitch": "由 APRSLocus 啟動",
+  "rigDaemonReuse": "沿用已執行的 rigctld",
+  "rigDaemonReuseHint": "連接埠上已有 rigctld 時直接連它，不再啟動第二個去搶同一個序列埠；其他程式也應連這個 TCP 連接埠。",
+  "rigDaemonReused": "執行中（沿用既有）",
+  "rigDaemonEnableHint": "開啟後才需要型號、序列埠與鮑率；手機/平板不可用。",
+  "rigDaemonModel": "型號編號",
+  "rigDaemonDevice": "序列埠",
+  "rigDaemonBaud": "鮑率",
+  "rigDaemonPickModel": "從列表選擇型號",
+  "rigDaemonNoModels": "沒讀到型號列表：確認本機 rigctld 可用，或直接手填編號。",
+  "rigScanPorts": "掃描序列埠",
+  "rigNoPorts": "沒找到序列埠，可以手動輸入。",
+  "rigDaemonPtt": "PTT 方式",
+  "rigAdvanced": "進階設定（鮑率 / PTT / 埠）",
+  "rigDaemonLog": "rigctld 日誌",
+  "rigDaemonLogEmpty": "暫無輸出",
+  "rigDaemonState": "執行狀態",
+  "rigDaemonRunning": "執行中",
+  "rigDaemonStopped": "未執行",
+  "rigDaemonStarting": "正在啟動…",
+  "rigDaemonExe": "程式",
+  "rigDaemonRestart": "重新啟動 rigctld",
+  "rigDaemonNoBinary": "找不到 rigctld。裝一份 Hamlib，或改用上面的位址。",
+  "rigDaemonNoModel": "先填型號編號。",
+  "rigDaemonInUse": "TCP 連接埠被佔用，但連線測試失敗。確認佔用該連接埠的是 rigctld，或換一個連接埠。",
+  "rigDaemonExited": "rigctld 起來了又退出，型號或序列埠不對。",
+  "rigDaemonPortBusy": "序列埠被其他程式佔用（Windows 的 COM 埠是獨占的）。請關閉 WSJT-X / flrig / HRD 等佔用該埠的程式，或讓它們統一連線本機 rigctld 的 TCP 連接埠。",
+  "rigDaemonTimeout": "rigctld 在跑，但埠一直連不上。",
+  "rigDaemonFailed": "rigctld 起不來。",
+  "rigDaemonUnsupported": "這個平台不能自己起 rigctld。",
+  "rigDaemonPort": "埠",
+  "ossHamlib": "Hamlib · 電台控制",
+  "ossAllLicenses": "開源元件與授權",
+  "ossView": "檢視",
+  "ossBundledNote": "Windows 安裝包內附 Hamlib 的 rigctld，按 GPL-2.0-or-later 分發。",
+  "onAirTitle": "On-Air Friends",
+  "onAirOff": "未開啟",
+  "onAirNoFreq": "未設定頻率",
+  "onAirNeedServer": "需連線 APRS 伺服器",
+  "onAirFriendCount": "{n} 個友台",
+  "onAirLead": "守聽頻率寫進信標備註，開著 On-Air Friends 的人就能看到。",
+  "onAirEnable": "開啟 On-Air Friends",
+  "onAirFreq": "守聽頻率",
+  "onAirMode": "模式",
+  "onAirExtra": "附加參數",
+  "onAirExtraHint": "天線、功率，可以留空",
+  "onAirLegacyCompat": "相容舊版備註",
+  "onAirLegacyCompatHint": "同時寫舊版 OAF: 段，方便 2.1.5 及更早的用戶端讀取；備註會變長。",
+  "onAirSave": "儲存",
+  "onAirSaved": "已儲存",
+  "onAirFreqBad": "頻率填 145.500 這樣",
+  "onAirFriends": "線上友台",
+  "onAirEmpty": "30 分鐘內沒有收到開著的友台。",
+  "onAirFilterFreq": "依頻率篩選",
+  "onAirFilterAll": "全部",
+  "onAirQso": "約通聯",
+  "onAirQsoHint": "寫一句約通聯的話",
+  "onAirQsoSend": "傳送",
+  "onAirQsoSent": "已傳送",
+  "onAirQsoNoLink": "訊息鏈路沒連上，先在「伺服器」裡連一條。",
+  "onAirTtlNote": "30 分鐘內還在信標裡才算線上。",
+  "@onAirFriendCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "satQso": "衛星 QSO",
+  "satLead": "同步星曆後選一顆星，下一次過境會跟著信標發出去。",
+  "satSync": "同步星曆",
+  "satSyncOk": "星曆已更新",
+  "satSyncFail": "星曆沒取到，稍後再試",
+  "satSatellite": "衛星",
+  "satNextPass": "下次過境",
+  "satPass": "{pass} · 最高 {el}°",
+  "satNoPass": "24 小時內沒有過境",
+  "satNeedSync": "先同步星曆",
+  "satEstimate": "過境時間按星曆估算，實際可能差幾分鐘。",
+  "satFriend": "{name} {pass}",
+  "@satPass": {
+    "placeholders": {
+      "pass": {
+        "type": "String"
+      },
+      "el": {
+        "type": "String"
+      }
+    }
+  },
+  "@satFriend": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "pass": {
+        "type": "String"
+      }
+    }
+  },
+  "onAirSameFreq": "{n} 人同頻",
+  "@onAirSameFreq": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "mapOnlyOnAir": "只看 On-Air 友台",
+  "satAddTle": "新增衛星",
+  "satTlePaste": "貼上三行：名稱、兩行資料",
+  "satTleBad": "TLE 格式不對",
+  "satDelete": "刪除",
+  "satCustom": "自訂",
+  "featureModeTitle": "模式與功能",
+  "featureModeDesc": "標準、輕便、精簡、APRS 衛星模式與模組開關",
+  "featureModes": "模式",
+  "satMode": "APRS 衛星模式",
+  "satModeDesc": "過境、多普勒與衛星頻率；射頻路徑改用衛星路徑（預設 ARISS）。",
+  "satModeOpen": "開啟衛星面板",
+  "satElevation": "仰角",
+  "satRange": "距離",
+  "satRangeRate": "距離變化率",
+  "satUplink": "上行頻率",
+  "satDownlink": "下行頻率",
+  "satDoppler": "多普勒修正",
+  "satPath": "衛星路徑",
+  "satPathHint": "衛星模式下，TNC / 音訊的射頻路徑改用此值（ISS APRS 用 ARISS）。",
+  "satCopyDown": "複製下行頻率",
+  "satUseAsOnAir": "設為我的守聽頻率",
+  "satAos": "升起",
+  "satLos": "落下",
+  "satNoPosition": "先等定位，才能算仰角/方位。",
+  "satDopplerHint": "上行按到達衛星時落在標稱頻率補償；下行按實際接收頻率補償。",
+  "satCopied": "已複製",
+  "satPoint": "指向衛星",
+  "satPointHint": "按箭頭轉動手機；仰角是手機要抬起的高度。",
+  "satPointNoCompass": "本機沒有指南針，無法顯示相對方向。",
+  "satPointBelow": "衛星在地平線下，等下一次過境。",
+  "satPointTurnRight": "向右轉",
+  "satPointTurnLeft": "向左轉",
+  "satPointAligned": "方向已對準",
+  "satPointElev": "抬頭",
+  "satPointTarget": "目標方位",
+  "satMini": "小窗",
+  "satMiniOn": "小窗已開啟：切到其他應用也能一鍵發信標",
+  "satMiniOff": "小窗已關閉",
+  "satMiniPermission": "開啟小窗需要「顯示在其他應用上層」權限",
+  "satMiniUnsupported": "小窗僅支援 Android",
+  "satMiniTip": "開啟後小窗浮在其他應用上，顯示過境倒數、方位/仰角和多普勒頻率，並可直接發信標。",
+  "satSent": "已傳送",
+  "satCatalog": "衛星目錄",
+  "satPasses": "過境列表",
+  "satFavorites": "收藏",
+  "satFavHint": "過境列表只掃描收藏的衛星；點 ☆ 收藏，列表會跟著變。",
+  "satNoFavorites": "還沒有收藏衛星：先收藏幾顆，過境列表才有內容。",
+  "satFavAprs": "收藏 APRS 衛星",
+  "sat24h": "24 小時",
+  "sat48h": "48 小時",
+  "sat72h": "72 小時",
+  "satAutoDoppler": "自動多普勒",
+  "satAutoDopplerHint": "過境中每 2 秒把多普勒修正後的下行頻率寫進已連接的電台（需 rigctld）。",
+  "satTransponders": "轉發器",
+  "satNoTransponders": "這顆星沒有內建轉發器；可以手動填寫上/下行頻率。",
+  "satApply": "套用",
+  "satRigOff": "電台未連接：先在「電台控制」裡連上 rigctld",
+  "satHeading": "航向",
+  "satPhonePitch": "手機仰角",
+  "satTone": "亞音",
+  "satTune": "調到電台",
+  "satLinkNeeded": "衛星需要 TNC / 音訊射頻鏈路；目前是網路鏈路。",
+  "satAosNow": "衛星已升起！",
+  "satInPass": "過境中",
+  "satWaitAos": "等待過境",
+  "satPassOver": "過境已結束",
+  "onAirModeCustom": "自訂",
+  "onAirModeCustomHint": "模式，例如 FM",
+  "onAirModeBad": "模式只填字母數字和 + / .",
+  "qsyRequest": "改頻請求",
+  "qsySetMine": "設為我的守聽頻率",
+  "qsySetDone": "已設為守聽頻率",
+  "qsyAuto": "對方請求自動改頻（可以拒絕）",
+  "qsyNow": "對方請求立即改頻",
+  "qsyManual": "對方請求手動改頻",
+  "oobeAdImport": "從 APRSdroid 匯入",
+  "oobeAdImportHint": "已裝過 APRSdroid？選擇它匯出的 .aprs 檔案，呼號、後綴、passcode 與伺服器一次帶過來。",
+  "oobeAdImportOk": "已從 APRSdroid 匯入設定",
+  "oobeAdImportBad": "這不是 APRSdroid 匯出的設定檔（請選擇 .aprs 檔案）",
+  "oobeAdImportRead": "讀取檔案失敗，請重新選擇",
+  "oobePasscodeAuto": "依呼號自動計算 passcode",
+  "oobePasscodeAutoHint": "APRS-IS passcode 由呼號依公開規則算出，不需要申請。只想接收可留空（-1）。",
+  "oobePasscodeAutoDone": "已依呼號自動填入 passcode",
+  "oobeChinaTitle": "中國大陸操作員（選填）",
+  "oobeChinaDesc": "已考取操作證可在這裡驗證：驗證成功會記錄到「電台」頁，並自動產生、填好 APRS-IS passcode；沒有證書或不想驗證可跳過（passcode 留空 = 只接收）。",
+  "oobeChinaVerify": "驗證操作證",
+  "oobeChinaConsent": "同意將姓名與證書編號用於本次查詢",
+  "oobeChinaDone": "驗證成功，已自動產生並填好 passcode",
+  "oobeChinaOtherCall": "證書登記的呼號與輸入不同，已依證書呼號填入",
+  "oobeChinaNeedCall": "請先在上方填寫呼號",
+  "settingsSearch": "搜尋設定",
+  "settingsSearchEmpty": "找不到符合的設定",
+  "settingsResults": "搜尋結果",
+  "settingsSectionDaily": "電台與連線",
+  "settingsSectionDisplay": "顯示與資料",
+  "settingsSectionFeatures": "功能與擴充",
+  "settingsSectionSystem": "系統與更新",
+  "settingsSectionSupport": "備份與支援",
+  "themeDesc": "配色 · 圖示 · 字型",
+  "oobeChinaPrompt": "偵測到 B 呼號：驗證操作證後，軟體會自動產生並填好 APRS-IS passcode，不用自己找。",
+  "oobeChinaVerifyFree": "驗證操作證（自動產生 passcode）",
+  "oobeChinaSkipHint": "不驗證也能繼續；passcode 留空 = 只接收。",
+  "oobeChinaNoService": "目前建置未設定操作證查詢服務，暫時無法線上驗證；passcode 可留空（只接收），或稍後在「電台」頁重試。",
+  "settingsLayoutTitle": "版面",
+  "settingsLayoutList": "列表",
+  "settingsLayoutClassic": "經典卡片",
+  "cracPasscodeGenerated": "已依呼號產生 APRS-IS passcode",
+  "settingsContents": "目錄",
+  "msgTxPath": "訊息傳送路徑",
+  "msgTxPathTip": "私訊、群發、位置查詢和回執都從這條鏈路發出。位置/狀態報文仍依上面的發射設定傳送。",
+  "beaconRateSection": "上報頻率",
+  "beaconContentSection": "上報內容",
+  "beaconStatusSection": "運作狀態",
+  "chatNew": "新增",
+  "chatSearchHint": "搜尋會話或呼號",
+  "chatNoResult": "沒有符合的會話",
+  "telemetryWaiting": "等待遙測資料",
+  "telemetryRawOnly": "未收到參數定義，顯示原始值",
+  "telemetryAnalog": "類比量",
+  "telemetryBits": "數位量",
+  "telemetryProject": "專案",
+  "aprsTelemetry": "遙測",
+  "startTitle": "開始使用",
+  "quickTipsTitle": "常用操作",
+  "tipMapGestures": "地圖：點臺站看詳情；長按臺站快速傳訊息；雙指縮放。",
+  "tipChatGestures": "會話：左滑刪除；長按進入管理；右上角＋新建會話 / 廣播 / 群組。",
+  "tipMessageActions": "訊息：長按泡泡複製、翻譯或重送；傳送失敗時點一下泡泡可再試。",
+  "tipCopyRaw": "封包 / 日誌：長按任一筆可複製原始報文。",
+  "tipSettingsSearch": "設定：頂部搜尋可直接找項目；子頁右上角目錄可跳到指定區塊。",
+  "tipBeacon": "發位置：先連線並取得定位，再點地圖 / 訊息頁的傳送按鈕。",
+  "chatEmptyHint": "點右上角＋開始新會話，或從左側選擇已有會話。",
+  "chatNoConvHint": "點右上角＋新建會話、廣播或群組。",
+  "codeContributionK10": "UV-K10 Pro 藍牙 APRS",
+  "codeContributionsSource": "名單來自 GitHub 倉庫 · 聯網時自動更新",
+  "quickTexts": "常用文字",
+  "quickTextsHint": "點一下直接傳送，長按填入輸入框",
+  "quickTextsEmpty": "還沒有常用文字，點右側「管理」新增",
+  "quickTextsManage": "管理常用文字",
+  "quickTextsAddHint": "輸入一條常用文字（最多 67 字元）",
+  "miniShowItems": "小窗顯示內容",
+  "miniShowItemsHint": "勾選要顯示在小窗裡的讀數；衛星模式下仍會顯示過境倒數與方位/仰角。",
+  "miniStyle": "小窗樣式",
+  "miniStyleStandard": "標準",
+  "miniStyleCompact": "緊湊",
+  "miniStyleLarge": "大號",
+  "miniBeaconCountdown": "發射倒數",
+  "packetLive": "即時重新整理",
+  "packetPaused": "已暫停即時重新整理",
+  "packetResume": "恢復即時",
+  "packetCopyFiltered": "複製目前篩選結果",
+  "mapSourcesTitle": "地圖資料來源",
+  "mapSourcesDesc": "底圖與圖磚來自以下服務，向量地圖由客戶端即時渲染；感謝它們讓 APRS 電台有地圖可看。",
+  "osMapSources": "地圖圖源",
+  "osMapSourcesDesc": "高德 · 騰訊 · 百度 · 天地圖 · OpenStreetMap · CARTO · Esri · OpenTopoMap",
+  "tncFramingText": "電台文字輸出（直讀）",
+  "tncFramingTextHint": "不是 TNC：電台 PC / GPS 埠直接輸出「頭行 + 資訊體」兩行文字，App 直接讀取並解析，不組 AX.25、不下發 KISS。只收不發，收到的真實報文照常上圖並走閘道上傳。",
+  "onAirTtlMinutes": "時間範圍（分鐘）",
+  "onAirMaxKm": "距離範圍（km，0 = 不限）",
+  "onAirRangeHint": "只顯示範圍內的友台；距離按本機定位計算，沒有座標的友台不參與距離過濾。",
+  "gpsAdaptive": "靜止時自動降頻",
+  "gpsAdaptiveHint": "低速或靜止時自動把 GPS 取樣降到 5–15 秒，移動後恢復上面選的間隔；省電，也降低發熱。",
+  "k10TxSchedule": "計時方式",
+  "k10TxScheduleFollow": "跟隨應用計時",
+  "k10TxScheduleIndependent": "獨立計時",
+  "k10TxInterval": "獨立間隔（秒）",
+  "k10TxFollowHint": "跟隨模式：應用自動上報發信標時，K10 同步在射頻上發一幀；應用本身已走射頻時不會重複發。",
+  "k10TxIndependentHint": "獨立模式：K10 按自己的間隔發射，不受應用自動上報開關影響；實際間隔還會取電台設定裡的最短信標間隔。",
+  "k10TxFollowNeedsApp": "先在主頁開啟「自動上報」，跟隨計時才有來源。",
+  "k10TxFollowUseIndependent": "應用的發射來源本身是射頻，跟隨模式會重複發射；請改用獨立計時，或換發射來源。",
+  "k10TxDuplicateRf": "應用「射頻信標」已開啟，再開 K10 獨立計時會重複佔用頻道；請先關閉射頻信標。",
+  "k10TxMessage": "簡訊",
+  "autoPerf": "自動效能模式",
+  "autoPerfHint": "偵測到持續掉幀時自動關閉磨砂玻璃與脈衝動畫，幀率恢復後自動還原；關掉則始終用目前畫質。",
+  "k10GuideTitle": "K10 Pro 使用指南",
+  "k10GuideConnect": "連接電台",
+  "k10GuideConnectHint": "開啟電台藍牙，關閉佔用電台的原廠 App，再到裝置頁掃描並連接 K10 Pro。",
+  "k10GuidePrepare": "準備透過電台發送簡訊",
+  "k10GuideReadHint": "在電台開啟藍牙寫頻頁，然後讀取設定。",
+  "k10GuideCallCompare": "呼號（App / 電台）",
+  "k10GuideEnableHint": "啟用後，本次連線的普通簡訊透過 K10 Pro 發射。位置發送路線由位置設定決定。",
+  "k10GuideTest": "試發一則簡訊",
+  "k10GuideTestHint": "讓兩台電台使用同一 APRS 頻率，對方開啟 APRS 接收。在訊息頁填寫對方完整的呼號和後綴，先發一則簡短英文，例如 hello。",
+  "k10GuidePreamble": "請在電台 APRS 設定中檢查前導時間，首次測試可用 300 ms。",
+  "k10GuideNativeReply": "請先關閉電台內建自動回覆，再啟用 App 自動確認。",
+  "k10GuideHeader": "請檢查電台 APRS 設定裡的呼號、目的位址和中繼路徑。",
+  "k10GuideUnavailable": "目前無法啟用電台發射，請查看裝置頁狀態。",
+  "k10AdvancedTitle": "進階發射、中繼與閘道",
+  "k10SmsEnable": "啟用本次電台簡訊",
+  "k10SmsRoute": "經 K10 Pro 射頻發送",
+  "k10SmsReady": "電台簡訊已就緒",
+  "k10SmsSetupHint": "開啟使用指南，檢查電台連線與簡訊發送設定。",
+  "k10SmsBytesHint": "射頻簡訊的位元組數有限，請縮短正文或中繼路徑。",
+  "k10SmsInvalid": "請檢查完整收件呼號與訊息格式。",
+  "k10SmsQueued": "排隊中，等待電台發射",
+  "k10SmsAck": "收到對方確認",
+  "k10SmsRouteChanged": "發送路線已變更，請確認後再次發送。",
+  "k10TopoTitle": "K10 Pro 連線拓撲",
+  "k10TopoBle": "藍牙已連接",
+  "k10TopoUsb": "USB 已連接 · 寫頻與歷史",
+  "k10TopoRf": "附近射頻台站",
+  "k10TopoReceiving": "即時接收可用",
+  "k10TopoActivity": "收發活動",
+  "k10TopoRx": "收到的原生封包",
+  "k10TopoTx": "電台已接受的發射",
+  "k10TopoQueue": "待發佇列",
+  "k10TopoSubmitting": "正在提交給電台",
+  "k10TopoLastSms": "最近一則電台簡訊",
+  "k10InteropTitle": "K10 互聯",
+  "k10InteropMode": "誰來發信標",
+  "k10ModeRadio": "電台自己發（推薦）",
+  "k10ModeApp": "App 計時（實驗）",
+  "k10AutoFeed": "自動同步位置到電台",
+  "k10AutoFeedHint": "電台連上後，每 30 秒把手機定位寫進電台（電台螢幕/選單能看到目前位置）；信標仍由電台自己的週期發。",
+  "k10AppModeHint": "App 負責計時與組報文，K10 只當射頻輸出（僅原廠 8.01.49）；電台自己的定時信標要設為 0。",
+  "k10RfExtensionsHint": "實驗性射頻擴充：僅本次連線有效。裝置忙碌時捨棄，不自動重試。閘道下行需要啟用全域雙向閘道，且本機呼號與電台一致。僅原始 AX.25 訊框可參與數位中繼。",
+  "rfRelayTitle": "射頻中繼與回饋",
+  "rfRelayHint": "TNC、音效卡/WLAN 和 K10 共用中繼規則；一次只選一條射頻鏈路。下行沿用上方雙向閘道開關，中斷後須重新開啟中繼。",
+  "rfK10Arm": "允許本次連線參與共用中繼與閘道",
+  "rfK10Hint": "中繼、允許清單與回饋在「設定 → 裝置 → 射頻中繼與回饋」統一設定。K10 須使用 APP 模式、相同呼號，並關閉電台定時信標。",
+  "k10RfDigi": "數位中繼（RF → RF）",
+  "k10RfWideLimit": "最大 WIDE 類別 n",
+  "k10RfWideHint": "預設只處理 WIDE1-1；可選擇 WIDE2 至 WIDE7。僅在符合當地 APRS 中繼規劃時提高上限，避免佔用頻道。",
+  "k10RfGate": "閘道下行（APRS-IS → RF）",
+  "k10RfAllowlist": "位置信標呼號允許清單（逗號分隔，送出生效）",
+  "k10RfAutoAck": "射頻自動 ACK",
+  "k10RfBeaconFeedback": "射頻信標接收回饋",
+  "k10RfWaitIngress": "等待射頻閘道回饋（120 秒）",
+  "k10RfIngress": "偵測到射頻閘道接收",
+  "k10RfNoIngress": "未觀察到射頻閘道回饋（不代表發射失敗）",
+  "k10RfWaitAck": "等待訊息 ACK（5 分鐘）",
+  "k10RfAck": "收到訊息 ACK",
+  "k10RfRej": "收到訊息 REJ",
+  "k10RfNoAck": "未觀察到 ACK（不代表傳送失敗）",
+  "k10RfTxAccepted": "鏈路已接受發射請求（非送達確認）",
+  "k10RfTxUnconfirmed": "發射未確認，請檢查電台與連線",
+  "rfDigiConfirmTitle": "開啟射頻中繼？",
+  "rfDigiConfirmBody": "會把收到的其他電台報文原樣轉發到射頻，佔用本地頻道；請確認符合當地法規與你的執照範圍。只在本次連線有效。",
+  "rfForwardCallsHint": "例如 N0CALL, BG7LZQ-9（留空 = 不轉發下行信標）",
+  "rfBlockMode": "先切到「App 計時」模式",
+  "rfBlockLink": "先連接電台",
+  "rfBlockConsent": "缺少「射頻發射」授權",
+  "rfBlockNoSnapshot": "先到「電台 APRS 設定」讀取設定",
+  "rfBlockFirmware": "僅支援原廠 8.01.49",
+  "rfBlockStale": "設定已過期，重新讀取",
+  "rfBlockInterval": "電台定時信標需設為 0",
+  "rfBlockCall": "電台呼號與 App 不一致",
+  "rfBlockUncertain": "上次發射結果不確定，重連後再試",
+  "clockMode": "時鐘模式",
+  "clockModeDesc": "橫屏資訊板：呼號、UTC 時間與傳播",
+  "clockLayout": "佈局",
+  "clockLayoutClassic": "經典雙欄",
+  "clockLayoutMinimal": "極簡大字",
+  "clockLayoutRetro": "復古面板",
+  "clockStyle": "風格",
+  "clockStyleDark": "深空黑",
+  "clockStyleAmber": "琥珀螢光",
+  "clockShowSeconds": "顯示秒",
+  "clockShowLocal": "顯示本地時間",
+  "clockShowDate": "顯示日期",
+  "clockShowGrid": "顯示網格",
+  "clockShowBands": "顯示波段條件",
+  "clockShowStats": "顯示收封包統計",
+  "clockApply": "套用",
+  "clockLayoutHamclock": "HamClock 儀表板",
+  "clockBoardMode": "儀表板模式",
+  "clockBoardStandard": "標準",
+  "clockBoardContest": "競賽",
+  "clockBoardPropagation": "傳播",
+  "viewOnAprsTv": "在 APRS.tv 上查看",
+  "viewOnOtherMaps": "在其他地圖上查看",
+  "mapGoogle": "Google 地圖",
+  "mapOsm": "OpenStreetMap",
+  "mapAmap": "高德地圖",
+  "mapBaidu": "百度地圖",
+  "featureLight": "輕便模式",
+  "featureLightDesc": "地圖常駐、頁籤更簡；比標準模式少掉可拖曳面板、浮層與懸浮導航。",
+  "featureLightBlocks": "輕便模式下模組都關著，換回標準或經典模式再選。"
 }

@@ -1,6 +1,7 @@
 import CoreLocation
 import Flutter
 import UIKit
+import UserNotifications
 
 /// 定位通道的 iOS 原生实现。
 ///
@@ -118,6 +119,38 @@ final class LocationPlugin: NSObject, CLLocationManagerDelegate {
       mode = m ?? mode
       result(true)
 
+    case "getBattery":
+      // 电量：直接用系统 UIDevice 读取（无需权限）。batteryLevel 在未知
+      // （模拟器 / 电池监控刚开启）时返回 -1，与 Android 端「未知 = -1」一致。
+      DispatchQueue.main.async {
+        UIDevice.current.isBatteryMonitoringEnabled = true
+        let level = UIDevice.current.batteryLevel
+        result(level < 0 ? -1 : Int((level * 100).rounded()))
+      }
+
+    case "showAlarm":
+      // 生命守护强提醒（issue #32）：与 Android 的 NotifHelper.showAlarm 对应。
+      let args = call.arguments as? [String: Any]
+      let title = (args?["title"] as? String) ?? "APRSLocus"
+      let body = (args?["text"] as? String) ?? ""
+      Self.post(title: title, body: body, timeSensitive: true)
+      result(true)
+
+    case "showMessage":
+      // 消息通知（issue #40）：此前 iOS 只有强提醒，消息/订阅通知完全没实现。
+      let args = call.arguments as? [String: Any]
+      let title = (args?["from"] as? String) ?? "APRSLocus"
+      let body = (args?["text"] as? String) ?? ""
+      Self.post(title: title, body: body)
+      result(true)
+
+    case "showSubs":
+      let args = call.arguments as? [String: Any]
+      let title = (args?["title"] as? String) ?? "APRSLocus"
+      let body = (args?["text"] as? String) ?? ""
+      Self.post(title: title, body: body)
+      result(true)
+
     default:
       result(FlutterMethodNotImplemented)
     }
@@ -136,12 +169,16 @@ final class LocationPlugin: NSObject, CLLocationManagerDelegate {
       emitStatus("请授予定位权限…")
       return
     }
-    // iOS 无法像 Android 那样「仅 GPS / GPS+网络」二选一，
-    // 两种模式统一使用最高精度并允许系统自动选择定位源（含网络辅助）
-    manager.desiredAccuracy = kCLLocationAccuracyBest
+    // iOS 无法像 Android 那样「仅 GPS / GPS+网络 / 纯网络」三选一：
+    // 没有只走基站/Wi-Fi 的 provider。纯网络模式把 desiredAccuracy 放到最粗
+    // （三公里），让系统优先用基站 / Wi-Fi；它仍可能回落到 GPS —— 不影响
+    // 正确性，因为粗点在上层按 coarse 处理（不写轨迹、默认不自动上报）。
+    manager.desiredAccuracy = mode == "network"
+      ? kCLLocationAccuracyThreeKilometers
+      : kCLLocationAccuracyBest
     manager.startUpdatingLocation()
     manager.requestLocation() // 立即取一次，避免等待首次位移
-    emitStatus("GPS 定位中…")
+    emitStatus(mode == "network" ? "网络定位中（粗）…" : "GPS 定位中…")
   }
 
   // MARK: - 事件输出
@@ -185,6 +222,36 @@ final class LocationPlugin: NSObject, CLLocationManagerDelegate {
       emitStatus("已获定位权限")
     } else if manager.authorizationStatus == .denied {
       emitStatus("定位权限被拒绝，可在「设置 → 隐私 → 定位服务」中开启")
+    }
+  }
+
+  // MARK: - 本地通知（issue #32 强提醒 / 消息通知）
+
+  /// 发一条本地通知。首次调用时请求授权（异步，当次通知可能在授权完成前发出，
+  /// 属可接受的取舍：强提醒宁可早发也不要为了等授权而延迟）。
+  ///
+  /// 时间敏感级别 .timeSensitive 只在 Info.plist 声明了对应 entitlement 时才生效；
+  /// 未声明时系统按普通通知处理，不会崩溃。
+  ///
+  /// issue #40：iOS 之前只有强提醒这一条路，消息/订阅通知根本没实现，
+  /// 启动时也没有申请通知权限。现在普通通知也走这里，并在启动时统一申请。
+  private static func post(
+    title: String, body: String, timeSensitive: Bool = false
+  ) {
+    let center = UNUserNotificationCenter.current()
+    center.requestAuthorization(options: [.alert, .sound, .badge]) { granted, _ in
+      guard granted else { return }
+      let content = UNMutableNotificationContent()
+      content.title = title
+      content.body = body
+      content.sound = .default
+      if timeSensitive {
+        content.interruptionLevel = .timeSensitive
+      }
+      let req = UNNotificationRequest(
+        identifier: "aprslocus-\(UUID().uuidString)",
+        content: content, trigger: nil)
+      center.add(req)
     }
   }
 }

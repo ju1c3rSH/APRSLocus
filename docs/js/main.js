@@ -32,15 +32,19 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
+  burger.setAttribute("aria-expanded", "false");  // 屏幕阅读器要能感知抽屉开合
   burger.addEventListener("click", () => {
     burger.classList.toggle("open");
     navLinks.classList.toggle("open");
-    document.body.style.overflow = navLinks.classList.contains("open") ? "hidden" : "";
+    const open = navLinks.classList.contains("open");
+    burger.setAttribute("aria-expanded", String(open));
+    document.body.style.overflow = open ? "hidden" : "";
   });
   navLinks.querySelectorAll("a").forEach((a) =>
     a.addEventListener("click", () => {
       burger.classList.remove("open");
       navLinks.classList.remove("open");
+      burger.setAttribute("aria-expanded", "false");
       document.body.style.overflow = "";
     })
   );
@@ -121,6 +125,33 @@
     });
   }
 
+  /* ── 主题切换（浅 / 深）──
+     初始主题由 <head> 内联脚本设定（避免首帧闪白）；这里只负责按钮与后续切换。 */
+  const themeBtn = document.getElementById("themeToggle");
+  if (themeBtn) {
+    const syncTheme = () => {
+      const dark = document.documentElement.getAttribute("data-theme") === "dark";
+      themeBtn.setAttribute("aria-pressed", String(dark));
+      const label = dark
+        ? themeBtn.dataset.labelDark || "Switch to light mode"
+        : themeBtn.dataset.labelLight || "Switch to dark mode";
+      themeBtn.setAttribute("aria-label", label);
+      themeBtn.setAttribute("title", label);
+      const icon = themeBtn.querySelector("i");
+      if (icon) icon.className = dark ? "fa-solid fa-sun" : "fa-solid fa-moon";
+    };
+    syncTheme();
+    themeBtn.addEventListener("click", () => {
+      const next =
+        document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", next === "dark" ? "#0a0e12" : "#f4f7fc");
+      syncTheme();
+    });
+  }
+
   /* ── 页脚年份自动更新 ── */
   const yr = document.getElementById("year");
   if (yr) yr.textContent = new Date().getFullYear();
@@ -148,9 +179,12 @@
     revealEls.forEach((el) => el.classList.add("in"));
   }
 
-  /* ── Hero 粒子背景（APRS 星网/雷达网络感） ── */
+  /* ── Hero 粒子背景（APRS 星网/雷达网络感） ──
+     子页（如帮助中心）没有 hero 画布：canvas 为 null 时下面的 if 守卫会跳过动画，
+     但 ctx 取值必须空值安全 —— 否则 `null.getContext` 会抛错，
+     把后面的版本号刷新与赞助渲染一并打断（IIFE 内无 try 包裹）。 */
   const canvas = document.getElementById("heroCanvas");
-  const ctx = canvas.getContext("2d");
+  const ctx = canvas ? canvas.getContext("2d") : null;
   let w = 0, h = 0, particles = [], rafId = null;
 
   function resize() {
@@ -185,7 +219,7 @@
         const d2 = dx * dx + dy * dy;
         if (d2 < maxDist * maxDist) {
           const a = (1 - Math.sqrt(d2) / maxDist) * 0.5;
-          ctx.strokeStyle = `rgba(14, 165, 233, ${a * 0.3})`;
+          ctx.strokeStyle = `rgba(45, 122, 200, ${a * 0.3})`;
           ctx.lineWidth = 1;
           ctx.beginPath();
           ctx.moveTo(p.x, p.y);
@@ -194,7 +228,7 @@
         }
       }
       const glow = 0.4 + Math.sin(performance.now() / 1200 + i) * 0.3;
-      ctx.fillStyle = `rgba(56, 189, 248, ${glow * 0.7})`;
+      ctx.fillStyle = `rgba(77, 163, 255, ${glow * 0.7})`;
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
       ctx.fill();
@@ -208,20 +242,6 @@
     draw();
   } else if (canvas) {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
-  }
-
-  /* ── 手机模拟器：地图 / 聊天切换（悬停已支持，滚动到视口时更明显） ── */
-  const phone = document.querySelector(".hero-phone");
-  if (phone && "IntersectionObserver" in window) {
-    const pio = new IntersectionObserver((es) => {
-      es.forEach((e) => {
-        if (e.isIntersecting) {
-          phone.classList.add("in-view");
-          pio.unobserve(phone);
-        }
-      });
-    });
-    pio.observe(phone);
   }
 
   /* ── 自动拉取 GitHub 最新版本号，替换页面上的静态版本（下载按钮 / Hero 徽章） ── */
@@ -253,5 +273,130 @@
       })
       .catch(() => {});
   })();
+
+  /* ── 快速镜像：读香港 OSS 的 releases 索引，把按钮指向最新 APK ──
+
+     静态 href 只是兜底（当前版本）；每次发版后 OSS 索引会更新，这里动态取，
+     避免再出现「按钮停在 2.1.5」这种手工漏更。取不到就保留静态兜底。 */
+  const refreshMirror = (() => {
+    const btn = document.getElementById("heroMirror");
+    if (!btn) return;
+    const index = "https://aprslocushk.oss.theez.top/DarionDong/APRSLocus/releases";
+    fetch(index, { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((list) => {
+        const rel = Array.isArray(list) ? list[0] : null;
+        const assets = (rel && rel.assets) || [];
+        const apk = assets.find((a) => /\.apk$/i.test(a.name || "")) ||
+                    assets.find((a) => /\.exe$/i.test(a.name || ""));
+        if (!apk || !apk.browser_download_url) return;
+        btn.href = apk.browser_download_url;
+        const ver = String(rel.tag_name || "").replace(/^v/, "");
+        if (ver) btn.title = "APRSLocus " + ver + " · 阿里云 OSS 香港节点";
+      })
+      .catch(() => {});
+  })();
+
+  /* ── 赞助名单：直接读 /sponsors.json ──
+
+     为什么动态渲染：这份名单原先在三个语言页里各手写一份，于是必然走样 ——
+     实际就漏了 STUDENT HAMS 群组、BG7PGW（咖啡）与「每一位支持者」。
+     现在以 sponsors.json 为唯一真源（App 内的「赞助与鸣谢」页读的也是它），
+     以后加赞助人只改那一个文件，官网自动跟上。
+
+     静态 HTML 里保留同一份名单作为兜底（JS 被禁用或取不到数据时照常显示）。 */
+  const renderSponsors = (() => {
+    const box = document.getElementById("sponsorList");
+    if (!box) return;
+    const lang = box.getAttribute("data-lang") || "zh";
+
+    // 赞助类型只决定头像那条细线的颜色（见 style.css 的 .avatar.k-*）。
+    // 以前这里给每种类型配一块彩色渐变，一屏六种色相 —— 与「一个强调色」冲突，
+    // 也过不了对比度（白字压琥珀只有 2.2:1）。现在走类名 + token。
+    const KIND = {
+      group: "k-group",
+      coffee: "k-coffee",
+      jade: "k-jade",
+      school: "k-school",
+      api: "k-api",
+      everyone: "k-everyone",
+    };
+
+    // 头像里那个字：呼号取「地区号后面的字母」（BG7ORC → O），其余取首字。
+    // 用 Array.from 而不是 [0]，避免把 emoji / 代理对切成半个字符。
+    const initial = (name) => {
+      const m = /^[A-Za-z]{1,2}\d([A-Za-z])/.exec(name || "");
+      if (m) return m[1].toUpperCase();
+      return Array.from(String(name || "").trim())[0] || "·";
+    };
+
+    const esc = (v) =>
+      String(v == null ? "" : v).replace(/[&<>"]/g, (c) =>
+        ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])
+      );
+
+    // 语言回落：该语言 → **中文基准**（不带英文）→ 英文。
+    // 顺序刻意如此：sponsors.json 里 `desc` 本身就是中文基准，若把英文插在它前面，
+    // 中文页会因为条目没写 `zh` 键而显示英文。
+    const pick = (map, base) =>
+      (map && map[lang]) || base || (map && map.en) || "";
+
+    // 绝对路径：/zh-TW/ 与 /en/ 下用相对路径会取不到
+    fetch("/sponsors.json", { cache: "no-cache" })
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((data) => {
+        const list = data && data.sponsors;
+        if (!Array.isArray(list) || !list.length) return;
+        box.innerHTML = list
+          .map((sp) => {
+            const name = pick(sp.names, sp.name);
+            const desc = pick(sp.descs, sp.desc);
+            // 只认白名单里的类型：sponsors.json 是外部数据，别让它决定类名
+            const kind = Object.prototype.hasOwnProperty.call(KIND, sp.kind)
+              ? KIND[sp.kind]
+              : KIND.everyone;
+            return (
+              '<span class="contributor">' +
+              '<span class="avatar ' + kind + '">' +
+              esc(initial(name)) + "</span>" +
+              '<span><span class="c-name">' + esc(name) +
+              '</span><span class="c-role">' + esc(desc) + "</span></span>" +
+              "</span>"
+            );
+          })
+          .join("");
+      })
+      .catch(() => {});
+  })();
+
+  /* ── 更新日志折叠：默认只展开最近几条，其余点击「展开全部」 ──
+     折叠走 CSS 类（display:none），DOM 里保留全部条目 ——
+     tool/check_site.py 要逐条核对生成器里的每个版本号都出现在页面上。 */
+  const clList = document.querySelector(".changelog-list");
+  const clMore = document.querySelector(".changelog-more");
+  if (clList && clMore) {
+    const clVers = Array.from(clList.querySelectorAll(".cl-version"));
+    const clBtn = clMore.querySelector("button");
+    const clSpan = clBtn ? clBtn.querySelector("span") : null;
+    const clLimit = parseInt(clMore.dataset.limit, 10) || 4;
+    if (clBtn && clVers.length > clLimit) {
+      const hidden = clVers.slice(clLimit);
+      hidden.forEach((el) => el.classList.add("cl-collapsed"));
+      const syncLabel = () => {
+        const expanded = clBtn.getAttribute("aria-expanded") === "true";
+        const fmt = expanded ? clBtn.dataset.labelLess : clBtn.dataset.labelMore;
+        if (clSpan && fmt) clSpan.textContent = fmt.replace("{n}", hidden.length);
+      };
+      syncLabel();
+      clBtn.addEventListener("click", () => {
+        const next = clBtn.getAttribute("aria-expanded") !== "true";
+        clBtn.setAttribute("aria-expanded", String(next));
+        hidden.forEach((el) => el.classList.toggle("cl-collapsed", !next));
+        syncLabel();
+      });
+    } else {
+      clMore.style.display = "none";
+    }
+  }
 
 })();

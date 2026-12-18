@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>連線與資料來源 — APRSlocus</title>
+<meta name="description" content="目標：把網際網路鏈路連上並驗證，需要射頻時再接一條電臺鏈路。">
+<meta name="theme-color" content="#0a0e12">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="APRSlocus">
+<meta property="og:title" content="連線與資料來源 — APRSlocus">
+<meta property="og:description" content="目標：把網際網路鏈路連上並驗證，需要射頻時再接一條電臺鏈路。">
+<meta property="og:url" content="https://aprslocus.theez.top/zh-TW/manual/connections.html">
+<meta property="og:image" content="https://aprslocus.theez.top/assets/logo.png">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="連線與資料來源 — APRSlocus">
+<meta name="twitter:description" content="目標：把網際網路鏈路連上並驗證，需要射頻時再接一條電臺鏈路。">
+<link rel="canonical" href="https://aprslocus.theez.top/zh-TW/manual/connections.html">
+    <link rel="alternate" hreflang="zh-CN" href="https://aprslocus.theez.top/manual/connections.html">
+    <link rel="alternate" hreflang="zh-TW" href="https://aprslocus.theez.top/zh-TW/manual/connections.html">
+    <link rel="alternate" hreflang="en" href="https://aprslocus.theez.top/en/manual/connections.html">
+    <link rel="alternate" hreflang="x-default" href="https://aprslocus.theez.top/manual/connections.html">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="stylesheet" href="../../css/style.css?v=8">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<script>
+/* 主题：localStorage 优先，没存过就用深色（本站默认皮肤 = 深空黑）；首帧前执行防闪底 */
+(function () {
+  try {
+    var t = localStorage.getItem('theme');
+    if (t !== 'dark' && t !== 'light') t = 'dark';
+    document.documentElement.setAttribute('data-theme', t);
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', t === 'dark' ? '#0a0e12' : '#f4f7fc');
+  } catch (e) {}
+})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "name": "連線與資料來源 — APRSlocus",
+  "description": "目標：把網際網路鏈路連上並驗證，需要射頻時再接一條電臺鏈路。",
+  "url": "https://aprslocus.theez.top/zh-TW/manual/connections.html",
+  "inLanguage": "zh-TW",
+  "dateModified": "2026-12-07",
+  "articleSection": "連線與資料來源 — APRSlocus",
+  "author": {
+    "@type": "Person",
+    "name": "BG7LZQ (Darion)"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "APRSlocus",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://aprslocus.theez.top/assets/logo.png"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://aprslocus.theez.top/zh-TW/manual/connections.html"
+  },
+  "breadcrumb": {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "APRSlocus",
+        "item": "https://aprslocus.theez.top/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "手冊",
+        "item": "https://aprslocus.theez.top/zh-TW/manual/index.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "連線與資料來源 — APRSlocus",
+        "item": "https://aprslocus.theez.top/zh-TW/manual/connections.html"
+      }
+    ]
+  }
+}
+</script>
+<noscript><style>.reveal{opacity:1;transform:none}.manual-tools{display:none}</style></noscript>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<div class="bg-blobs" aria-hidden="true">
+  <span class="blob b1"></span><span class="blob b2"></span>
+  <span class="blob b3"></span><span class="blob b4"></span>
+</div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="../">
+      <img class="brand-logo" src="../../assets/logo.png" alt="APRSlocus">
+      <span class="brand-name">APRSlocus</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="../">首頁</a>
+      <a href="../#features">功能</a>
+      <a href="../faq.html">幫助中心</a>
+      <a href="index.html" class="active">手冊</a>
+      <a class="nav-cta" href="https://github.com/dariondong/APRSLocus/releases" target="_blank" rel="noopener">下載</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-pressed="false" aria-label="切換深色模式" title="切換深色模式" data-label-dark="切換淺色模式" data-label-light="切換深色模式"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
+      <span class="lang-switch-group"><a class="lang-switch" href="../../manual/connections.html" hreflang="zh-Hans">简中</a><a class="lang-switch active" href="connections.html" hreflang="zh-Hant">繁中</a><a class="lang-switch" href="../../en/manual/connections.html" hreflang="en">EN</a></span>
+    </nav>
+    <button class="nav-burger" id="navBurger" aria-label="菜單" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<a class="skip-link" href="#main">跳到主要內容</a>
+
+<section class="section" id="manual">
+  <nav class="doc-crumb reveal" aria-label="手冊">
+    <a href="../">首頁</a><span aria-hidden="true">/</span>
+    <a href="index.html">手冊</a><span aria-hidden="true">/</span>
+    <span aria-current="page">連線與資料來源</span>
+  </nav>
+  <div class="section-head reveal">
+    <h1>連線與資料來源</h1>
+    <p>目標：把網際網路鏈路連上並驗證，需要射頻時再接一條電臺鏈路。</p>
+  </div>
+
+  <div class="manual-tools reveal">
+    <div class="faq-search">
+      <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+      <input type="search" id="manualFilter" placeholder="搜尋整本手冊，例如「信標」「Passcode」「離線」…" aria-label="搜尋整本手冊" autocomplete="off">
+    </div>
+    <p class="faq-nohit" id="manualNohit" hidden>沒有符合的小節，換個關鍵詞試試。</p>
+    <ul class="ms-results" id="manualResults" hidden></ul>
+    <p class="ms-none" id="manualNone" hidden>手冊其它頁面也沒有符合。</p>
+  </div>
+
+  <div class="manual-layout">
+    <nav class="manual-nav reveal" aria-label="手冊目錄">
+      <div class="mn-title">手冊目錄</div>
+        <a href="index.html">手冊首頁</a>
+        <a href="start.html">快速上手</a>
+        <a href="interface.html">介面導覽</a>
+        <a href="connections.html" class="active">連線與資料來源</a>
+        <a href="devices.html">裝置與中繼</a>
+        <a href="beacon.html">位置信標</a>
+        <a href="messaging.html">訊息與群組</a>
+        <a href="maps.html">地圖與顯示</a>
+        <a href="stations.html">臺站與篩選</a>
+        <a href="data.html">匯出 · 備份 · 軌跡</a>
+        <a href="widgets.html">桌面小組件與短波</a>
+        <a href="settings.html">設定參考</a>
+        <a href="platform.html">平台差異</a>
+        <a href="troubleshooting.html">故障排除</a>
+      <div class="mn-title">本頁目錄</div>
+        <a href="#sources">六條鏈路：兩條在網際網路，四條接電臺</a>
+        <a href="#aprsis">接上 APRS-IS</a>
+        <a href="#acn">第二條鏈路：APRSNETCN</a>
+        <a href="#cloudsync">雲端同步：訊息與軌跡存到伺服器</a>
+        <a href="#extgps">外接 GPS 模組</a>
+        <a href="#rf">接電臺：TNC / 音訊 / PKWDWPL / Icom</a>
+        <a href="#igate">閘道 iGate</a>
+        <a href="#selftest">鏈路自檢與排錯順序</a>
+    </nav>
+    <div class="manual-body">
+  <section class="chapter reveal" id="sources">
+    <h2 id="sources">六條鏈路：兩條在網際網路，四條接電臺<a class="hdr-anchor" href="#sources" aria-label="本節永久連結" title="本節永久連結">#</a></h2>
+<p>入口 <b>設定 → 伺服器</b>。這一頁只擺兩台網際網路伺服器，一台一張卡，卡上有自己的開關，點進去才是它的位址與口令。</p>
+<div class="doc-table-wrap"><table class="doc-table">
+<thead><tr><th>鏈路</th><th>走什麼</th><th>收</th><th>發</th></tr></thead><tbody>
+<tr><td><b>APRS-IS</b></td><td>網際網路 TCP，位址自己填</td><td>✓</td><td>✓</td></tr>
+<tr><td><b>APRSNETCN SERVER</b></td><td>同一套協定的國內伺服器，位址自己填</td><td>✓</td><td>✓</td></tr>
+<tr><td><b>TNC</b></td><td>藍牙 SPP 或 USB 序列埠，KISS 協定</td><td>✓</td><td>✓</td></tr>
+<tr><td><b>音訊</b></td><td>耳機孔接電臺，AFSK 1200（Bell 202）</td><td>✓</td><td>✓</td></tr>
+<tr><td><b>WLAN 電臺直連</b></td><td>Wi-Fi 直連 Icom 電臺（IC-705 / IC-9700 等）</td><td>✓</td><td>✓</td></tr>
+<tr><td><b>PKWDWPL</b></td><td>讀 Kenwood 輸出的航點語句</td><td>✓</td><td><b>✗ 唯讀</b></td></tr>
+</tbody></table></div>
+<p><b>發射要分兩行選。</b>「位置與狀態封包」可以同時勾幾條鏈路，兩條網際網路鏈路一起發也不會撞包。「訊息」只勾一條，它只認自己那條鏈路，沒連上就發不出去。</p>
+<div class="callout warn"><span class="co-ic">📡</span><div><p><b>接收範圍預設 300 km</b>（最小 10 km），規則是 <code>r/緯度/經度/半徑</code>。改完要點 <b>「儲存並套用過濾」</b> 才生效。</p></div></div>
+  </section>
+  <section class="chapter reveal" id="aprsis">
+    <h2 id="aprsis">接上 APRS-IS<a class="hdr-anchor" href="#aprsis" aria-label="本節永久連結" title="本節永久連結">#</a></h2>
+<p>兩條網際網路鏈路是平的，APRS-IS 不特殊。它的參數都在自己的子頁裡，與 APRSNETCN 那張卡各管各的。</p>
+<ol class="m-steps">
+<li><b>設定 → 伺服器 → APRS-IS 伺服器</b>，填伺服器位址與連接埠 <code>14580</code>。位址留空就連不上，軟體不預置伺服器。</li>
+<li>填 <b>Passcode</b>：用完整呼號產生，見 <a href="start.html#passcode">快速上手</a>。留空或 <code>-1</code> 只能收，訊息發不出去。</li>
+<li>打開卡片頂部的開關。首頁本來連著的話這一條會自己連上，沒連著就回首頁點連接。</li>
+<li>看鏈路狀態卡：顯示已連接，收封包計數開始漲。</li>
+</ol>
+<ul>
+<li>位址、連接埠和 Passcode 改了<b>自動儲存</b>，不用再點按鈕。</li>
+<li><b>斷線自己重連</b>：8 → 16 → 32 → 60 秒逐步退回。</li>
+<li>伺服器回 <code>unverified</code> 就是 Passcode 沒通過，回第 2 步。</li>
+<li>要走自建中轉就填 <b>WebSocket URL</b>，留空走標準 TCP。</li>
+</ul>
+  </section>
+  <section class="chapter reveal" id="acn">
+    <h2 id="acn">第二條鏈路：APRSNETCN<a class="hdr-anchor" href="#acn" aria-label="本節永久連結" title="本節永久連結">#</a></h2>
+<p>APRSNETCN 與 APRS-IS 並列。它跑同一套 APRS-IS 協定，伺服器在國內，位址同樣要自己填。收發都能走它，只連它一條也能用。</p>
+<ol class="m-steps">
+<li><b>設定 → 伺服器 → APRSNETCN SERVER</b>，填位址與連接埠。</li>
+<li>填 <b>Passcode</b>。伺服器給過帳號與口令的，把這兩格也填上。</li>
+<li>打開開關，看卡片裡的鏈路狀態。</li>
+<li>要 24 小時臺站就在卡片下面點同步，收下來的臺站與 APRS-IS 的併在一起。</li>
+</ol>
+<ul>
+<li><b>登入結果</b>單獨一行。口令錯了鏈路會連上又斷開，原因只寫在這裡。</li>
+<li>兩台同時在線時同一則封包<b>只記一次</b>，兩邊各收一份也不會重複計數。</li>
+<li>換了位址或口令後點卡片裡的<b>重連</b>，新參數才生效。</li>
+</ul>
+  </section>
+  <section class="chapter reveal" id="cloudsync">
+    <h2 id="cloudsync">雲端同步：訊息與軌跡存到伺服器<a class="hdr-anchor" href="#cloudsync" aria-label="本節永久連結" title="本節永久連結">#</a></h2>
+<p>雲端同步把訊息與歷史軌跡存到伺服器上。換一台裝置，登入同一個帳號就能拉回來。它掛在 APRSNETCN 那一頁，整塊可以關掉。</p>
+<ol class="m-steps">
+<li><b>設定 → 伺服器 → APRSNETCN SERVER</b>，往下就是雲端同步那幾張卡，先填帳號與口令。</li>
+<li>點登入。登入後卡片換成帳號與雲端的三行數字。</li>
+<li>同步方式選 <b>關閉</b> / <b>手動</b> / <b>自動</b>，自動那檔可以選 5、15 或 60 分鐘一輪。</li>
+<li>把想同步的那一類打開：訊息、歷史軌跡，各一個開關。</li>
+<li>要馬上同步點「立即同步」，要清掉雲端那份點「清空雲端資料」。</li>
+</ol>
+<ul>
+<li>帳號就是伺服器接入名單裡那條，與 APRSNETCN 鏈路頁填的是同一個。</li>
+<li>位址跟著 APRSNETCN 那條鏈路走，這裡沒有第二個位址。換伺服器要重新登入，舊位址上的資料不搬。</li>
+<li>同步的是訊息與按天的歷史軌跡。應用設定與主題在「備份與還原」頁。</li>
+<li>兩台裝置同一天都記了軌跡，讀回來是一條線。時間差 3 秒內、距離 50 公尺內算同一個點。</li>
+<li>「登入的裝置」裡是登入過這台伺服器的裝置，本機帶標記。移除一台，它下次同步要重新登入。</li>
+<li>連線是明文 HTTP，口令與內容不加密。口令登入後從本機清掉，權杖留在本機，登出即丟棄。</li>
+<li>到「設定 → 功能」可以把雲端同步整塊關掉。關掉之後不再連網，兩條鏈路照舊。</li>
+</ul>
+  </section>
+  <section class="chapter reveal" id="extgps">
+    <h2 id="extgps">外接 GPS 模組<a class="hdr-anchor" href="#extgps" aria-label="本節永久連結" title="本節永久連結">#</a></h2>
+<p>外接 GPS 是一台藍牙 NMEA 模組，接上以後由它供位置。它的定位比手機穩，也省手機的電。它不是一條 APRS 鏈路，只負責告訴應用你在哪。</p>
+<ol class="m-steps">
+<li><b>設定 → 裝置 → 外接 GPS</b>。</li>
+<li>點掃描裝置，選中模組後綁定。模組走藍牙 SPP，要先在系統裡配對。</li>
+<li>連接成功後看「目前定位」：緯度、經度、衛星數和精度都在這一塊。</li>
+<li>要衛星數隨信標送出去，去 <b>設定 → 定位上報</b> 打開「衛星數」。</li>
+</ol>
+<ul>
+<li>模組在位時手機定位<b>自動待機</b>。模組掉線會切回手機 GPS，日誌裡寫一句。</li>
+<li>「嚴格校驗和」預設開，語句校驗不符直接丟棄。排查相容性問題時可以關掉，改成只標註。</li>
+<li>語句計數在漲但沒有定位，多數是室內收不到星。語句不漲就查藍牙這一層。</li>
+</ul>
+  </section>
+  <section class="chapter reveal" id="rf">
+    <h2 id="rf">接電臺：TNC / 音訊 / PKWDWPL / Icom<a class="hdr-anchor" href="#rf" aria-label="本節永久連結" title="本節永久連結">#</a></h2>
+<p>四條射頻路徑的入口都在 <b>設定 → 裝置</b>（裝置總覽頁列出當前鏈路與四個子頁）：</p>
+<div class="doc-table-wrap"><table class="doc-table">
+<thead><tr><th>路徑</th><th>子頁</th><th>關鍵參數</th></tr></thead><tbody>
+<tr><td><b>藍牙/USB TNC</b></td><td>裝置 → TNC 裝置與參數</td><td>初始化字串、序列埠線速、KISS 參數（txDelay 300ms、txTail 50ms、P=63、時隙 100ms、幀長 330B）、中繼路徑 <code>WIDE1-1,WIDE2-1</code></td></tr>
+<tr><td><b>音訊（音效卡）</b></td><td>裝置 → 音訊（音效卡 TNC）</td><td>取樣率 22050、鮑率 1200、標號 1200Hz / 空號 2200Hz、發射電平、CSMA 等待 3000ms</td></tr>
+<tr><td><b>Kenwood 航點</b></td><td>裝置 → PKWDWPL 裝置</td><td>唯讀鏈路；嚴格校驗和預設關（不符只標註不丟棄）</td></tr>
+<tr><td><b>Icom 電台直連</b></td><td>裝置 → Icom 電台設定</td><td>WLAN/LAN 遙控、使用者名稱與密碼、電台 IP、CI-V 位址（預設 0xA4）、<b>對應頻段模式設為 FM-D</b></td></tr>
+</tbody></table></div>
+<ol class="m-steps">
+<li><b>綁定裝置</b>：子頁裡點「掃描裝置」（藍牙已配對 + USB 序列埠），選中後綁定。</li>
+<li><b>TNC「能收不能發」</b>：先點「立即送出初始化字串」—— 很多模組上電停在命令模式，要收到 <code>KISS ON</code> 才進 KISS；再核對<b>序列埠線速</b>（USB 序列埠與電臺資料埠必須同速：9600/19200/38400/57600/115200；藍牙 SPP 無鮑率概念）。</li>
+<li><b>音訊「對方解不出」</b>：看出去的<b>發射電平</b> —— 峰值太低或削波都解不出；用音訊線（耳機孔 → 電臺資料/麥克風孔），<b>別用喇叭對著麥克風</b>。</li>
+<li><b>想只收不發</b>：關掉「允許發射 / 允許射頻信標」—— 只聽信標最省心，也避免誤觸 PTT。</li>
+<li><b>Icom 直連</b>：電台開啟 WLAN / LAN 遠端控制並設定 Network User 使用者名稱與密碼；手機/電腦與電台在同一區域網路，子頁中填入電台 IP、埠、帳號密碼與 CI-V 位址；<b>將電台對應頻段模式設為 FM-D</b>。</li>
+</ol>
+<div class="callout warn"><span class="co-ic">⚠️</span><div><p>射頻發射需照證操作，請遵守當地法規；<b>允許射頻信標</b>預設關，打開前確認你的執照與本地規則允許。</p></div></div>
+  </section>
+  <section class="chapter reveal" id="igate">
+    <h2 id="igate">閘道 iGate<a class="hdr-anchor" href="#igate" aria-label="本節永久連結" title="本節永久連結">#</a></h2>
+<p>iGate 把<b>射頻</b>收到的封包轉送 <b>APRS-IS</b>（自動加 <code>qAr</code>/<code>qAR</code> 與你的呼號標識來路）。
+入口在 <b>設定 → 裝置 → 網關（iGate）</b>。</p>
+<ol class="m-steps">
+<li><b>先滿足條件</b>：同時勾選 <b>APRS-IS</b> + 一條射頻來源（TNC 或音訊），缺哪個介面會直接告訴你。</li>
+<li>打開 <b>啟用網關</b> —— 預設只做 <b>RF → IS</b>（把聽到的送上網際網路）。</li>
+<li>按需打開 <b>雙向網關</b>：它會在射頻上<b>真實發射</b>，但只轉「發給最近在射頻上聽到過的臺站」的點對點訊息；位置/天氣等廣播不轉，避免佔滿通道。</li>
+</ol>
+<div class="callout info"><span class="co-ic">🔁</span><div><p><b>環路防護（自動，無需設定）：</b>封包帶 <code>TCPIP*</code> 或已有 q 構造的（本來就是網際網路來的）
+絕不回送；同一幀 <b>30 秒內只注入一次</b>。分節裡的計數（射頻收到 / 已轉遞 / 重複丟棄 / 環路拒收）
+就是這四道閘的即時讀數。</p></div></div>
+  </section>
+  <section class="chapter reveal" id="selftest">
+    <h2 id="selftest">鏈路自檢與排錯順序<a class="hdr-anchor" href="#selftest" aria-label="本節永久連結" title="本節永久連結">#</a></h2>
+<p>出問題時<b>按這個順序查</b>，一層一層來，別跳：</p>
+<ol class="m-steps">
+<li><b>鏈路狀態卡</b>（首頁頂部）：連線是否成立、收發計數是否在漲、伺服器回傳什麼。</li>
+<li><b>鏈路自檢</b>（裝置頁）：TNC 協定回路 + AFSK 調變解調回路，一鍵分層定位；TNC 側另有<b>初始化字串</b>與<b>發射自檢</b>（寫一幀狀態封包，<b>不含座標</b>，不會在 aprs.fi 上移動你的位置）。</li>
+<li><b>封包頁</b>：封包到底有沒有進來。能收到但不上圖 = 篩選或座標問題（見 <a href="stations.html">臺站與篩選</a>）。</li>
+<li><b>閘道計數不漲</b>：按介面提示逐條排除 —— 「射頻收到 = 0」代表封包根本沒進來，先查電臺音量/靜噪/天線。</li>
+</ol>
+<div class="callout tip"><span class="co-ic">✅</span><div><p><b>回報時最有效的證據</b>：封包頁的原始封包 + 鏈路日誌，附上它們定位最快。</p></div></div>
+  </section>
+
+    <aside class="m-related reveal" aria-label="相關章節">
+      <div class="mr-title">相關章節</div>
+      <div class="mr-links"><a href="start.html#passcode">Passcode 與背景執行</a><a href="devices.html">裝置與中繼</a><a href="troubleshooting.html#matrix">症狀 → 原因 → 動作</a></div>
+    </aside>
+    </div>
+  </div>
+
+  <nav class="doc-pager" aria-label="下一頁"><a class="pg-prev" href="interface.html">← 介面導覽</a><a class="pg-next" href="devices.html">裝置與中繼 →</a></nav>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="../../assets/logo.png" alt="APRSlocus">
+        <div><b>APRSlocus</b><span>APR Tracking &amp; Mapping</span></div>
+      </div>
+      <div class="footer-links">
+        <a href="../">首頁</a>
+        <a href="../#features">功能</a>
+        <a href="../#faq">問答</a>
+        <a href="../faq.html">幫助中心</a>
+        <a href="index.html">手冊</a>
+        <a href="https://github.com/dariondong/APRSLocus/releases" target="_blank" rel="noopener">Releases</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> BG7LZQ (Darion) · <a href="https://github.com/dariondong/APRSLocus/blob/main/LICENSE" target="_blank" rel="noopener">GPL-3.0</a> · <a href="../terms.html">使用者協定</a></span>
+      <span class="disclaimer">本軟體僅供業餘無線電愛好者學習交流使用，請遵守當地電波法規。</span>
+    </div>
+  </div>
+</footer>
+
+<a class="backtop" id="backTop" href="#manual" aria-label="回到頂部">
+  <svg class="backtop-ring" viewBox="0 0 40 40">
+    <circle class="ring-bg" cx="20" cy="20" r="17"/>
+    <circle class="ring-fg" id="ringFg" cx="20" cy="20" r="17"/>
+  </svg>
+  <svg class="backtop-arrow" viewBox="0 0 24 24"><path d="M12 5l7 7-1.4 1.4L13 8.8V20h-2V8.8l-4.6 4.6L5 12l7-7z"/></svg>
+</a>
+
+<script src="../../js/main.js?v=8"></script>
+<script>
+/* 手册页专属：小节搜索 + 侧栏 scrollspy（无 JS 时正文照常可读） */
+(function () {
+  "use strict";
+  var input = document.getElementById('manualFilter');
+  var nohit = document.getElementById('manualNohit');
+  var res = document.getElementById('manualResults');
+  var none = document.getElementById('manualNone');
+  var chapters = Array.prototype.slice.call(document.querySelectorAll('.chapter'));
+  var here = (location.pathname.split('/').pop()) || 'index.html';
+  var idx = null, loading = false;
+  function esc(s) {
+    return String(s).replace(/[&<>"]/g, function (c) {
+      return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c];
+    });
+  }
+  function loadIdx() {
+    if (idx || loading) return;
+    loading = true;
+    fetch('_index.json')
+      .then(function (r) { return r.json(); })
+      .then(function (d) { idx = d; drawOthers(); })
+      .catch(function () { idx = []; });
+  }
+  function drawOthers() {
+    if (!res || !idx) return;
+    var kw = input.value.trim().toLowerCase();
+    res.innerHTML = '';
+    if (!kw) { res.hidden = true; if (none) none.hidden = true; return; }
+    var hits = idx.filter(function (e) {
+      if (e.u.split('#')[0] === here) return false;
+      return (e.s || '').toLowerCase().indexOf(kw) !== -1 ||
+             (e.p || '').toLowerCase().indexOf(kw) !== -1 ||
+             (e.t || '').toLowerCase().indexOf(kw) !== -1;
+    }).slice(0, 8);
+    var frag = document.createDocumentFragment();
+    hits.forEach(function (e) {
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = e.u;
+      a.innerHTML = '<b>' + esc(e.s || e.p) + '</b>' +
+        (e.s ? '<span>' + esc(e.p) + '</span>' : '');
+      li.appendChild(a);
+      frag.appendChild(li);
+    });
+    res.appendChild(frag);
+    res.hidden = hits.length === 0;
+    if (none) none.hidden = hits.length !== 0;
+  }
+  if (input) {
+    input.addEventListener('focus', loadIdx);
+    input.addEventListener('input', function () {
+      var kw = input.value.trim().toLowerCase();
+      var hits = 0;
+      chapters.forEach(function (sec) {
+        var ok = !kw || (sec.textContent || '').toLowerCase().indexOf(kw) !== -1;
+        sec.hidden = !ok;
+        if (ok) hits++;
+      });
+      if (nohit) nohit.hidden = hits !== 0;
+      loadIdx();
+      drawOthers();
+    });
+    document.addEventListener('click', function (ev) {
+      if (res && !res.contains(ev.target) && ev.target !== input) res.hidden = true;
+    });
+  }
+  var tocLinks = Array.prototype.slice.call(document.querySelectorAll('.manual-nav a[href^="#"]'));
+  if ('IntersectionObserver' in window && tocLinks.length) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        tocLinks.forEach(function (a) {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id);
+        });
+      });
+    }, {rootMargin: '-30% 0px -60% 0px'});
+    chapters.forEach(function (s) { io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
