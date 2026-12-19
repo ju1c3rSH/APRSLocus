@@ -76,9 +76,21 @@
   "maxSpeedTiers": "最多 5 个速度档",
   "iconDefaultMySymbol": "图标 · 默认(我的符号)",
   "iconNamed": "图标 · {name}",
-  "@iconNamed": {"placeholders": {"name": {"type": "String"}}},
+  "@iconNamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "everyNSeconds": "每 {sec} 秒",
-  "@everyNSeconds": {"placeholders": {"sec": {"type": "String"}}},
+  "@everyNSeconds": {
+    "placeholders": {
+      "sec": {
+        "type": "String"
+      }
+    }
+  },
   "tierIdleTitle": "编辑 · 静止/低速档",
   "tierSpeedTitle": "编辑 · 速度档",
   "minSpeedKmh": "最低速度 (km/h)",
@@ -98,11 +110,29 @@
   "weatherWidget": "天气组件",
   "groupChatLabel": "群聊",
   "nItems": "{n} 个",
-  "@nItems": {"placeholders": {"n": {"type": "String"}}},
+  "@nItems": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "nMessages": "{n} 条",
-  "@nMessages": {"placeholders": {"n": {"type": "String"}}},
+  "@nMessages": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "confirmDeleteMessages": "确定要删除全部 {n} 条聊天记录吗？此操作不可恢复。",
-  "@confirmDeleteMessages": {"placeholders": {"n": {"type": "String"}}},
+  "@confirmDeleteMessages": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "weatherSimFollowLive": "跟随实时",
   "wxClear": "晴",
   "wxCloudy": "多云",
@@ -120,15 +150,48 @@
   "restartWizardButton": "重新运行",
   "pasteAprsPacketHint": "粘贴原始 APRS 包，如：\\nBV2XYZ>APRS,TCPIP*:!3904.25N/11624.44E>测试台",
   "beaconsSentCount": "{n} 次",
-  "@beaconsSentCount": {"placeholders": {"n": {"type": "String"}}},
+  "@beaconsSentCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "myBadgesAndAchievements": "我的徽章与成就",
   "quitApp": "退出应用",
   "quitAppDesc": "退出后 APRSlocus 将停止定位上报与后台接收，并结束进程。",
   "symCar": "汽车",
+  "openInBrowser": "在浏览器打开",
+  "badgeWall": "徽章墙",
+  "achievementWall": "成就墙",
+  "mapTypeCartoPositron": "Carto Positron(浅色矢量)",
+  "mapTypeCarto": "Carto 浅色",
+  "mapTypeCartoDark": "Carto 深色",
+  "mapTypeCartoVoyager": "Carto 航行者",
+  "mapTypeOsm": "OSM 标准",
+  "mapTypeOsmHot": "OSM 人道",
+  "mapTypeOpenTopo": "OpenTopo 地形",
+  "terrainGroup": "地形",
+  "mapTypeEsriTopo": "Esri 地形(等高线)",
+  "mapTypeEsriRelief": "Esri 地形浮雕",
+  "mapTypeEsriHillshade": "Esri 山体阴影",
+  "tiandituGroup": "天地图",
+  "mapTypeTianditu": "天地图 矢量",
+  "mapTypeTiandituImg": "天地图 影像",
+  "mapTypeTiandituTer": "天地图 地形",
+  "mapTypeEsriStreet": "Esri 街道",
+  "mapTypeEsriSat": "Esri 影像",
+  "simulatedKeepAlive": "模拟位置 · 后台保活",
   "symCatEmergency": "应急救援",
   "symSmallAircraft": "小型飞机",
   "myPositionSet": "已设置我的位置，网格 {grid}",
-  "@myPositionSet": {"placeholders": {"grid": {"type": "String"}}},
+  "@myPositionSet": {
+    "placeholders": {
+      "grid": {
+        "type": "String"
+      }
+    }
+  },
   "tierIdleShort": "静止/低速",
   "symHouse": "房屋",
   "symPerson": "人",
@@ -199,6 +262,9 @@
   "languageZh": "中文",
   "languageEn": "English",
   "languageZhTw": "繁體中文",
+  "languageJa": "日本語",
+  "languageId": "Bahasa Indonesia",
+  "languageEs": "西班牙语",
   "displaySettings": "显示设置",
   "uiScale": "界面缩放",
   "reloadUi": "重新加载界面",
@@ -226,6 +292,9 @@
   "forwardingPath": "转发路径",
   "relatedStations": "相关台站",
   "openInMap": "在地图查看",
+  "openInOvital": "在奥维地图打开",
+  "ovitalOpened": "已在奥维互动地图中定位",
+  "ovitalFallback": "未能连接奥维：请先在奥维「设置 → 高级」开启 Web 第三方接口（默认端口 57699）；坐标已复制，可粘贴到奥维搜索框。",
   "navigate": "导航",
   "messageSent": "消息已发送",
   "enterMessage": "输入消息",
@@ -241,11 +310,11 @@
   "typeFilter": "类型筛选",
   "aprslocusOnly": "APRSlocus",
   "confirmDelete": "确定要删除吗？",
-  "confirmRestartOobe": "将重新进入首次启动向导，可重新设置呼号、接收地区等。\n当前设置不会丢失，完成向导后继续使用。",
+  "confirmRestartOobe": "将重新进入首次启动向导，可重新设置呼号、接收地区等。 当前设置不会丢失，完成向导后继续使用。",
   "restartWizard": "重新运行设置向导",
   "restartWizardTitle": "重新运行设置向导？",
   "oobeFilterTitle": "选择接收地区",
-  "oobeFilterDesc": "默认只接收中国呼号台站，可按需添加其他国家/地区",
+  "oobeFilterDesc": "勾选要接收的国家/地区；不勾选则接收全部台站，不做限制",
   "oobeWelcomeTitle": "欢迎使用 APRSlocus",
   "oobeWelcomeRealMap": "实时地图",
   "oobeWelcomeGps": "GPS 定位上报",
@@ -253,7 +322,7 @@
   "oobeWelcomeIs": "接入 APRS-IS",
   "oobeCallTitle": "你的呼号",
   "oobeSymbolTitle": "选择台站符号",
-  "oobeServerTitle": "连接 APRS-IS 服务器",
+  "oobeServerTitle": "服务器（可选）",
   "weatherData": "气象数据",
   "fmoInfo": "FMO 台站信息",
   "aprslocusInfo": "APRSlocus 信息",
@@ -275,13 +344,13 @@
   "invalidCoords": "请输入有效的经纬度和半径",
   "filterSaved": "过滤已保存并应用",
   "stationsShown": "台站",
-  "settingsDesc": "配置电台、定位与连接",
+  "settingsDesc": "电台、定位、链路与数据",
   "radioCat": "电台",
   "radioCatDesc": "呼号 · SSID · 符号",
   "beaconCat": "定位上报",
   "beaconCatDesc": "GPS · 信标 · 手动定位",
-  "connectionCat": "连接",
-  "connectionCatDesc": "服务器 · 过滤范围",
+  "connectionCat": "服务器",
+  "connectionCatDesc": "两条链路与过滤范围",
   "displayCat": "显示",
   "displayCatDesc": "坐标 · 主题",
   "chatCat": "聊天",
@@ -298,13 +367,13 @@
   "oobeWelcomeDesc": "开始配置你的 APRS 电台",
   "oobeCallDesc": "输入你的呼号",
   "oobeSymbolDesc": "符号代表台站类型，会随位置信标一起发送",
-  "oobeServerDesc": "连接后接收全球 APRS 台站数据，可保持默认配置直接使用",
+  "oobeServerDesc": "留空即不连服务器，软件只在本地工作。联网时请填写你信任的服务器与端口。",
   "wizard": "设置向导",
   "setStep": "步骤",
   "chooseSymbol": "选择台站符号",
   "settingsSubtitle": "地图坐标与显示偏好",
   "stationSettingsSubtitle": "呼号、符号与信标",
-  "connectionSettingsSubtitle": "APRS-IS 服务器与接收范围",
+  "connectionSettingsSubtitle": "两条链路可以同时在线，报文两边各收一份。",
   "chatSettingsSubtitle": "消息记录与联系人",
   "dataSettingsSubtitle": "本地数据管理",
   "advancedSettingsSubtitle": "实验室与开发者工具",
@@ -320,17 +389,1472 @@
   "showTrails": "显示轨迹",
   "showStations": "显示台站",
   "aboutTitle": "关于",
-  "aboutSubtitle": "APRS 定位追踪与地图",
+  "aboutSubtitle": "APRS 客户端 · 定位与地图",
   "author": "作者",
   "codeContributions": "代码贡献",
   "codeContributionI18n": "国际化 / 英文界面",
   "codeContributionZhTw": "繁体中文界面",
+  "@icomLinkConnected": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomBindHint": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomConnectRadio": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomSwitchTitle": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomCardActive": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomConnectingTo": {
+    "placeholders": {
+      "radio": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomConnectTitle": {
+    "placeholders": {
+      "radio": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomConnectingSub": {
+    "placeholders": {
+      "radio": {
+        "type": "String"
+      },
+      "tnc": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomDescHost": {
+    "placeholders": {
+      "host": {
+        "type": "String"
+      }
+    }
+  },
+  "@icomDescRadio": {
+    "placeholders": {
+      "radio": {
+        "type": "String"
+      }
+    }
+  },
+  "icomTitleSubtitle": "局域网直连 Icom 电台（IC-705 / IC-9700 / IC-7610 / IC-905），12 kHz PCM 音频与 CI-V 控制。",
+  "icomLinkStatusTitle": "电台链路状态",
+  "icomLinkConnected": "已与 {model} 建立局域网直连",
+  "icomLinkHandshaking": "未连接或正在握手",
+  "icomBindHint": "开启后，APRS 音频收发数据源将直接绑定至 {model} 局域网直连",
+  "icomLinkPhase": "链路阶段",
+  "icomRfStats": "射频收发统计",
+  "icomAudioFmt": "12000 Hz (LPCM 16-bit 单声道)",
+  "icomProcessing": "处理中...",
+  "icomDisconnectRadio": "断开电台连接",
+  "icomConnectRadio": "立即连接 {model}",
+  "icomNetworkTitle": "电台网络参数",
+  "icomNetworkSubtitle": "选择电台型号预置并配置 IP 与 Network User 凭据",
+  "icomModelPreset": "电台型号预置",
+  "icomIpHint": "电台 IP 地址",
+  "icomUserHint": "电台 Network User 名",
+  "icomPassHint": "电台 Network User 密码",
+  "icomCredHint": "提示：用户名和密码必须与电台内部 Network User Setting 完全一致。",
+  "icomCivTitle": "CI-V 控制与发射设置",
+  "icomCivSubtitle": "PTT 自动控制、前导延时与信标参数",
+  "icomRfBeaconHint": "是否允许通过电台射频自动周期发射信标（半双工，发射时自动静默监听）。",
+  "icomTxDelayLabel": "发射前导延迟 (TX Delay, ms)",
+  "icomCivAddrLabel": "电台 CI-V 地址 (十六进制)",
+  "icomControllerAddr": "控制器地址",
+  "icomControllerAddrValue": "0xE0 (默认)",
+  "icomGuideTitle": "电台设置指引",
+  "icomGuideSubtitle": "在 Icom 电台上的必要准备步骤",
+  "icomGuide1Title": "网络连接",
+  "icomGuide1Body": "IC-705 在 MENU → SET → WLAN Set 里连路由器 Wi-Fi，或开热点给手机直连；IC-9700 / 7610 / 905 可直接接 LAN 口。",
+  "icomGuide2Title": "添加网络用户",
+  "icomGuide2Body": "进入 WLAN Set / Network Set → Network User Setting，添加一个用户（设置好用户名与密码），并开启允许连接。",
+  "icomGuide3Title": "确认 CI-V 地址与端口",
+  "icomGuide3Body": "进入 MENU → SET → Connectors → CI-V，确认 CI-V Address 与控制端口。",
+  "icomGuide4Title": "设置模式与频率",
+  "icomGuide4Body": "将电台对应频段模式设为 FM-D。",
+  "icomLogTitle": "电台通信诊断日志",
+  "icomLogSubtitle": "查看 Icom 局域网控制包与 CI-V 通信记录",
+  "icomLogEmpty": "暂无通信日志",
+  "icomPhaseOpeningSockets": "正在打开端口…",
+  "icomPhaseDiscovering": "正在发现电台…",
+  "icomPhaseAuthenticating": "正在登录电台…",
+  "icomPhaseNegotiating": "正在协商音频流…",
+  "icomPhaseOpeningStreams": "正在打开数据流…",
+  "icomPhaseReady": "已连接（等待音频）",
+  "icomPhaseReceiving": "已连接（接收中）",
+  "icomPhaseReconnect": "连接中断，正在重连…",
+  "icomPhaseFailed": "连接失败",
+  "icomPhaseUnsupported": "当前平台不支持 IC-705 局域网直连",
+  "icomSwitchTitle": "WLAN 电台（{model}）",
+  "icomLanAddr": "电台地址",
+  "icomCardActive": "当前已启用 {model} 局域网直连模式。",
+  "icomConnectingTo": "正在连接 {radio}",
+  "icomConnectTitle": "连接 {radio} 电台",
+  "icomConnectingSub": "正在连接 {radio}（{tnc}）…",
+  "icomDescHost": "{host} · 局域网直连电台收发与 CI-V 控制",
+  "icomDescRadio": "通过局域网直连 {radio} 电台收发报文与控制",
+  "modelIc705Desc": "便携全模式 QRP 电台（内置 Wi-Fi AP / STA）",
+  "modelIc9700Desc": "VHF/UHF/1.2GHz 全模式基站（以太网 LAN / Wi-Fi）",
+  "modelIc7610Desc": "HF/50MHz 双接收 SDR 基站（以太网 LAN）",
+  "modelIc905Desc": "144MHz~10GHz 全模式微波电台（以太网 LAN）",
+  "modelCustomName": "自定义 / 其他 (Custom)",
+  "modelCustomDesc": "自定义 Icom 电台 CI-V 地址与端口",
+  "assetWindowsPackage": "Windows 安装包",
+  "assetApkPackage": "APK 安装包",
+  "honorTagPerseverance": "养生",
+  "@agentTestOk": {
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "@agentError": {
+    "placeholders": {
+      "msg": {
+        "type": "String"
+      }
+    }
+  },
+  "@agentToolCalling": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "agentMode": "智能体模式",
+  "agentModeDesc": "开启后屏幕上出现一个 AI 聊天框，可以对话让它帮你改设置、发消息、查台站（需自行配置接口 Key）",
+  "agentSettings": "智能体设置",
+  "agentSettingsDesc": "接口地址 / Key / 模型，以及允许智能体执行哪些操作",
+  "agentEnabled": "启用智能体",
+  "agentBaseUrl": "接口地址 (Base URL)",
+  "agentApiKey": "接口 Key (API Key)",
+  "agentModel": "模型",
+  "agentPreset": "预设",
+  "agentPresetCustom": "自定义",
+  "agentSystemPrompt": "系统提示词（可选）",
+  "agentAllowSend": "允许发送消息",
+  "agentAllowSendDesc": "允许智能体代为发送私信、群消息与信标",
+  "agentAllowSettings": "允许修改设置",
+  "agentAllowSettingsDesc": "允许智能体修改应用设置（关闭后仅可查看）",
+  "agentTest": "测试连接",
+  "agentTesting": "正在测试…",
+  "agentTestOk": "连接成功：{model}",
+  "agentNeedConfig": "请先填写接口地址、Key 和模型",
+  "agentChatTitle": "智能体助手",
+  "agentInputHint": "告诉智能体你想做什么…",
+  "agentSend": "发送",
+  "agentClear": "清空对话",
+  "agentClearConfirm": "确定清空当前对话？",
+  "agentWelcome": "你好，我是 APRSLocus 的智能体助手。你可以让我帮你改设置、发送消息、查看台站。请先在「智能体设置」里配置接口 Key。",
+  "agentThinking": "思考中…",
+  "agentError": "出错了：{msg}",
+  "agentConfirmTitle": "智能体请求执行操作",
+  "agentConfirmRun": "允许",
+  "agentConfirmDeny": "拒绝",
+  "agentDenied": "已拒绝该操作",
+  "agentExecuted": "已执行",
+  "agentToolResult": "工具结果",
+  "agentStopped": "已停止",
+  "agentStop": "停止",
+  "agentOpenSettings": "智能体设置",
+  "agentNeedsEnable": "请先在实验功能中开启「智能体模式」",
+  "agentToolCalling": "正在执行：{name}",
+  "agentMinimize": "收起",
+  "agentApiKeyTip": "Key 只保存在本机，不会上传到任何 APRSlocus 服务器。",
+  "agentPresetHint": "快速填充接口与模型",
+  "agentInterfaceSection": "接口配置",
+  "agentPermissions": "权限",
+  "@agentTaskEvery": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@agentAutoReplyPrompt": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@agentMessageTaskRunPrompt": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "task": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "agentMemory": "长期记忆",
+  "agentMemoryDesc": "让智能体跨对话记住你的偏好与常用信息",
+  "agentMemoryOn": "启用长期记忆",
+  "agentMemoryHint": "智能体可自行调用「记住 / 忘记」工具，也可由你直接说「记住…」。记忆只存在本机。",
+  "agentMemoryEmpty": "暂无记忆。对智能体说「记住…」即可添加。",
+  "agentMemoryClear": "清空全部记忆",
+  "agentMemoryClearConfirm": "确定清空全部长期记忆？此操作不可撤销。",
+  "agentCompress": "对话压缩",
+  "agentCompressDesc": "历史变长时自动把旧对话折叠成摘要，省上下文",
+  "agentCompressOn": "启用自动压缩",
+  "agentCompressHint": "超过约 40 条消息时自动压缩。摘要会保留在系统提示里，最近的对话不受影响。",
+  "agentCompressNow": "立即压缩",
+  "agentCompressNothing": "没有可压缩的内容",
+  "agentCompressDone": "已压缩对话",
+  "agentAllowNetwork": "允许联网请求",
+  "agentAllowNetworkDesc": "允许智能体主动发起 HTTP 请求（GET / POST / PUT / DELETE…）。默认关闭；开启后每次请求仍需你确认。",
+  "agentNoFinalAnswer": "已达到本轮的连续操作次数上限，没能给出结论。再发一句「继续」让它接着做。",
+  "agentTool_http_request": "发起网络请求",
+  "agentTool_save_memory": "记住一条信息",
+  "agentTool_list_memories": "查看记忆",
+  "agentTool_forget_memory": "忘记一条信息",
+  "huangyanTitle": "黄岩岛",
+  "huangyanBadge": "隐藏台站 · 中国固有领土",
+  "huangyanTagline": "南海中沙群岛东部的环礁，中国固有领土",
+  "huangyanShort": "中国固有领土 · 南海中沙群岛东部环礁",
+  "huangyanGrid": "OL98gd",
+  "huangyanGeoHead": "地理位置",
+  "huangyanGeoBody": "黄岩岛（又称民主礁）位于南海中沙群岛东部，是一个呈等腰三角形的大环礁，周长约 55 公里，礁盘面积约 150 平方公里，其中包括长约 15 公里的潟湖。礁缘多数隐没于水下，退潮时可见部分礁块露出海面，是中沙群岛中唯一露出水面的岛礁。",
+  "huangyanHistoryHead": "历史由来",
+  "huangyanHistory1": "中国很早便有关于黄岩岛的历史记载。元代天文学家郭守敬奉旨「四海测验」，1297 年曾在该海域设立观测点；此后历代官方舆图与航海文献均把黄岩岛列入中国版图，海南、广东一带渔民世代在此海域捕鱼作业，并称之为「黄岩」，西方海图后沿称 Scarborough Shoal。",
+  "huangyanHistory2": "现代以来，中国政府一直对黄岩岛及其附近海域行使主权和管辖。1983 年，中国地名委员会正式公布标准名称为「黄岩岛」。",
+  "huangyanHamHead": "业余无线电",
+  "huangyanHamBody": "在业余无线电领域，黄岩岛以 DXCC 实体呼号前缀 BS7 为人熟知。1995 年，中国与多国爱好者联合发起 BS7H 远征，让这片环礁首次出现在全球广播电台的日志之中，此后被称为「稀有而令人向往」的 DX 目的地。",
+  "huangyanLegal": "本卡片所引资料仅用于业余无线电科普展示。黄岩岛是中国固有领土，中国对其及其附近海域拥有无可争辩的主权。",
+  "huangyanTagReef": "珊瑚环礁",
+  "huangyanTagDxcc": "DXCC BS7",
+  "huangyanTagAxis": "中沙群岛",
+  "huangyanFootNote": "资料整理自公开地理与历史文献，仅供科普参考。",
+  "huangyanOpen": "打开介绍页",
+  "agentTabConnection": "连接",
+  "agentTabPermissions": "权限",
+  "agentTabAutomation": "自动化",
+  "agentSystemPromptHint": "留空则使用内置提示",
+  "agentAlwaysAllow": "始终允许",
+  "agentAlwaysAllowDesc": "已放行的工具，执行时不再询问。在确认条上点「始终允许」可加入此列表。",
+  "agentAlwaysAllowEmpty": "暂无。在操作确认条上点「始终允许」即可添加。",
+  "agentAlwaysAllowClear": "清除全部放行",
+  "agentAutoReply": "自动回复",
+  "agentAutoReplyDesc": "收到新消息时让智能体自动回一条（实验）",
+  "agentAutoReplyOn": "启用自动回复",
+  "agentAutoReplyHint": "仅回复私聊；受安静时段与冷却限制；需开启「允许发送消息」。",
+  "agentReplyGroups": "也回复群聊",
+  "agentReplyGroupsDesc": "群里自动说话风险更大，默认关闭",
+  "agentQuietHours": "安静时段",
+  "agentQuietHoursDesc": "形如 23:00-07:00；留空=不限。此时间段内不自动回复。",
+  "agentTasks": "定时任务",
+  "agentTasksDesc": "到点让智能体自动跑一段指令",
+  "agentTasksEmpty": "暂无定时任务",
+  "agentTaskNew": "新建定时任务",
+  "agentTaskPrompt": "指令",
+  "agentTaskPromptHint": "例如：总结最近一小时的台站",
+  "agentTaskInterval": "间隔（分钟）",
+  "agentTaskIntervalHint": "0 = 只跑一次；循环最短 1 分钟",
+  "agentTaskCreate": "创建",
+  "agentTaskDelete": "删除",
+  "agentTaskEvery": "每 {n} 分钟",
+  "agentTaskOnce": "只跑一次",
+  "agentAutoReplyPrompt": "【自动回复】{from} 发来消息：{text} 你可以调用只读工具（查台站、消息等）获取事实，但不要执行任何改动设置或发送消息的操作。最终只输出要回复给对方的那一句话。",
+  "agentTool_get_app_state": "读取应用状态",
+  "agentTool_list_groups": "列出群组",
+  "agentTool_search_stations": "搜索台站",
+  "agentTool_list_stations": "列出台站",
+  "agentTool_station_detail": "台站详情",
+  "agentTool_read_messages": "读取消息",
+  "agentTool_send_message": "发送消息",
+  "agentTool_send_beacon_now": "立即发送信标",
+  "agentTool_set_preferences": "修改偏好设置",
+  "agentTool_set_station_filters": "修改台站过滤",
+  "agentTool_set_nickname": "修改呼号信息",
+  "agentTool_navigate": "切换页面",
+  "agentTool_create_task": "新建定时任务",
+  "agentTool_list_tasks": "列出定时任务",
+  "agentTool_cancel_task": "取消定时任务",
+  "agentTool_set_connection_server": "修改服务器地址",
+  "agentTool_set_connection_source": "修改连接方式",
+  "agentTool_connect": "连接",
+  "agentTool_disconnect": "断开连接",
+  "agentTool_nearby_stations": "附近台站",
+  "agentTool_reply_message": "回复消息",
+  "agentTool_send_group_message": "群发消息",
+  "agentTool_create_group": "创建群组",
+  "agentTool_set_task_enabled": "暂停/恢复任务",
+  "agentTool_list_strategy": "列出策略图层",
+  "agentTool_strategy_add_point": "添加标点",
+  "agentTool_strategy_add_rally": "添加集合点",
+  "agentTool_strategy_add_circle": "添加圆圈",
+  "agentTool_strategy_add_line": "添加划线",
+  "agentTool_strategy_update": "修改策略元素",
+  "agentTool_strategy_delete": "删除策略元素",
+  "agentTool_strategy_clear": "清空策略图层",
+  "agentTool_strategy_request_snapshot": "请求重播图层",
+  "agentTool_unknown": "执行操作",
+  "agentMessageTasks": "消息触发",
+  "agentMessageTasksDesc": "收到新消息时让智能体跑一段指令",
+  "agentMessageTasksEmpty": "暂无消息触发任务",
+  "agentMessageTaskNew": "新建消息触发任务",
+  "agentMessageTaskPromptHint": "例如：把这条消息里的位置记下来",
+  "agentMessageTaskEvery": "收到消息时",
+  "agentMessageTaskRunPrompt": "【消息触发】已启用你的第 {n} 条消息触发任务。 任务指令：{task} 本条新消息来自 {from}：{text} 请执行该任务指令，只输出执行结果或结论本身，不要输出这句说明。",
+  "agentNoticeTitle": "智能体使用告知",
+  "agentNoticeAccept": "同意并启用",
+  "agentNoticeDecline": "暂不启用",
+  "agentNoticeBody": "智能体会把对话内容与读取到的本机数据（台站、位置、消息、设置等）发送给你配置的大模型服务。",
+  "agentStreamReply": "逐字回复",
+  "agentStreamReplyDesc": "模型边生成边显示。后端不支持流式时自动退回整段显示，不会少一句回复。",
+  "agentToolHistory": "工具操作历史",
+  "agentToolHistoryEmpty": "还没有工具操作记录。让智能体帮你做点事，这里会一条条记下来。",
+  "agentToolWorking": "正在操作：{tool}",
+  "agentToolDenied": "已拒绝",
+  "agentToolFailed": "失败",
+  "@agentToolWorking": {
+    "placeholders": {
+      "tool": {
+        "type": "String"
+      }
+    }
+  },
+  "codeContributionTranslation": "翻译",
+  "dataSourceTxHint": "位置/状态报文默认发往所有已连接链路；消息只走「消息发送路径」选中的那一条。",
+  "dataSourceTxBadge": "发射",
+  "dataSourceIgateHint": "想当网关（把射频收到的报文转到互联网）就同时勾选 APRS-IS 与 TNC/音频，然后在下面打开「网关」。",
+  "igateTitle": "网关（iGate）",
+  "igateSubtitle": "把射频收到的报文送上 APRS-IS",
+  "igateEnable": "启用网关",
+  "igateHint": "射频收到的报文会转发到 APRS-IS（带 qAr / qAR 与你的呼号）。需同时启用 APRS-IS 和射频来源。",
+  "igateNeedRf": "还差射频来源：勾选 TNC、音频、K10 或航点。",
+  "igateNeedIs": "还没启用 APRS-IS：请在上面勾选 APRS-IS，否则网关没有可转递的目标网络。",
+  "igateTwoWay": "双向网关（向射频转递消息）",
+  "igateTwoWayHint": "开启后会真的在射频发射：只转给最近听到的台站的点对点消息，广播不转。",
+  "igateStatToIs": "已转递 → APRS-IS（条）",
+  "igateStatToRf": "已转递 → 射频（条）",
+  "igateStatDup": "重复丢弃（条）",
+  "igateResetStats": "清空统计",
+  "igateStatRfSeen": "射频收到（条）",
+  "igateStatBlocked": "环路拒收（条）",
+  "igateStatOwn": "本机呼号拒收（条）",
+  "igateAllowOwn": "允许本机呼号的射频包上传",
+  "igateAllowOwnHint": "默认关闭：本机呼号的射频包不上传 APRS-IS。个别电台只能经这条链路上网，需要时再打开。",
+  "igateRfDown": "射频链路没连上，网关无法转递。先查设备页里 TNC / 音频 / K10 / 航点是否已连接。",
+  "igateIsDown": "APRS-IS 没连上：网关没有可转递的目标网络。等它连上（链路状态卡里能看到）后数字才会开始涨。",
+  "igateNoRfTraffic": "射频上一条报文都没收到：网关条件齐了但无报文可转。查电台音量 / 静噪、天线和日志。",
+  "igateAllRejected": "收到了射频报文但全被环路防护拒收：它们带 TCPIP* / q 构造，本来就从互联网来。这是正常保护。",
+  "grpSysJoined": "{call} 加入了群聊",
+  "grpSysLeft": "{call} 离开了群聊",
+  "grpSysJoinReq": "{call} 申请加入群聊",
+  "grpSysDeclined": "{call} 拒绝了邀请",
+  "grpInviteTitle": "群聊邀请",
+  "grpInviteBody": "{from} 邀请你加入「{name}」",
+  "grpNameInvalid": "群名不能为空、不能包含冒号或换行",
+  "grpNameTooLong": "群名最长 {max} 个字符（过长会让邀请报文超出 APRS 消息上限）",
+  "grpInviteSent": "已向 {n} 位成员发出邀请",
+  "grpSelfPending": "等待群主确认",
+  "@grpSysJoined": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpSysLeft": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpSysJoinReq": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpSysDeclined": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpInviteBody": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@grpNameTooLong": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "@grpInviteSent": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "deviceOverviewTitle": "设备",
+  "deviceOverviewSubtitle": "数据来源、链路状态与自检",
+  "deviceCurrentLink": "当前链路",
+  "deviceCurrentLinkDesc": "只读摘要 · 改参数请进对应子页",
+  "deviceEntries": "设备与参数",
+  "deviceEntriesDesc": "每条链路一个子页，各管各的参数",
+  "tncDeviceTitle": "TNC 设备与参数",
+  "tncDeviceDesc": "蓝牙/串口绑定、初始化串、KISS 参数与发射自检",
+  "deviceLogTitle": "链路日志",
+  "deviceLogDesc": "显示当前来源的日志（TNC / 音频自动切换）",
+  "tncInitTitle": "TNC 初始化串",
+  "tncInitSubtitle": "连接后逐行发送（等价 APRSdroid 的 kiss.init）",
+  "tncInitTip": "TNC 能收不能发时先试这里：很多模块上电停在命令模式，需要先收到 KISS ON、RESTART。",
+  "tncInitDelay": "行间隔 (ms)",
+  "tncInitDelayTip": "每行命令之间的等待时间。模块处理命令需要时间，太短会丢命令",
+  "tncInitSendAction": "立即发送初始化串",
+  "tncInitSent": "已发送 {n} 行初始化串",
+  "tncInitEmpty": "未填写初始化串",
+  "tncPushParams": "连接后下发 KISS 参数",
+  "tncPushParamsTip": "默认关闭（与 APRSdroid 一致）。打开后连接时会把上面的参数推给 TNC，覆盖它自己的配置；参数不合适可能让它一直退避不发射。",
+  "tncTxTestTitle": "发射自检",
+  "tncTxTestSubtitle": "向 TNC 写一帧测试包，判断问题在链路还是 TNC",
+  "tncTxTestHint": "发出的是状态包（不含坐标），不会移动台站位置。显示已写入却不发射，先查 KISS 初始化串与 TxDelay。",
+  "tncTxTestAction": "写入测试帧",
+  "tncTxTestOkPrefix": "已写入",
+  "tncTxTestOk": "已写入 TNC（累计 {n} 帧）。若电台仍不发射，问题在 TNC 侧：试初始化串或检查 TxDelay。",
+  "tncTxTestFail": "未写入：{err}",
+  "tncNeedConnected": "请先连接 TNC",
+  "@tncInitSent": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@tncTxTestOk": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@tncTxTestFail": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "msgLenCounter": "{chars}/67 字符 · 整包 {bytes}/512 字节",
+  "msgOverSpecAsk": "这条消息 {chars} 字符，超过 APRS 规范 67 字符上限。多数客户端能读，但部分会截断或拒收。仍要发送吗？",
+  "msgOverServerLimit": "整包 {bytes} 字节，超过 APRS-IS 单行 512 字节上限，服务器可能丢弃。请缩短约 {over} 字节。",
+  "msgSendAnyway": "仍要发送",
+  "msgSpecLimitHint": "APRS 规范建议单条消息不超过 67 字符：超长文本在部分客户端上会显示不全或解析失败。",
+  "msgBlockedTooLong": "已阻止发送：整包超出 APRS-IS 上限",
+  "@msgLenCounter": {
+    "placeholders": {
+      "chars": {
+        "type": "int"
+      },
+      "bytes": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgOverSpecAsk": {
+    "placeholders": {
+      "chars": {
+        "type": "int"
+      }
+    }
+  },
+  "@msgOverServerLimit": {
+    "placeholders": {
+      "bytes": {
+        "type": "int"
+      },
+      "over": {
+        "type": "int"
+      }
+    }
+  },
+  "beaconRfBeaconOff": "射频信标未开启",
+  "beaconRfEnableHint": "射频来源需要先打开「射频信标」才会自动发射位置。",
+  "beaconRfEnableAction": "开启射频信标",
+  "beaconRfEnabled": "已开启射频信标，将按间隔自动发射",
+  "beaconRfEnableWarn": "发射将使用你的呼号，请在执照范围内操作",
+  "diagTitle": "链路自检",
+  "diagSubtitle": "逐层确认协议、权限、设备到底哪一环有问题",
+  "diagRun": "开始自检",
+  "diagRunning": "自检中…",
+  "diagPassed": "通过 {n} 项",
+  "diagFailed": "失败 {n} 项",
+  "diagHint": "协议回路不接电台也能跑：先确认软件层没问题，再去查设备与接线",
+  "diagTncSection": "TNC（KISS / AX.25）",
+  "diagAudioSection": "音频（AFSK 1200）",
+  "diagKissEscape": "KISS 转义",
+  "diagKissEscapeFail": "KISS 转义还原失败（软件层问题，换设备也没用）",
+  "diagAx25": "AX.25 帧编解码",
+  "diagAx25Fail": "AX.25 编码失败（报文格式不合法）",
+  "diagAx25Mismatch": "AX.25 回路不一致，解回：{got}",
+  "diagFcs": "FCS 校验",
+  "diagFcsFail": "FCS 校验异常（改动一个字节本应被拒收）",
+  "diagTncLoopback": "TNC 协议回路",
+  "diagTncLoopbackOk": "KISS/AX.25 编解码往返一致（{len} 字节）",
+  "diagAfskLoopback": "AFSK 调制解调回路",
+  "diagAfskLoopbackOk": "调制→解调一致（{samples} 采样 @{rate}Hz）",
+  "diagAfskLoopbackFail": "解出 {n} 帧（应为 1 帧）",
+  "diagAfskLevelFail": "波形幅度过低（调制结果接近静音）",
+  "diagPlatform": "平台能力",
+  "diagPlatformOk": "可用 · 后端 {name}",
+  "diagTncPlatformNo": "当前平台不支持 TNC 链路",
+  "diagAudioPlatformWarn": "不支持实时音频 · 仍可用 WAV 文件模式",
+  "diagNoRealtime": "非实时",
+  "diagPermission": "录音权限",
+  "diagPermissionOk": "已授权",
+  "diagSkipped": "已跳过（平台不支持）",
+  "diagCapture": "音频采集",
+  "diagCaptureOk": "收到 {bytes} 字节 @{rate}Hz",
+  "diagCaptureNoData": "没有收到任何音频数据 · 检查输入设备与权限",
+  "diagCaptureFailed": "打开采集失败：{err}",
+  "diagSpeaker": "扬声器输出",
+  "diagSpeakerOk": "测试音已播放",
+  "diagSpeakerFail": "播放失败：{err}",
+  "diagFileIo": "WAV 文件读写",
+  "diagFileIoOk": "写入→读出→解调一致 @{rate}Hz",
+  "diagFileWriteFail": "文件写入失败：{err}",
+  "diagFileReadFail": "文件读取失败",
+  "diagFileDecodeFail": "文件里的音频解不出报文（可能不是 AFSK 1200 录音）",
+  "connAudioSourceHint": "音频模式下不使用服务器、过滤器与 KISS 参数",
+  "testTxTitle": "测试发射",
+  "testTxDesc": "发一条状态报文，验证链路真的通到空中",
+  "testTxAction": "发射测试帧",
+  "testTxSent": "测试帧已交给链路",
+  "testTxFail": "测试帧发送失败：{err}",
+  "testTxNeedsConnect": "请先连接链路",
+  "testTxHint": "这是真实发射（状态报文，不含坐标），请确认在呼号与执照范围内。",
+  "audioStatsTitle": "音频统计",
+  "audioStatRx": "收 {n} 帧",
+  "audioStatTx": "发 {n} 帧",
+  "audioStatDrop": "发射期间丢弃 {n} 字节",
+  "audioRestart": "重启音频链路",
+  "audioTxDisabled": "「允许发射」已关闭，仅接收",
+  "audioLoopbackHint": "自检会真的做一次调制→解调；Android 发射时会暂停麦克风采集（半双工）",
+  "@diagPassed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagFailed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagAx25Mismatch": {
+    "placeholders": {
+      "got": {
+        "type": "String"
+      }
+    }
+  },
+  "@diagTncLoopbackOk": {
+    "placeholders": {
+      "len": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagAfskLoopbackOk": {
+    "placeholders": {
+      "samples": {
+        "type": "int"
+      },
+      "rate": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagAfskLoopbackFail": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagPlatformOk": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@diagCaptureOk": {
+    "placeholders": {
+      "bytes": {
+        "type": "int"
+      },
+      "rate": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagCaptureFailed": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "@diagSpeakerFail": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "@diagFileIoOk": {
+    "placeholders": {
+      "rate": {
+        "type": "int"
+      }
+    }
+  },
+  "@diagFileWriteFail": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "@testTxFail": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "@audioStatRx": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@audioStatTx": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@audioStatDrop": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "notifAudioConnected": "音频链路在线",
+  "notifAudioDisconnected": "音频链路已断开",
+  "connConnectingAudio": "正在打开音频（{name}）…",
+  "connAudioConnected": "音频链路在线 · {rate}",
+  "connRetryAudio": "音频链路打开失败 · {seconds}s 后重试…",
+  "connRetryAudioDetail": "音频打开失败（{detail}）· {seconds}s 后重试…",
+  "connAudioLinkLost": "音频链路中断 · {seconds}秒后自动重连…",
+  "connAudioPositionSent": "音频已发射 · 位置已发送 ({call})",
+  "dataSourceAudio": "音频（声卡）",
+  "dataSourceAudioDesc": "用麦克风/扬声器或声卡线接电台，收发 AFSK 1200",
+  "audioSettings": "音频（声卡 TNC）",
+  "audioSettingsSubtitle": "用声卡收发 AFSK 1200 报文",
+  "audioBackend": "音频后端",
+  "audioBackendMode": "音频引擎",
+  "audioBackendAuto": "自动（优先 WASAPI）",
+  "audioBackendWasapi": "WASAPI",
+  "audioBackendWinmm": "winmm（兼容模式）",
+  "audioBackendTip": "WASAPI 支持格式自动转换与系统回环；winmm 仅作兼容回退。",
+  "audioLoopback": "采集系统播放（回环）",
+  "audioLoopbackTip": "抓取电脑正在播放的声音，不需要虚拟声卡；采集 USB 电台/声卡输入时请关闭。",
+  "audioLoopbackDeviceHint": "当前列出的是播放设备（系统回环）",
+  "audioBackendChanged": "音频引擎已切换，重连后生效",
+  "audioWasapiFallback": "WASAPI 不可用，已回退 winmm",
+  "audioUnsupported": "当前平台不支持实时音频（可用 WAV 文件模式）",
+  "audioNeedPermission": "需要录音权限（RECORD_AUDIO），请授权后重试",
+  "audioCaptureTitle": "音频采集",
+  "audioCaptureDesc": "从麦克风/线路输入解调 AFSK 1200",
+  "audioCaptureStart": "打开采集",
+  "audioCaptureStop": "停止采集",
+  "audioSampleRate": "采样率",
+  "audioSampleRateTip": "22050Hz 是声卡 TNC 常用值；设备不支持就改 44100 / 48000，改完重启采集。",
+  "audioLevel": "输入电平",
+  "audioLevelTip": "有信号时电平条会抬起；收到 AFSK 时「解调锁定」会点亮",
+  "audioSynced": "解调锁定",
+  "audioUnlocked": "未锁定",
+  "audioBadFrames": "解码中止 {n} 次（噪声/失步）",
+  "audioBaud": "比特率",
+  "audioTones": "音调（标/空）",
+  "audioTxTitle": "音频发射",
+  "audioTxDesc": "发射前先听信道，避免与其它台站碰撞",
+  "audioTxEnabled": "允许发射",
+  "audioTxEnabledTip": "关闭后只接收不发射（只想听信标时最省心）",
+  "audioTxDelayTip": "发射前导时长：给对端解调器锁定时间、给电台 PTT 建立时间",
+  "audioToneMark": "标号频率 (Hz)",
+  "audioToneSpace": "空号频率 (Hz)",
+  "audioMarkTip": "Bell 202：标号 1200Hz、空号 2200Hz，只有几 Hz 容差，别随意改。",
+  "audioSpaceTip": "空号音调。与标号音调一起决定 FSK 频偏（标准为 1000Hz）",
+  "audioBaudTip": "VHF APRS 固定 1200 bd（Bell 202），HF 才用 300。",
+  "audioTxDelayLabel": "发射前导 (ms)",
+  "audioTnc2Tip": "格式 SRC>DEST,PATH:info，例如 BG7LZQ-9>APALOC:>TEST",
+  "audioCsmaWait": "发射前等待信道空闲 (ms)",
+  "audioCsmaWaitTip": "检测到信道占用时最多等待多久；0 = 不等待直接发射",
+  "audioStopTx": "停止发射",
+  "audioWavTitle": "WAV 文件模式",
+  "audioWavDesc": "离线解码一段录音，或把报文导出成音频文件",
+  "audioWavPath": "文件路径",
+  "audioWavDecodeAction": "解码此 WAV",
+  "audioWavExportAction": "导出此报文",
+  "audioWavTnC2": "待导出报文 (TNC2)",
+  "audioWavNone": "未解出报文（可能不是 AFSK 1200 录音）",
+  "audioWavFound": "解出 {n} 条报文",
+  "audioWavWritten": "已写入 {path}",
+  "audioWavFailed": "文件读写失败：{err}",
+  "@connConnectingAudio": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@connAudioConnected": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "@connRetryAudio": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "@connRetryAudioDetail": {
+    "placeholders": {
+      "detail": {
+        "type": "String"
+      },
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "@connAudioLinkLost": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "@connAudioPositionSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@audioBadFrames": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@audioWavFound": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@audioWavWritten": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "@audioWavFailed": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "connTncConnected": "TNC 已连接 · {arg}",
+  "connTncPositionSent": "TNC 已连接 · 位置已发送 ({arg})",
+  "connRetryTnc": "TNC 连接失败 · {n}s 后重试…",
+  "connRetryTncDetail": "TNC 连接失败（{e}）· {n}s 后重试…",
+  "connTncLinkLost": "TNC 链路断开 · {n}秒后自动重连…",
+  "tncErrNoDevice": "未绑定 TNC 设备",
+  "tncErrUnsupported": "当前平台不支持",
+  "tncErrNotConnected": "链路未连接",
+  "tncErrOpenRead": "无法打开设备（读）",
+  "tncErrOpenWrite": "无法打开设备（写）， Windows 的 COM 口是独占设备，检查是否被其他软件占用",
+  "tncErrBadFormat": "报文格式不合法",
+  "tncErrFrameTooLong": "帧长超出上限",
+  "tncErrTimeout": "连接超时",
+  "translateMyLang": "我的语言",
+  "translateMyLangHint": "对方发来的消息翻成它",
+  "translatePeerLang": "对方的语言",
+  "translatePeerUnknownHint": "收到对方消息后由翻译接口自动识别",
+  "translateLearned": "已自动识别",
+  "translatePeerUnknown": "还不知道对方使用什么语言 · 先在翻译设置里指定，或收几条对方消息后会自动识别",
+  "translateSideIncoming": "对方发来",
+  "translateSideOutgoing": "我发出",
+  "translateToMeTag": "译给我看",
+  "translateToPeerTag": "对方将读到",
+  "translateContrast": "对照显示原文与译文",
+  "translateContrastTip": "关闭后只显示译文（原文仍可通过长按查看）",
+  "translateProviderFree": "免费接口（无需密钥）",
+  "translateProviderFreeDesc": "开箱即用 · 使用公开端点，可能被限流或不稳定",
+  "translateFreeFailed": "免费接口暂时不可用（{e}）· 可在设置里改用 Google / 百度 / 自定义接口",
+  "translateProviderAuto": "自动（推荐）",
+  "translateProviderAutoDesc": "依次尝试多个免密钥接口，取第一个真正翻译成功的结果",
+  "translateProviderGooglePublic": "Google 公开端点（免密钥）",
+  "translateProviderGooglePublicDesc": "质量较好，但可能被限流（实测会返回 429）",
+  "translateProviderMyMemory": "MyMemory（免密钥）",
+  "translateProviderMyMemoryDesc": "官方免费接口，但本质是翻译记忆库：无匹配语料时会返回原文",
+  "translateProviderLibre": "LibreTranslate（可自建）",
+  "translateProviderLibreDesc": "开源、可自建最可靠；公共实例现已要求密钥且常不支持中文",
+  "translateLibreUrl": "实例地址",
+  "translateLibreKey": "实例 API Key（公共实例需要，自建可留空）",
+  "translateUsedProvider": "本次实际使用",
+  "translateUntranslated": "接口没有真正翻译（返回了原文）· 已自动尝试下一个接口",
+  "translateAutoAllFailed": "所有免密钥接口都不可用（{e}）· 建议在设置里改用 Google / 百度密钥或自建实例",
+  "translateLangUnsupported": "该接口不支持翻译成这一语言 · 可改用「自动」或其它接口",
+  "translateLangScopeNote": "各接口支持的语种范围不同（例如百度标准版支持印尼语 id，但并非所有方向都支持）· 遇到不支持时会提示改用自动或其它接口",
+  "langNameZh": "简体中文",
+  "langNameZhTw": "繁体中文",
+  "langNameEn": "英语",
+  "langNameJa": "日语",
+  "langNameKo": "韩语",
+  "langNameEs": "西班牙语",
+  "langNameFr": "法语",
+  "langNameDe": "德语",
+  "langNameRu": "俄语",
+  "langNamePt": "葡萄牙语",
+  "langNameIt": "意大利语",
+  "langNameId": "印尼语",
+  "langNameTh": "泰语",
+  "langNameVi": "越南语",
+  "langNameAr": "阿拉伯语",
+  "translateOutgoing": "发送前翻译成对方的语言",
+  "translateOutgoingTip": "开启后按发送会先把内容译成对方的语言再发出；请确认对方能读懂该语言",
+  "translateInput": "翻译输入内容",
+  "translateOutPreview": "将发送：{text}",
+  "translateOutPreviewHint": "已译为 {lang} · 点发送即按此发出",
+  "translateOutCancel": "取消翻译",
+  "translateOutNeedPeer": "还不知道对方使用什么语言 · 先在会话翻译设置里指定",
+  "translateSentAs": "已按对方语言发出：{text}",
+  "translateTooLongAfter": "译文超出长度上限（{n} 字符），未发送",
+  "dateToday": "今天",
+  "dateYesterday": "昨天",
+  "dateDividerFull": "{y}年{m}月{d}日 {w}",
+  "dateWeekday": "{d, select, 1 {周一} 2 {周二} 3 {周三} 4 {周四} 5 {周五} 6 {周六} 7 {周日} other {—}}",
+  "translate": "翻译",
+  "translateText": "翻译文本",
+  "translateSettings": "翻译设置",
+  "translateSettingsSubtitle": "翻译接口、语言与自动翻译",
+  "translateProvider": "翻译接口",
+  "translateProviderGoogle": "Google 翻译",
+  "translateProviderBaidu": "百度翻译",
+  "translateProviderCustom": "自定义",
+  "translateGoogleKey": "Google API Key",
+  "translateGoogleKeyTip": "Google Cloud Translation v2 的 API Key，需要自行到 Google Cloud 控制台申请",
+  "translateBaiduAppId": "百度 App ID",
+  "translateBaiduKey": "百度密钥",
+  "translateBaiduTip": "在百度翻译开放平台申请「通用文本翻译」，密钥只保存在本机",
+  "translateCustomUrl": "接口地址",
+  "translateCustomMethod": "请求方式",
+  "translateCustomHeaders": "请求头 (JSON)",
+  "translateCustomBody": "请求体模板",
+  "translateCustomBodyTip": "可用占位符：{text} 原文、{from} 源语言、{to} 目标语言。选择 GET 时忽略此项",
+  "translateCustomResultPath": "结果字段路径",
+  "translateCustomResultPathTip": "用点号表示层级，数组用序号，如 data.translations.0.translatedText",
+  "translateTest": "测试翻译",
+  "translateTestOk": "接口可用：{text}",
+  "translateNeedConfig": "请先填写翻译接口配置",
+  "translateFailed": "翻译失败：{e}",
+  "translateTargetLang": "翻译为",
+  "translateSourceLang": "原文语言",
+  "translateAuto": "自动翻译收到的消息",
+  "translateAutoTip": "仅对本会话生效；只翻译对方发来的消息",
+  "translateShowOriginal": "显示原文",
+  "translateShowTranslation": "显示译文",
+  "translateRetry": "重新翻译",
+  "translateTranslating": "正在翻译…",
+  "translateCopyOriginal": "复制原文",
+  "translateCopyResult": "复制译文",
+  "translateLangAuto": "自动检测",
+  "translateSameLang": "译文与原文相同 · 可能无需翻译，或该接口未能翻译",
+  "translateNotNeeded": "该内容无需翻译（数字 / 符号 / 呼号）",
+  "translateBubbleCount": "已翻译 {n} 条",
+  "translatePrivacyNote": "翻译会把消息文本发送到你选择的第三方接口，请自行评估隐私",
+  "@connTncConnected": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@connTncPositionSent": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@connRetryTnc": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@connRetryTncDetail": {
+    "placeholders": {
+      "e": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@connTncLinkLost": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@translateCustomBodyTip": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateFreeFailed": {
+    "placeholders": {
+      "e": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateAutoAllFailed": {
+    "placeholders": {
+      "e": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateOutPreview": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateOutPreviewHint": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateSentAs": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateTooLongAfter": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@translateTestOk": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateFailed": {
+    "placeholders": {
+      "e": {
+        "type": "String"
+      }
+    }
+  },
+  "@translateBubbleCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "@dateDividerFull": {
+    "placeholders": {
+      "y": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      },
+      "d": {
+        "type": "int"
+      },
+      "w": {
+        "type": "String"
+      }
+    }
+  },
+  "@dateWeekday": {
+    "placeholders": {
+      "d": {
+        "type": "String"
+      }
+    }
+  },
+  "notifTncConnected": "TNC 已连接",
+  "notifTncDisconnected": "TNC 未连接",
+  "dataSourceTitle": "数据来源",
+  "dataSourceSubtitle": "报文从哪里来",
+  "dataSourceAprsIs": "APRS-IS",
+  "dataSourceAprsIsDesc": "通过互联网接入全球 APRS 网络",
+  "dataSourceTnc": "TNC",
+  "dataSourceTncDesc": "通过蓝牙或串口的 TNC 与电台直接收发",
+  "dataSourceSwitchHint": "切换数据来源会断开当前连接",
+  "honorResetRow": "清除已阅读荣誉",
+  "honorResetTitle": "清除已阅读荣誉？",
+  "honorResetConfirm": "清空「已阅读」记录，下次进入会把当前已拥有的荣誉重新展示一遍。",
+  "honorResetButton": "清除",
+  "honorResetDone": "已阅读荣誉已清除",
+  "heatLevel": "热力图档位",
+  "heatLevelLow": "弱",
+  "heatLevelMid": "中",
+  "heatLevelHigh": "强",
+  "mapLabelsAlways": "始终显示地图标签",
+  "mapRecent": "只显示最近",
+  "mapLabelsAlwaysDesc": "无论台站多少、缩放多小，都在地图上显示每个台站的呼号标签。",
+  "startFromFavorites": "从收藏台站开始",
+  "boxConnectAction": "连接盒子",
+  "boxLinkUnsupported": "当前平台暂不支持盒子链路（需要蓝牙或 USB 串口）",
+  "boxNoDevicePaired": "未找到设备 · 先到系统蓝牙设置里配对盒子，或插上 USB 串口线（OTG）",
+  "dataNoticeTitle": "数据与网络使用告知",
+  "dataNoticeBody": "连接第三方 APRS 服务器是您自己的选择。本软件不提供、不运营、也不推荐任何服务器地址。 连接后，您的呼号、位置、消息等内容会经该服务器与 APRS-IS 网络传输，可能被他人接收、存储或公开存档；APRS 是明文的，请勿发送国家秘密、商业秘密、个人隐私或敏感位置信息。 请自行确认所连接的服务器以及您的使用行为合法合规，并自行承担因数据出境、个人信息处理、无线电管理等产生的责任。我们不运营任何服务器，与任何第三方服务器之间也不存在隶属、代理或合作关系。 点击「同意并连接」表示您已阅读、理解并接受上述内容（详见《用户协议》第 2.4、2.5、4.8 条）。",
+  "dataNoticeAccept": "同意并连接",
+  "dataNoticeDecline": "暂不连接",
+  "blTitle": "本设备已被限制使用",
+  "agentAuthTitle": "智能体需要授权",
+  "agentAuthBody": "智能体不对普通用户开放。请下载并填写承诺书，发送到下方邮箱；审核通过后，你的呼号会被加入授权名单，软件会从官网自动拉取。",
+  "agentAuthCallLabel": "本机呼号",
+  "agentAuthStep1Title": "下载承诺书",
+  "agentAuthStep1Desc": "点下方「下载承诺书」，用浏览器打开官方承诺书全文。",
+  "agentAuthStep2Title": "填写并发送",
+  "agentAuthStep2Desc": "如实填写承诺书后，把邮件发送到：",
+  "agentAuthStep3Title": "等待审核并重新检查",
+  "agentAuthStep3Desc": "审核通过后点「重新检查」即可启用；名单与封禁名单同一套架构，从官网拉取。",
+  "agentAuthDownload": "下载承诺书",
+  "agentAuthEmail": "用邮件发送",
+  "agentAuthMailTo": "申请邮箱：",
+  "agentAuthMailSubject": "智能体授权申请",
+  "agentAuthMailBody": "你好，我申请使用 APRSLocus 智能体功能，并已按承诺书内容如实填写、承诺遵守相关约定。我的呼号如下：",
+  "agentAuthRecheck": "重新检查授权",
+  "agentAuthChecking": "正在检查…",
+  "agentAuthBack": "暂不启用",
+  "agentAuthGranted": "已获授权，智能体已启用",
+  "agentAuthStillPending": "暂未查到授权，可能仍在审核中",
+  "agentAuthHint": "智能体功能需要授权后才能使用，本机呼号不在授权名单中。",
+  "blBody": "依据《用户协议》第 8.2 条，我们有权限制、暂停或终止违反协议者的使用。本设备（呼号或安装标识）已被列入限制名单，因此无法继续使用本软件。",
+  "blReason": "原因",
+  "blMatched": "命中项",
+  "blId": "本机安装标识",
+  "blContact": "如果你认为这是误判，请通过 GitHub 仓库提交 Issue，并附上上面的安装标识，那是我们核对时的唯一依据。",
+  "blRetry": "重新检查",
+  "blChecking": "正在检查…",
+  "donateNotice": "赞赏完全出于自愿：不换取任何功能、优先支持或服务承诺，且不予退还；未成年人请在监护人同意后再进行。",
+  "boxDeviceTitle": "APRSlocusBOX",
+  "boxDeviceDesc": "小盒子：连上后用手机改配置、喂位置、发信标",
+  "boxBindTitle": "盒子连接",
+  "boxModeTip": "盒子链路模式要先设成 bt 或 both 才能用蓝牙；wifi 模式请用 USB 串口。改完重启。",
+  "boxBtLinkWarn": "盒子当前 link = wifi，蓝牙不可用：改成 bt / both 并重启，或插 USB 串口。",
+  "boxBaud": "串口线速（USB / 桌面）",
+  "boxStatTitle": "盒子状态",
+  "boxStatLinkMode": "链路模式",
+  "boxStatBeacon": "自动信标",
+  "boxStatHost": "APRS-IS 服务器",
+  "boxStatGps": "GPS 波特率",
+  "boxStatEvents": "事件计数",
+  "boxLastEvent": "最近事件",
+  "boxNoEventYet": "还没有事件",
+  "boxCfgTitle": "盒子配置",
+  "boxCfgSubtitle": "键名与盒子文档逐字一致，点一项即可修改",
+  "boxCfgRead": "读取配置",
+  "boxCfgEmpty": "还没读到配置，先连接，再点「读取配置」",
+  "boxCfgRebootHint": "link 与 bt 是开机设置：改完必须重启盒子才生效",
+  "boxCfgSent": "已发送到盒子",
+  "boxCfgEditTitle": "修改配置项",
+  "boxCfgEditHint": "会发送 CFG 键=值；留空表示清空该值",
+  "boxCfgMasked": "密码不回显：留空表示不改，只有填了新值才会写入",
+  "boxCfgNoChange": "未修改（密码不回显）",
+  "boxFeedTitle": "把位置喂给盒子",
+  "boxFeedSubtitle": "盒子没有 GPS 时用它；喂进去的位置 60 秒内有效",
+  "boxFeedAuto": "自动喂位置（30 秒一次）",
+  "boxFeedSend": "发送当前位置",
+  "boxFeedStop": "停止喂位置",
+  "boxFeedNoFix": "手机还没有定位，先在主页拿到定位",
+  "boxActTitle": "盒子动作",
+  "boxActBeacon": "立即信标",
+  "boxActStatus": "状态报文",
+  "boxActNet": "重连 APRS-IS",
+  "boxActClear": "清空台站",
+  "boxActTest": "格式自检",
+  "boxActReboot": "重启盒子",
+  "boxPushTitle": "手机状态给盒子",
+  "boxPushStatus": "推送实时状态（心率 / 速度 / 倒计时 / 里程 / 附近台站）",
+  "boxPushHint": "只写盒子屏幕，不上射频；与「喂位置」是两件事。",
+  "boxPassHint": "盒子 passcode 是 -1（只收不发）。要发射就改成基础呼号的 passcode（不含 -SSID）。",
+  "boxEvtTitle": "盒子事件",
+  "dataSourcePkwdwpl": "航点（Kenwood / Yaesu）",
+  "dataSourcePkwdwplDesc": "读取电台输出的航点语句（Kenwood $PKWDWPL / Yaesu $GPWPL），只收不发。",
+  "dataSourcePkwdwplHint": "航点 是只读链路：能收台站、不参与发射（发射请用 APRS-IS / TNC / 音频）",
+  "connConnectingPkwdwpl": "正在连接 航点（{arg}）…",
+  "connPkwdwplConnected": "航点 已连接 · {arg}",
+  "pkwdwplDeviceTitle": "航点 设备",
+  "pkwdwplDeviceDesc": "绑定电台端口 · 查看航点接收状态",
+  "k10DeviceTitle": "泉盛 UV-K10 Pro",
+  "k10DeviceDesc": "UV-K10 Pro：蓝牙接收与 USB / 蓝牙设置",
+  "k10WaitingDesc": "已启用 · 等待连接电台",
+  "k10Unsupported": "K10 Pro 支持 Android 蓝牙及 Android、Linux、Windows USB 配置",
+  "k10BindTitle": "电台连接",
+  "k10BindSubtitle": "先在电台菜单里打开 APRS 与蓝牙，再扫描并选择设备",
+  "k10Hint": "连接后，电台收到的 APRS 台站会自动出现在地图上。",
+  "k10StatTitle": "接收统计",
+  "k10Frames": "已收报文",
+  "k10LastRx": "最近接收",
+  "k10RxBytes": "接收字节",
+  "k10LastFrame": "最近一条报文",
+  "k10NoFrame": "尚未收到 APRS 报文",
+  "k10LogEmpty": "暂无 K10 日志",
+  "k10AprsSettings": "电台 APRS 设置",
+  "k10AprsModeHint": "在机身主屏依次按 MENU、下键、2 进入蓝牙写频，再读取。握手会同步电台时钟。",
+  "k10AprsConnect": "先在设备页连接电台。",
+  "k10AprsRead": "读取电台",
+  "k10AprsWrite": "保存到电台",
+  "k10AprsWorking": "电台正在处理上一项操作。",
+  "k10AprsCommError": "电台没有返回有效应答。确认机身在蓝牙写频页，然后重新读取。",
+  "k10AprsUnsupportedFirmware": "当前电台固件或参数版本尚未适配。",
+  "k10AprsReadOnlyFirmware": "当前固件支持读取 APRS 设置。",
+  "k10AprsProtected": "电台启用了编程密码，请使用支持认证的写频软件。",
+  "k10AprsEmpty": "读回的 APRS 配置为空。请退出并重新进入机身蓝牙写频页再试。",
+  "k10AprsConflict": "电台或设置已变化。请重新读取后再编辑。",
+  "k10AprsUncertain": "部分修改可能已经写入。请先重新读取电台确认。",
+  "k10AprsInvalid": "请检查「{field}」的输入。",
+  "@k10AprsInvalid": {
+    "placeholders": {
+      "field": {
+        "type": "String"
+      }
+    }
+  },
+  "k10AprsSaved": "已保存并读回校验。按机身 EXIT 返回主屏以应用设置。",
+  "k10AprsWriteAndReboot": "保存并重启",
+  "k10AprsRebootHint": "读回校验通过后，APP 会请求电台重启以应用设置，当前连接会断开。选择手机位置时，重连后请重新同步定位。",
+  "k10AprsRebootSent": "已校验保存并发送重启命令。请等待电台回到主屏。",
+  "k10AprsRebootUnconfirmed": "设置已保存。重启命令的发送未确认，请手动重启电台以应用设置。",
+  "k10UsbHint": "使用机身 USB 数据线并进入 USB 写频。USB 可读写设置，实时 APRS 收包使用蓝牙。",
+  "k10HistoryTitle": "电台 APRS 历史",
+  "k10HistoryInbox": "收件箱",
+  "k10HistoryOutbox": "发件箱",
+  "k10HistoryReports": "信标与报告",
+  "k10HistoryAuto": "连接后自动补录",
+  "k10HistoryMinutes": "最近 15 分钟",
+  "k10HistoryHours": "最近 {hours} 小时",
+  "@k10HistoryHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
+  "k10HistoryEmpty": "还没有本机历史记录。",
+  "k10HistoryNoTime": "机身时间未知",
+  "k10HistoryLocal": "手动读取当前分类。记录保存在本机。",
+  "k10HistoryFirmware": "机身历史读取已验证支持原厂 8.01.49。",
+  "k10HistoryFailed": "读取或保存历史失败。确认电台处于对应写频模式后再试。",
+  "k10ChannelAprs": "存储信道的 APRS 设置",
+  "k10ChannelNumber": "机身信道编号（1–999）",
+  "k10ChannelRx": "本信道接收 APRS",
+  "k10ChannelPtt": "PTT 信标（BOT 按下 / EOT 松开）",
+  "k10ChannelTxPreset": "APRS 发射预设",
+  "k10ChannelCurrent": "当前信道",
+  "k10AprsFinishDraft": "当前只能编辑一组设置。请保存当前修改，或将修改项恢复原值。",
+  "k10ChannelEmpty": "这个存储信道为空。请输入一个已保存的机身信道编号。",
+  "k10UsbLineCodingFailed": "无法配置 K10 Pro 的 USB 串口。请确认电台已进入 USB 写频模式，然后重新连接。",
+  "k10AprsBeacon": "信标设置",
+  "k10AprsFormat": "信标格式",
+  "k10AprsSource": "信标位置来源",
+  "k10AprsNormalFormat": "普通 APRS",
+  "k10AprsRadioGps": "电台 GPS",
+  "k10AprsFixed": "固定信标位置",
+  "k10AprsPositionFieldsHint": "下面经纬度和海拔来自电台保存的固定信标配置，不是机身 GPS 实时读数。选择电台 GPS 或手机位置不会自动更新这些字段；空值表示该固定字段未设置或无效。",
+  "k10AprsAppPosition": "APP 当前有效定位",
+  "k10AprsFillFixedPosition": "用 APP 当前位置填写固定信标",
+  "k10AprsFillFixedHint": "只填写草稿，不改变位置来源，不发射也不保存。固定信标请选「固定信标位置」后保存；手机位置请选对应来源、保存后再同步。",
+  "k10AprsPhone": "手机位置",
+  "k10AprsPhoneHint": "先保存手机位置来源，再同步 APRSLocus 当前位置。电台重启后需重新同步。",
+  "k10AprsSyncPosition": "同步当前位置",
+  "k10AprsPositionSynced": "当前位置已同步到电台。",
+  "k10AprsNoFix": "APRSLocus 暂无有效定位。",
+  "k10AprsGap": "最短信标间隔",
+  "k10AprsInterval": "定时信标周期",
+  "k10AprsIntervalHint": "0–7200 秒，0 为关闭定时信标",
+  "k10AprsSymbol": "电台图标编号",
+  "k10AprsSidetone": "发包侧音",
+  "k10AprsDestinationSsid": "目的 SSID",
+  "k10AprsComment": "信标备注",
+  "k10AprsMessageId": "短信序号",
+  "k10AprsAutoReply": "自动回复",
+  "k10AprsReplyDelay": "自动回复延时",
+  "k10AprsReplyText": "自动回复内容",
+  "k10AprsFilter": "电台接收过滤",
+  "k10AprsPresets": "APRS 预设频率与发射参数",
+  "k10AprsPreset": "预设频率",
+  "k10AprsBandwidth": "预设带宽",
+  "k10AprsPower": "预设功率",
+  "k10AprsLow": "低功率",
+  "k10AprsHigh": "高功率",
+  "k10AprsPreamble": "发包前导",
+  "k10AprsTone": "发送亚音类型",
+  "k10AprsToneValue": "发送亚音值",
+  "k10AprsOff": "关闭",
+  "k10AprsItem": "项目",
+  "k10TxTitle": "蓝牙 APRS 发射",
+  "k10TxAuto": "自动发射信标",
+  "k10TxHint": "信标使用手机当前位置。自动发射沿用应用的上报间隔，至少间隔 30 秒，断开蓝牙后关闭。发射使用电台当前设置，请先确认频率。",
+  "k10TxNativeTimer": "要由手机自动发射，请先将电台的定时信标周期设为 0 并保存，避免重复发射。",
+  "k10TxInvalid": "请检查呼号、位置或报文长度。短信限 67 个可打印 ASCII 字符，不含左花括号。",
+  "k10TxAccepted": "电台已接受发射请求，尚未确认空中接收。",
+  "k10TxRejected": "电台拒绝发射。请检查发射信道、电量和机身设置。",
+  "k10TxUncertain": "未确认电台是否发射，不会重试。请检查电台后重新连接蓝牙。",
+  "k10TxCancelled": "发射已取消。",
+  "pkwdwplBindTitle": "设备绑定与状态",
+  "pkwdwplBindSubtitle": "选择输出航点语句（$PKWDWPL / $GPWPL）的串口 / 蓝牙端口",
+  "pkwdwplRxOnly": "只收不发",
+  "pkwdwplReadOnly": "只读接收中 · 本机不会发射任何报文",
+  "deviceConflictTitle": "两条链路绑定了同一台设备",
+  "deviceConflictDesc": "TNC 与航点链路绑同一台设备会互相抢数据（能发不能收），请换一台设备。",
+  "deviceInUseByTnc": "已被 TNC 使用，不能重复绑定",
+  "deviceInUseByPkwdwpl": "已被 航点 使用，不能重复绑定",
+  "rxOnlyBanner": "{arg} 已连接 · 仅接收（当前发射来源未连接）",
+  "@rxOnlyBanner": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "pkwdwplTip": "电台菜单里把 PC / GPS 口输出设为 \"$PKWDWPL\"（Kenwood）或 \"$GPWPL\"（Yaesu），一般 4800 8N1。",
+  "pkwdwplStrictChecksum": "严格校验和（不符即丢弃）",
+  "pkwdwplStrictChecksumTip": "默认关闭：校验不符只标注、不丢句；本地线缆上的不符多半是固件与手册有出入。",
+  "pkwdwplErrReadOnly": "只读链路，不能发射",
+  "pkwdwplStatTitle": "航点接收",
+  "pkwdwplStats": "已收航点 {rx} 条",
+  "pkwdwplStatRejected": "丢弃/无效语句",
+  "pkwdwplStatMismatch": "校验和不符",
+  "pkwdwplStatIgnored": "其它 NMEA 语句（已忽略）",
+  "pkwdwplLogEmpty": "暂无 航点 日志",
+  "@connConnectingPkwdwpl": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@connPkwdwplConnected": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@pkwdwplStats": {
+    "placeholders": {
+      "rx": {
+        "type": "String"
+      }
+    }
+  },
+  "tncBindTitle": "蓝牙 TNC",
+  "tncBindSubtitle": "绑定并连接电台侧的 TNC",
+  "tncFraming": "链路帧格式",
+  "tncFramingKiss": "标准 KISS",
+  "tncFramingAx25": "AX.25 HDLC 原始帧",
+  "tncFramingUvK10": "泉盛 K10 Pro（BLE 读取）",
+  "tncFramingUvK10Tip": "泉盛 K10 Pro 的 BLE 是自定义帧，不是 KISS，只读取。绑定名含 K10 会自动切换。",
+  "tncFramingTip": "八重洲 DATA / PACKET 输出 0x7E 原始帧时选 AX.25；KISS 参数不下发。",
+  "tncFramingRawHint": "原始帧模式：发射时序由电台控制，KISS 参数与 RETURN 已禁用。",
+  "tncFramingChanged": "帧格式已切换，重连后生效",
+  "tncInitRawTip": "原始帧模式通常不需要初始化串；只有电台要求先进入 DATA/PACKET 模式时才填。",
+  "tncBoundDevice": "已绑定设备",
+  "tncNotBound": "未绑定设备",
+  "tncScanPaired": "扫描设备（蓝牙已配对 + USB 串口）",
+  "tncNoPaired": "未找到设备 · 请先在系统蓝牙设置里配对 TNC，或插上 USB 串口线（OTG）",
+  "tncUnbind": "解除绑定",
+  "tncConnectAction": "连接 TNC",
+  "tncRestart": "重启链路",
+  "tncSupportedNo": "当前平台暂不支持 TNC 链路",
+  "tncNeedPermission": "需要蓝牙权限（扫描蓝牙设备用）；只用 USB 串口可忽略，插线时系统会单独弹出授权",
+  "tncOpenFailedHint": "打开设备失败 · Windows 的 COM 口是独占设备，请确认没有被其他软件占用",
+  "tncStats": "收 {rx} 帧 · 发 {tx} 帧",
+  "tncLog": "链路日志",
+  "tncLogEmpty": "暂无日志",
+  "kissParamsTitle": "KISS 参数",
+  "kissParamsSubtitle": "直接下发到 TNC 的链路层参数",
+  "kissTxDelay": "发射延时 (ms)",
+  "kissTxDelayTip": "KISS TXDELAY，单位 10ms。发射前留给自己 PTT 建立的时间",
+  "kissTxTail": "发射尾音 (ms)",
+  "kissTxTailTip": "KISS TXTAIL，单位 10ms。某些电台需要尾部保持才能收全",
+  "kissPersistence": "持续度 P",
+  "kissPersistenceTip": "KISS PERSISTENCE，0-255。越小越礼让，共用信道时能减少碰撞",
+  "kissSlotTime": "时隙 (ms)",
+  "kissSlotTimeTip": "KISS SLOTTIME，单位 10ms。与持续度共同决定信道竞争节奏",
+  "kissFullDuplex": "全双工",
+  "kissFullDuplexTip": "KISS FULLDUPLEX，普通电台必须关闭（同时收发会互相干扰）",
+  "kissChannel": "信道 / KISS 端口",
+  "kissChannelTip": "多信道 TNC 才有多端口，单信道电台保持 0",
+  "kissMaxFrame": "帧长上限 (字节)",
+  "kissMaxFrameTip": "超过此长度的报文不会发出（1200bd 下 AX.25 单帧约 330 字节）",
+  "kissHardwareCmd": "厂商命令码",
+  "kissHardwareVal": "参数值",
+  "kissHardwareTip": "KISS SETHARDWARE (0x06)，厂商自定义；-1 表示不下发",
+  "kissApplyParams": "下发参数",
+  "kissParamsSent": "KISS 参数已下发",
+  "kissBackToCommand": "回到 TNC 命令模式",
+  "kissBackToCommandTip": "发送 RETURN (0x0F)。多数 KISS TNC 会就此停止转发，需重启链路才恢复",
+  "rfToCall": "ToCall（目的呼号）",
+  "rfToCallTip": "外部硬件/射频报文头里的目的呼号。默认 APALOC；按 TNC/电台要求填，例如 APRS、APDW15。",
+  "kissRfPath": "射频中继路径",
+  "kissRfPathTip": "射频上使用的中继，如 WIDE1-1,WIDE2-1；留空则不指定",
+  "kissRfBeacon": "允许射频信标",
+  "kissRfBeaconTip": "打开后才会在射频上定时发射位置。发射需以自己的呼号并在执照范围内操作",
+  "kissAutoAck": "自动回复 ACK",
+  "kissAutoAckTip": "关闭后不回应收到的消息回执，可减少射频占用",
+  "kissAutoReconnect": "断开后自动重连",
+  "kissNeedConnected": "请先连接 TNC",
+  "tncSwitchOn": "已开启",
+  "tncSwitchOff": "已关闭",
+  "connTncSourceHint": "TNC 模式下不使用服务器与过滤器，相关设置已停用",
+  "connectTncBar": "点「连接」建立 TNC 链路",
+  "connectingToTnc": "正在连接 TNC · {name}",
+  "tncMsgTitle": "射频（TNC）模式",
+  "tncMsgDesc": "射频信道是共享资源，消息能力相应受限",
+  "tncGroupDisabled": "射频模式不支持群聊广播",
+  "tncMsgLimitHint": "单条限 {n} 字符（APRS 消息规范）",
+  "tncMsgTooLong": "超出射频模式单条消息长度上限",
+  "@tncStats": {
+    "placeholders": {
+      "rx": {
+        "type": "String"
+      },
+      "tx": {
+        "type": "String"
+      }
+    }
+  },
+  "@connectingToTnc": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "@tncMsgLimitHint": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "licenseSection": "许可证声明",
   "licenseName": "GNU GPL v3",
   "licenseStatement": "本软件依据 GNU GPL v3 开源许可证发布。你可以在遵守许可证条款的前提下运行、研究、修改和再分发本软件；修改和再分发时须遵守 GPL v3 的相应义务。本软件不附带任何担保。",
   "licenseText": "查看许可证",
   "oobeAgreeTitle": "用户协议与许可",
-  "oobeAgreeBody": "欢迎使用 APRSlocus！在使用前，请阅读并同意以下条款。请注意：APRS 数据是公开信息，一旦发送即代表其可能被全球 APRS 网络接收、存储与转发。",
+  "oobeAgreeBody": "欢迎使用 APRSlocus！在使用前，请阅读并同意以下条款。",
   "oobeAgreeCheck": "我已阅读并同意《用户协议》与 GPL-3.0 开源许可证",
   "oobeAgreeNeed": "请先阅读并勾选同意《用户协议》",
   "oobeDeclineExit": "不同意并退出",
@@ -342,8 +1866,9 @@
   "features": "功能特性",
   "openSource": "开源致谢",
   "feedback": "用户反馈",
+  "feedbackEntryDesc": "到仓库提 Issue",
+  "openLinkFailed": "打开链接失败",
   "officialWebsite": "官方网站",
-  "qqGroup": "QQ 交流群",
   "projectRepo": "项目仓库",
   "testMembers": "测试成员",
   "aiSupport": "AI 算力支持",
@@ -355,7 +1880,7 @@
   "copyShareText": "复制分享文案",
   "openDownload": "打开下载页",
   "shareTextCopied": "分享文案已复制，可粘贴发送给好友",
-  "shareText": "APRSlocus —— 业余无线电 APRS 定位追踪与地图 📡\n实时台站追踪、消息收发、信标上报，Android / Windows 全平台可用。\n官网：https://aprslocus.theez.top/\n下载：https://github.com/dariondong/APRSLocus/releases",
+  "shareText": "APRSlocus · 业余无线电 APRS 定位追踪与地图 📡 实时台站追踪、消息收发、信标上报，Android / Windows 全平台可用。 官网：https://aprslocus.theez.top/ 下载：https://github.com/dariondong/APRSLocus/releases",
   "enterCallsign": "请输入你的呼号",
   "enterValidCall": "请输入有效呼号",
   "stationSettings2": "电台设置",
@@ -364,9 +1889,9 @@
   "chatSettings2": "聊天设置",
   "dataSettings2": "数据设置",
   "advancedSettings2": "高级设置",
-  "connectionSettings2": "连接设置",
+  "connectionSettings2": "服务器",
   "myCallsign": "我的呼号",
-  "beaconEnabled": "启用位置信标",
+  "beaconEnabled": "自动上报",
   "smartBeacon": "智能信标(按速度分档)",
   "packetConsole": "数据包控制台",
   "rawMode": "原始模式",
@@ -412,7 +1937,7 @@
   "showAll": "全部显示",
   "otherType": "其他",
   "zoomLevel": "缩放 {z}",
-  "datumGcj": "高德火星",
+  "datumGcj": "GCJ-02",
   "datumWgs": "WGS-84",
   "distKm": "距离 {d}km",
   "noStationInView": "该区域暂无台站 · 点击显示全部",
@@ -425,7 +1950,7 @@
   "mapHelpLocate": "定位：点击右下角「定位到我」回到当前位置",
   "mapHelpSearch": "搜索：顶部搜索框输入呼号可快速定位台站",
   "allChangelog": "全部更新日志",
-  "tapToView": "点击查看",
+  "tapToView": "双击信标查看更多",
   "beaconNow": "手动上报",
   "meLabel": "我",
   "mapZoomIn": "放大",
@@ -433,7 +1958,7 @@
   "mapHome": "回到中心",
   "mapLocate": "定位",
   "mapLayers": "图层",
-  "featureLiveMap": "高德地图",
+  "featureLiveMap": "在线地图",
   "featureLiveMapDesc": "GCJ-02 坐标，流畅的缩放与拖拽体验",
   "featureGps": "GPS 定位",
   "featureGpsDesc": "原生 Android 定位，无需 Google 服务",
@@ -470,7 +1995,7 @@
   "donateWechatDesc": "长按保存赞赏码 · 点击放大",
   "donateAlipay": "支付宝赞赏",
   "donateAlipayDesc": "联系作者获取赞赏码",
-  "nonprofitNote": "本项目为非盈利学习交流项目\n赞助仅用于服务器与开发成本",
+  "nonprofitNote": "本项目为非盈利学习交流项目 赞助仅用于服务器与开发成本",
   "myStation": "我的电台",
   "callSsid": "呼号 · SSID",
   "ssid": "SSID",
@@ -481,7 +2006,129 @@
   "callSymbolDesc": "符号随位置信标一起发送",
   "autoReply": "自动应答",
   "sendBeacon": "发送信标",
-  "mapTypeDesc": "「地图 2.0（矢量）」使用客户端实时矢量渲染，数据量小、缩放清晰；高德矢量/卫星为在线栅格瓦片。",
+  "mapTypeDesc": "「地图 2.0（矢量）」使用客户端实时矢量渲染，数据量小、缩放清晰；栅格图源为在线瓦片，画质取决于网络。",
+  "offlineLoading": "加载中…",
+  "offlineMap": "离线地图",
+  "offlineMapDesc": "把地图瓦片预先下载到本机，没有网络时也能看地图",
+  "offlineMapFooter": "瓦片只保存在本机，不会上传；不同图源的瓦片分开缓存",
+  "offlineRegions": "离线区域",
+  "offlineRegionsDesc": "已下载的区域可在地图上离线查看",
+  "offlineNew": "新建区域",
+  "offlineNoRegions": "还没有离线区域",
+  "offlineNoRegionsHint": "点右上角「新建区域」，把常去的地方下载下来",
+  "offlineCacheUsage": "瓦片缓存",
+  "offlineCacheUsageDesc": "浏览地图时自动缓存，也可手动下载区域",
+  "offlineClearCache": "清除全部瓦片缓存",
+  "offlineClearCacheConfirm": "清除全部已下载的地图瓦片？",
+  "offlineClearCacheConfirmBody": "已下载的瓦片会被删除，区域记录会保留（需要重新下载才能离线查看）。",
+  "offlineAreaHint": "当前画面范围就是下载范围",
+  "offlineSource": "图源",
+  "offlineName": "名称",
+  "offlineNameHint": "例如：家附近",
+  "offlineStartDownload": "开始下载",
+  "offlineStatusPending": "等待下载",
+  "offlineStatusRunning": "下载中",
+  "offlineStatusPaused": "已暂停",
+  "offlineStatusDone": "已完成",
+  "offlineStatusCanceled": "已取消",
+  "offlineStatusFailed": "下载失败",
+  "offlinePause": "暂停",
+  "offlineResume": "继续",
+  "offlineCancelDownload": "取消",
+  "offlineDeleteKeepTiles": "仅删除记录（保留已下载瓦片）",
+  "offlineDeleteWithTiles": "删除记录并删除瓦片",
+  "offlineDownloadBusy": "已有下载任务在进行，请先等待或取消",
+  "offlineCacheSwitch": "缓存地图瓦片",
+  "offlineCacheSwitchDesc": "浏览地图时把瓦片存到本机，之后可离线查看",
+  "offlineOnlySwitch": "仅使用离线瓦片",
+  "offlineOnlySwitchDesc": "不再从网络加载瓦片，只用已下载/已缓存的图（省流量）",
+  "offlineCacheDisabled": "瓦片缓存不可用（当前平台不支持）",
+  "offlineSwitchFirst": "请先打开「缓存地图瓦片」",
+  "offlineOnlyWarn": "已开启「仅使用离线瓦片」，地图可能显示不全",
+  "offlineTilesDownloaded": "已下载 {n} 张瓦片",
+  "@offlineTilesDownloaded": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineZoomLevels": "{min}–{max} 级",
+  "@offlineZoomLevels": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineEstimate": "约 {tiles} 张瓦片 · 约 {size}",
+  "@offlineEstimate": {
+    "placeholders": {
+      "tiles": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineTooManyTiles": "范围太大（约 {tiles} 张瓦片），请缩小范围或降低最大层级",
+  "@offlineTooManyTiles": {
+    "placeholders": {
+      "tiles": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineDeleteRegionConfirm": "删除离线区域「{name}」？",
+  "@offlineDeleteRegionConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineDeleteTileCount": "将删除约 {n} 张瓦片",
+  "@offlineDeleteTileCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineDeletingTiles": "正在删除 {done}/{total}",
+  "@offlineDeletingTiles": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineFailedCount": "{n} 张失败",
+  "@offlineFailedCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineTileProgress": "{done}/{total} 张",
+  "@offlineTileProgress": {
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
   "msgHistory": "消息记录",
   "statistics": "统计",
   "clearData": "清除数据",
@@ -489,7 +2136,7 @@
   "favoriteStations": "收藏台站",
   "manualStations": "手动台站",
   "wgs84": "WGS-84",
-  "gcj02": "高德火星",
+  "gcj02": "GCJ-02",
   "onlyWgs84": "仅标准 WGS-84",
   "contactList": "联系人",
   "contactDesc": "消息/联系人相关的过滤规则",
@@ -505,6 +2152,16 @@
   "clearMessages": "清空全部聊天记录",
   "clearPackets2": "清除数据包",
   "clearStations": "清除台站列表",
+  "stationListDesc": "收到的台站与它们的轨迹，保存在本机",
+  "clearStationsConfirm": "确定清除全部台站（{n} 个）？不可恢复，消息 / 日志 / 数据包不受影响。",
+  "@clearStationsConfirm": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "stationsCleared": "已清除台站列表",
   "clearCache": "清除缓存",
   "resetAll": "重置全部设置",
   "resetAllDesc": "恢复出厂设置",
@@ -580,17 +2237,16 @@
   "disconnect": "断开连接",
   "connectAprsIs": "连接 APRS-IS",
   "packetsReceived": "收包",
-  "passcodeUnverified": "Passcode 未验证",
-  "passcodeWarning": "登录密码可能错误，无法正常收发消息",
+  "passcodeUnverified": "登录未验证",
+  "passcodeWarning": "Passcode 或账号口令可能不对，无法正常收发消息",
   "goSettings": "去设置",
   "connectingServer": "正在连接服务器…",
   "notConnectedAprsServer": "未连接 APRS-IS 服务器",
   "connectingToServer": "正在连接 {server}:{port}…",
   "connectNearbyDesc": "连接后可接收附近台站定位与消息",
   "connectAction": "连接",
-  "backgroundRunTip": "后台运行提示：为保证后台持续定位上报，请到系统设置中允许 APRSlocus 后台运行、关闭省电优化，并允许自启动。",
+  "backgroundRunTip": "为保证后台持续定位，请在系统设置里允许后台运行、关闭省电优化。",
   "connectedAprsIs": "已连接 APRS-IS",
-  "qqGroupDesc": "APRSlocus 软件 · 反馈问题/交流使用",
   "reselectPoint": "重新选点",
   "disableClustering": "关闭聚合",
   "enableClustering": "开启聚合",
@@ -639,18 +2295,18 @@
   "copiedAprslocusInfo": "已复制 APRSlocus 信息",
   "trackPoints": "轨迹 ({count} 点)",
   "sendMessageTo": "发消息给 {call}…",
-  "navigationUnavailable": "未安装高德地图，且无法打开其他地图应用",
+  "navigationUnavailable": "未安装地图应用，且无法打开其他地图应用",
   "stationNoData": "台站 {call} 尚未收到数据",
   "software": "软件",
   "close": "关闭",
   "nameLabel": "名称",
   "viewSponsorDetails": "查看作者与赞助详情 →",
   "thanks": "感谢",
-  "qqSoftwareName": "APRSlocus 软件",
-  "usageNotice": "本软件仅供业余无线电爱好者学习交流使用\n请遵守当地无线电管理法规",
+  "usageNotice": "本软件仅供业余无线电爱好者学习交流使用 请遵守当地无线电管理法规",
   "licenseNotice": "GNU GPL v3 开源协议 · Copyright © BG7LZQ",
-  "appInfoText": "APRSlocus v{version}\n作者: BG7LZQ (Darion)\n网站: Theez.top",
+  "appInfoText": "APRSlocus v{version} 作者: BG7LZQ (Darion) 网站: Theez.top",
   "eggBg7lzq": "哎呦你干嘛~",
+  "eggCuriosityWorld": "请保持你的好奇心探索世界。",
   "eggBg7pgw": "闹呢？",
   "eggBg7lmw": "默不作声...",
   "eggBg7osl": "你的胆子肥嘟嘟的",
@@ -689,6 +2345,9 @@
   "inviteMembers": "邀请成员",
   "deleteGroup": "删除群组",
   "deleteGroupConfirm": "确定删除「{name}」？此操作不可撤销。",
+  "deleteConversation": "删除会话",
+  "deleteConversationConfirm": "确定删除与 {call} 的聊天记录吗？该会话将从列表中移除，此操作不可恢复。",
+  "clearGroupChatConfirm": "确定清空「{name}」的聊天记录吗？此操作不可恢复。",
   "memberOnlineCount": "{members} 名成员 · {online} 在线",
   "leaveGroup": "退出群组",
   "leaveGroupConfirm": "确定退出「{name}」？你将不再收到该群的消息。",
@@ -907,6 +2566,20 @@
     }
   },
   "@deleteGroupConfirm": {
+    "@deleteConversationConfirm": {
+      "placeholders": {
+        "call": {
+          "type": "String"
+        }
+      }
+    },
+    "@clearGroupChatConfirm": {
+      "placeholders": {
+        "name": {
+          "type": "String"
+        }
+      }
+    },
     "placeholders": {
       "name": {
         "type": "String"
@@ -1000,7 +2673,7 @@
   "mapTypeAmap": "高德地图",
   "mapTypeAmapSatellite": "高德卫星",
   "mapTypeVector": "矢量地图",
-  "amapGroup": "高德",
+  "amapGroup": "国内地图",
   "domesticMaps": "国内地图",
   "internationalMaps": "国际地图",
   "metricUnits": "公制 (km/h, m)",
@@ -1025,11 +2698,19 @@
   "locModeGps": "纯 GPS",
   "locModeGpsDesc": "仅卫星定位，更省电",
   "locModeGpsNetwork": "GPS + 网络",
-  "locModeGpsNetworkDesc": "网络辅助，定位更快",
-  "beaconingSection": "信标上报",
+  "locModeGpsNetworkDesc": "网络仅作兜底（GPS 停更时），粗定位不写轨迹",
+  "locModeNetwork": "纯网络",
+  "locModeNetworkDesc": "仅基站 / Wi-Fi，误差百米级；最省电，适合没有 GPS 的设备",
+  "locModeNetworkHint": "纯网络模式下只有基站 / Wi-Fi 定位：误差常在几百米，且不会写进轨迹与历史。",
+  "beaconingSection": "自动上报",
   "beaconIntervalTip": "位置信标的发送间隔，至少 5 秒",
+  "beaconNetInterval": "纯网络上报间隔（秒）",
+  "beaconNetIntervalTip": "纯网络模式用固定间隔；网络定位没有可靠速度，不做智能信标。",
   "beaconContent": "信标上报内容",
   "beaconContentDesc": "随位置信标一起发送",
+  "beaconTripMileage": "本次里程",
+  "beaconTotalMileage": "累计里程",
+  "iosFeatureUnsupported": "iOS 不支持经典蓝牙 / USB 串口链路（仅 MFi 认证配件可用），此功能无法开启。",
   "phoneBattery": "手机电量",
   "locationStatus": "定位状态",
   "relocate": "重新定位",
@@ -1083,13 +2764,13 @@
   "confirmClear": "确认清除",
   "allowLandscape": "允许手机横屏显示",
   "packetParseTest": "数据包解析测试",
-  "packetParseHint": "粘贴原始 APRS 包，如：\nBV2XYZ>APRS,TCPIP*:!3904.25N/11624.44E>Test station",
+  "packetParseHint": "粘贴原始 APRS 包，如： BV2XYZ>APRS,TCPIP*:!3904.25N/11624.44E>Test station",
   "parseAndApply": "解析并应用",
   "oobePasscodeMissing": "Passcode 未填写",
-  "oobePasscodeMissingDesc": "Passcode 是 APRS-IS 登录验证码，用于识别你的呼号。\n\n使用默认值 -1（未验证）虽然可以连接，但将无法正常收发消息与群组。\n\n建议在 https://aprs.cool/AprsPG 输入呼号查询正确 Passcode 后填写。",
+  "oobePasscodeMissingDesc": "Passcode 是 APRS-IS 登录验证码，用于识别你的呼号。默认 -1 可连接，但无法正常收发消息；建议到 https://aprs.cool/AprsPG 查询后填写。",
   "continueAnyway": "仍然继续",
   "fillPasscode": "去填写",
-  "oobeMapFeatureDesc": "高德地图瓦片，查看附近 APRS 台站与轨迹",
+  "oobeMapFeatureDesc": "在线地图瓦片，查看附近 APRS 台站与轨迹",
   "oobeGpsFeatureDesc": "自动获取位置并发送信标到 APRS-IS",
   "oobeMsgFeatureDesc": "与台站收发消息，支持自动应答",
   "oobeIsFeatureDesc": "连接公共服务器，接收全球台站数据",
@@ -1146,9 +2827,10 @@
   "qrLoadFailed": "赞赏码图片加载失败",
   "qrSaveWechat": "长按图片可保存 · 微信扫一扫赞赏",
   "tapAnywhereClose": "点击任意处关闭",
-  "vectorMapLoadFailed": "矢量地图加载失败\n{error}",
+  "vectorMapLoadFailed": "矢量地图加载失败 {error}",
   "loadingVectorMap": "加载矢量地图…",
   "updateChannel": "更新渠道",
+  "updateChannelQinglingHint": "自建镜像通道（清零）",
   "serverReturned": "服务器返回 {code}",
   "invalidResponseData": "返回数据格式错误",
   "noVersionsFound": "没有找到任何版本",
@@ -1157,8 +2839,8 @@
   "connectingEllipsis": "正在连接…",
   "downloadHttpError": "下载失败：HTTP {code}",
   "downloadedBytes": "已下载 {received} / {total}",
-  "androidInstallHelp": "安装包已下载到：\n{path}\n\n点击“安装”后，系统会弹出安装确认框。\n\n若提示“不允许安装未知来源应用”，请到系统设置中允许本应用安装未知应用。",
-  "windowsInstallHelp": "安装包已保存到：\n{path}\n\n点击“立即运行”直接启动安装程序；也可以打开所在目录查看文件。",
+  "androidInstallHelp": "安装包已下载到：{path} 点击「安装」后按系统提示确认；若提示未知来源，请在系统设置里允许本应用安装。",
+  "windowsInstallHelp": "安装包已保存到： {path} 点击“立即运行”直接启动安装程序；也可以打开所在目录查看文件。",
   "openContainingFolder": "打开所在目录",
   "runNow": "立即运行",
   "cannotRunInstaller": "无法启动安装程序，请到所在目录手动打开",
@@ -1166,7 +2848,7 @@
   "openPackageManually": "请在文件管理器中打开安装包",
   "cannotOpenPackage": "无法打开安装包：{error}",
   "installPermissionTitle": "需要允许安装应用",
-  "installPermissionDesc": "检测到系统未允许 APRSlocus 安装应用。\n\n请点击“去设置”，在“安装未知应用”中允许本应用安装应用，然后返回重新安装。",
+  "installPermissionDesc": "检测到系统未允许 APRSlocus 安装应用。 请点击“去设置”，在“安装未知应用”中允许本应用安装应用，然后返回重新安装。",
   "recheck": "重新检查",
   "newVersionTitle": "发现新版本 v{version}",
   "repoLatestTitle": "仓库最新版本 v{version}",
@@ -1530,7 +3212,7 @@
   "settingsStationIdentitySubtitle": "呼号、SSID 与备注",
   "settingsDisplayInfoSubtitle": "我的符号与当前定位",
   "settingsLocSourceSubtitle": "选择坐标来源",
-  "settingsBeaconSubtitle": "发送间隔与上报内容",
+  "settingsBeaconSubtitle": "上报开关、间隔与内容",
   "settingsManualLocSubtitle": "无定位时可手动输入或选点",
   "settingsManualLocHint": "无法自动定位时，可手动输入经纬度或用地图选点，用于信标上报与台站距离计算。",
   "settingsConnStatusSubtitle": "连接状态与信息",
@@ -1555,9 +3237,12 @@
   "deviceFilter": "设备筛选",
   "lookupQrz": "QRZ 呼号",
   "lookupAprsFi": "aprs.fi 位置",
+  "aprsTv": "APRS.tv",
+  "aprsTvInfo": "详情页",
+  "aprsTvMap": "在地图上查看",
   "linkOpenFailed": "无法打开链接",
   "beaconAutoAskTitle": "连接成功，自动上报位置？",
-  "beaconAutoAskDesc": "是否让 APRSlocus 在连接后自动定时上报你的位置（信标）？移动台建议开启；若只想接收消息与看周边台站，可关闭（随时可手动上报一次）。",
+  "beaconAutoAskDesc": "连接后是否自动定时上报位置（信标）？移动台建议开启；只想接收可关闭，之后也能手动上报。",
   "beaconAutoYes": "自动上报",
   "beaconAutoNo": "暂不，仅接收",
   "beaconOffChip": "自动上报已关闭",
@@ -1573,6 +3258,52 @@
   "weatherPanelSub": "和风天气 · 当前位置",
   "weatherRefresh": "刷新",
   "weatherPowered": "数据由和风天气提供 · APRSlocus",
+  "hfTitle": "短波传播",
+  "hfSixMeter": "6m 波段",
+  "hfEs": "Es 偶发 E 层",
+  "hfAurora": "极光",
+  "hfF2": "F2 层",
+  "hfBand": "波段",
+  "hfDay": "日间",
+  "hfNight": "夜间",
+  "hfNow": "现在",
+  "hfSfi": "太阳通量",
+  "hfKp": "地磁 Kp",
+  "hfAIndex": "A 指数",
+  "hfSunspots": "太阳黑子",
+  "hfXray": "X 射线",
+  "hfSolarWind": "太阳风速",
+  "hfGeomag": "地磁",
+  "hfNoise": "底噪",
+  "hfMuf": "最高可用频率",
+  "hfNoData": "暂无短波传播数据：联网后自动获取",
+  "hfUnavailable": "短波传播服务暂时不可用",
+  "hfQGood": "好",
+  "hfQFair": "一般",
+  "hfQPoor": "差",
+  "hfQClosed": "未开通",
+  "hfPowered": "传播数据由 hamqsl.com（N0NBH）提供 · 全球平均，非本地实测",
+  "hfTipStorm": "地磁暴（Kp≥5）：极区短波路径衰减明显，跨极地 DX 基本中断；改走低纬度路径或转本地 VHF/UHF",
+  "hfTipGeomagActive": "地磁较活跃：短波高纬度路径不如平时稳定，DX 通联建议留出更多呼叫时间",
+  "hfTipLowSfi": "太阳活动偏低（SFI<100）：白天高波段（15m/12m/10m）机会少，优先 40m/30m/20m",
+  "hfTipHighSfi": "太阳活动活跃（SFI≥150）：白天高波段（15m/12m/10m）有机会远距离 DX",
+  "hfTipHighNoise": "底噪偏高：弱信号接收困难，建议收窄带宽、降低前置增益，必要时用窄带模式",
+  "hfTipBandGood": "{b} 传播条件好：本时段优先用这一段呼叫",
+  "@hfTipBandGood": {
+    "placeholders": {
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "hfTipBandPoor": "{b} 条件偏差：换到其它波段，或等日落/日出灰线再试",
+  "@hfTipBandPoor": {
+    "placeholders": {
+      "b": {
+        "type": "String"
+      }
+    }
+  },
   "weatherCurLoc": "当前位置",
   "weatherNoLoc": "暂无定位：请在“我的电台”开启位置服务后查看天气",
   "weatherUnavail": "天气服务暂时不可用",
@@ -1802,7 +3533,7 @@
   "chatRecords": "聊天记录",
   "chatRecordsCleared": "聊天记录已清空",
   "deviceCat": "设备",
-  "deviceCatDesc": "电台设备 · 待开放",
+  "deviceCatDesc": "数据来源 · 链路与网关",
   "deviceSettings2": "设备设置",
   "deviceSettingsSubtitle": "连接你的电台设备",
   "underConstruction": "前方施工，尚未开放",
@@ -1824,24 +3555,2500 @@
   "accountHonors": "账号荣誉",
   "achievementsSection": "成就",
   "notLit": "未点亮",
+  "honorCriteriaLine": "获得条件：{c}",
+  "@honorCriteriaLine": {
+    "placeholders": {
+      "c": {
+        "type": "String"
+      }
+    }
+  },
   "badgeFallback": "徽章",
   "honoredBadges": "已点亮 {n}/{m} 徽章",
-  "@honoredBadges": {"placeholders": {"n": {"type": "String"}, "m": {"type": "String"}}},
+  "@honoredBadges": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
   "achievementsProgress": "{n}/{m} 成就",
-  "@achievementsProgress": {"placeholders": {"n": {"type": "String"}, "m": {"type": "String"}}},
+  "@achievementsProgress": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
   "beaconNotConnected": "未连接",
   "beaconWaitingFix": "等待定位",
+  "beaconNeedConfirm": "待确认上报",
+  "reportStartNow": "开始上报",
   "beaconSoon": "即将",
   "beaconNextIn": "距下次上报 {s}",
-  "@beaconNextIn": {"placeholders": {"s": {"type": "String"}}},
+  "@beaconNextIn": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      }
+    }
+  },
   "beaconImminent": "即将上报…",
   "notifConnected": "已连接",
   "notifConnecting": "连接中",
   "notifDisconnected": "未连接",
+  "notifIcomLanConnected": "{name} 已连接",
+  "@notifIcomLanConnected": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "notifIcomLanDisconnected": "{name} 未连接",
+  "@notifIcomLanDisconnected": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "notifOnline": "{n} 在线",
-  "@notifOnline": {"placeholders": {"n": {"type": "String"}}},
+  "@notifOnline": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "notifRx": "收 {n}",
-  "@notifRx": {"placeholders": {"n": {"type": "String"}}},
+  "@notifRx": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
   "notifBeacon": "信标 {v}",
-  "@notifBeacon": {"placeholders": {"v": {"type": "String"}}}
+  "@notifBeacon": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "selectAll": "全选",
+  "deselectAll": "取消全选",
+  "selectedCount": "已选 {n} 项",
+  "@selectedCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteSelected": "删除 ({n})",
+  "@deleteSelected": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "deleteSelectedConfirm": "确定删除选中的 {n} 个会话？此操作不可恢复。",
+  "@deleteSelectedConfirm": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "chatManageHint": "点击会话进行选择，长按也可选中",
+  "conversationsDeleted": "已删除 {n} 个会话",
+  "@conversationsDeleted": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "stationActions": "台站操作",
+  "deleteStation": "删除台站",
+  "deleteStationConfirm": "确定删除台站 {name} 吗？删除后将从台站列表移除；若再次收到其报文会重新出现。",
+  "@deleteStationConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "unfavorite": "取消收藏",
+  "copyCallsign": "复制呼号",
+  "callsignCopied": "呼号已复制",
+  "stationDeleted": "已删除台站",
+  "exportAdif": "导出 ADIF",
+  "exportAdifDesc": "把会话导出为 ADIF，可导入 Log4OM、N3FJP 等日志软件。",
+  "export": "导出",
+  "adifHint": "每条记录只含呼号与首条消息时间（UTC），不含模式与频段",
+  "adifNoSelection": "请先选择要导出的会话",
+  "adifExported": "已导出 {n} 条记录",
+  "adifExportDone": "导出完成",
+  "@adifExported": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "adifExportFailed": "导出失败，请检查存储权限或剩余空间",
+  "adifSavedTo": "已保存到：{path}",
+  "@adifSavedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "adifCopyPath": "复制路径",
+  "adifPathCopied": "路径已复制",
+  "chatShortLabel": "单聊",
+  "adifLogFile": "会话导出为日志文件",
+  "adifOptions": "导出选项",
+  "adifMode": "模式（MODE）",
+  "adifNotWritten": "不写",
+  "adifModePkt": "PKT（数据包，推荐）",
+  "adifModeFm": "FM（语音）",
+  "adifModeData": "DATA（数据）",
+  "adifSubModeAprs": "附加 SUBMODE=APRS",
+  "adifBand": "频段（BAND）",
+  "adifStripSsid": "只写基础呼号（去掉 -SSID）",
+  "adifPreview": "预览（将写出的记录）",
+  "adifModeRequiredHint": "多数日志软件（含 QRZ）要求 MODE，缺少会被拒收",
+  "adifFreq": "频率（FREQ）",
+  "adifFreqHint": "单位 MHz，留空则不写",
+  "adifFreqInvalid": "请输入 MHz 数字，如 144.640",
+  "sysTitle": "系统状态",
+  "sysLinkOff": "未启用",
+  "sysRx": "收 {n}",
+  "@sysRx": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sysTx": "发 {n}",
+  "@sysTx": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sysBeacon": "信标 {t}",
+  "@sysBeacon": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "sysStations": "台站 {n}",
+  "@sysStations": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sysFixOk": "已定位",
+  "sysLinkAudio": "音频",
+  "sysEmpty": "打开 APRSlocus 并连接后，这里会显示台站运行状态",
+  "backupTitle": "备份与恢复",
+  "backupSubtitle": "导出或导入配置与数据",
+  "backupEntryDesc": "打包配置与数据为 JSON 文件",
+  "backupDesc": "备份是 JSON 文本，换机 / 重装可恢复；导入按分组覆盖，不能撤销。",
+  "backupExport": "导出备份",
+  "backupExportDesc": "选择要包含的内容，然后保存为文件或复制到剪贴板",
+  "backupExportToFile": "保存为文件",
+  "backupCopyJson": "复制到剪贴板",
+  "backupExportDone": "备份已导出",
+  "backupExportFailed": "导出失败，请检查存储权限或剩余空间",
+  "backupCopyDone": "备份内容已复制到剪贴板",
+  "backupSavedTo": "已保存到：{path}",
+  "@backupSavedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "backupCatSettings": "设置配置",
+  "backupCatSettingsDesc": "电台、信标、地图、筛选、数据来源、服务器、历史轨迹",
+  "backupCatStations": "台站与联系人",
+  "backupCatStationsDesc": "收藏、手动添加的联系人及其备注",
+  "backupCatMessages": "消息记录",
+  "backupCatMessagesDesc": "单聊消息与已读位置",
+  "backupCatChats": "群聊",
+  "backupCatChatsDesc": "群组、成员与已读状态",
+  "backupCatTranslate": "翻译设置",
+  "backupCatTranslateDesc": "翻译接口、密钥与语言偏好",
+  "backupCatHonors": "成就与荣誉",
+  "backupCatHonorsDesc": "解锁记录、计数与默认徽章",
+  "backupItems": "{n} 项",
+  "@backupItems": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "backupSelectAll": "全选",
+  "backupNoSelection": "请至少选择一个分组",
+  "backupImport": "导入备份",
+  "backupImportDesc": "选择之前导出的 JSON 备份文件",
+  "backupPickFile": "选择备份文件",
+  "backupPaste": "从剪贴板粘贴",
+  "backupPasteEmpty": "剪贴板里没有文本",
+  "backupPreview": "备份内容",
+  "backupFromVersion": "来源版本 {v}",
+  "@backupFromVersion": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "backupExportedAt": "导出时间 {t}",
+  "@backupExportedAt": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "backupImportSelected": "导入所选",
+  "backupImportConfirmTitle": "确认导入？",
+  "backupImportConfirm": "所选分组会被备份里的内容覆盖，且无法撤销。建议先导出一次当前数据。",
+  "backupImported": "已导入 {n} 项",
+  "@backupImported": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "backupSkipped": "跳过 {n} 项（本版本不认识的内容）",
+  "@backupSkipped": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "backupImportNothing": "备份里不包含所选分组的数据",
+  "backupRestartTitle": "导入完成",
+  "backupRestartHint": "数据已写入，重启应用后完全生效（成就、翻译、服务器连接等）。",
+  "backupRestartNow": "退出应用",
+  "backupLater": "稍后",
+  "backupSecurityTip": "备份文件包含呼号、服务器口令与 API 密钥，请妥善保管。",
+  "backupWebHint": "Web 版请用「复制到剪贴板 / 从剪贴板粘贴」导入导出。",
+  "backupErrNotJson": "文件不是有效的 JSON",
+  "backupErrNotBackup": "这不是 APRSlocus 的备份文件",
+  "backupErrSchemaNewer": "备份来自更新版本的 APRSlocus，请先升级应用",
+  "backupErrEmpty": "备份里没有可导入的内容",
+  "backupErrTooLarge": "备份文件超过 32 MB，无法读取",
+  "backupErrRead": "读取备份文件失败",
+  "backupErrUnsupported": "当前平台暂不支持选择文件，请改用剪贴板粘贴",
+  "themeTitle": "主题",
+  "themeEntryDesc": "自定义颜色、图标与文字",
+  "themeSubtitle": "把界面配色、图标与常用文案改成你自己的",
+  "themePresets": "预设与我的主题",
+  "themePresetTag": "预设",
+  "themeActive": "使用中",
+  "themePresetDefault": "默认",
+  "themePresetOcean": "海洋",
+  "themePresetForest": "森林",
+  "themePresetMidnight": "暗夜",
+  "themePresetSunset": "日落",
+  "themePresetContrast": "高对比",
+  "themeBuiltinHint": "预设主题不可修改，复制为我的主题后即可自由编辑",
+  "themeColors": "颜色",
+  "themeColorsDesc": "逐项覆写配色；未修改的项跟随默认",
+  "themeRadius": "卡片圆角",
+  "themeRadiusDesc": "作用于卡片与输入框（小徽标等不受影响）",
+  "themeIcons": "图标",
+  "themeIconsDesc": "为底部页签与设置入口换图标",
+  "themeTexts": "文字",
+  "themeTextsDesc": "覆写常用文案（按钮与错误提示不开放，避免界面变得不可操作）",
+  "themeNew": "新建主题",
+  "themeDuplicate": "复制为我的主题",
+  "themeRename": "重命名",
+  "themeDelete": "删除主题",
+  "themeDeleteConfirm": "删除主题「{name}」？此操作无法撤销。",
+  "@themeDeleteConfirm": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "themeReset": "恢复默认",
+  "themeResetAll": "重置本主题",
+  "themeSaved": "主题已保存",
+  "themeNameHint": "主题名称",
+  "themePickColor": "选择颜色",
+  "themePickIcon": "选择图标",
+  "themePickIconSearch": "搜索图标名（英文）",
+  "themeEditText": "修改文字",
+  "themeTextHint": "留空即恢复默认",
+  "themeIconImport": "从图片导入",
+  "themeIconImportHint": "PNG/JPG/WebP/GIF/BMP/SVG，≤2MB",
+  "themeIconImportDone": "已导入图标：{name}",
+  "@themeIconImportDone": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "themeIconWebHint": "Web 版不支持导入图片，请使用内置图标库",
+  "themeIconErrFormat": "不支持的图片格式（支持 PNG/JPG/WebP/GIF/BMP/SVG）",
+  "themeIconErrTooLarge": "图片超过 2MB，请先压缩",
+  "themeIconErrFailed": "导入图标失败",
+  "themeIconErrUnsupported": "当前平台不支持导入图片",
+  "themeIo": "导入与导出",
+  "themeIoDesc": "主题是 JSON 文本，可以分享给别人，也可以手工编辑",
+  "themeExport": "导出此主题",
+  "themeExportAll": "导出全部主题",
+  "themeImport": "导入主题",
+  "themeImportPaste": "从剪贴板导入",
+  "themeImportDone": "已导入 {n} 个主题",
+  "@themeImportDone": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "themeErrNotJson": "文件不是有效的 JSON",
+  "themeErrNotTheme": "这不是 APRSlocus 主题文件",
+  "themeErrSchemaNewer": "主题来自更新版本的 APRSlocus，请先升级应用",
+  "themeErrEmpty": "文件里没有可用的主题",
+  "themeFixedPrimary": "当前主题已固定主色，请到「主题」页修改",
+  "themeTokenPrimary": "主色",
+  "themeTokenSurface": "卡片表面",
+  "themeTokenBackground": "页面背景",
+  "themeTokenBackgroundSoft": "次层背景",
+  "themeTokenTextPrimary": "主文字",
+  "themeTokenTextSecondary": "次要文字",
+  "themeTokenTextMuted": "弱化文字",
+  "themeTokenDivider": "分隔线",
+  "themeTokenSuccess": "成功/在线",
+  "themeTokenWarning": "警告",
+  "themeTokenDanger": "危险/离线",
+  "themeTokenInfo": "信息/强调",
+  "themeBg": "背景图",
+  "themeBgDesc": "用一张图片做整个界面的底；卡片会自动变得半透明",
+  "themeBgPick": "选择图片",
+  "themeBgReplace": "更换图片",
+  "themeBgRemove": "移除背景图",
+  "themeBgOpacity": "不透明度",
+  "themeBgOpacityDesc": "同时决定遮罩浓度：调高更看见图，也更容易看不清文字",
+  "themeBgBlur": "模糊",
+  "themeBgBlurDesc": "模糊能把照片的细节压掉，让上面的文字更清楚",
+  "themeBgFit": "填充方式",
+  "themeBgFitCover": "铺满",
+  "themeBgFitContain": "完整显示",
+  "themeBgFitStretch": "拉伸",
+  "themeBgFitTile": "平铺",
+  "themeBgNone": "未设置",
+  "themeBgErrTooLarge": "背景图超过 8MB，请先压缩（图标上限是 2MB）",
+  "themeBgLocalOnly": "背景图只存在本机：主题文件里只记录引用，不含图片本身，分享给别人后对方会看到无背景的主题。",
+  "themeBgDisabledHint": "当前主题未使用背景图，界面底为纯色",
+  "themeExportWithImages": "导出时包含图片",
+  "themeExportWithImagesHint": "导出文件会包含图片本体（约 {size}），对方导入后能直接看到同样的背景与图标；文件因此不再适合手工编辑。",
+  "@themeExportWithImagesHint": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "themeExportNoImages": "当前主题没有引用图片，导出文件只含配色与文字",
+  "themeExportClipboardTooBig": "图片较大，无法通过剪贴板传递，请用「导出全部主题」保存为文件",
+  "themeImportImagesSkipped": "有 {n} 张图片未导入（过大或格式不支持）",
+  "@themeImportImagesSkipped": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "backupThemeImagesHint": "备份会包含主题引用的图片本体；不包含时，换机恢复后主题会回退成内置图标",
+  "backupThemeImagesOff": "不含图片：备份更小，但换机恢复后主题会缺少背景与自定义图标",
+  "themeSurface": "卡片表面",
+  "themeSurfaceDesc": "有背景图时，卡片要多透才既看得见图又读得清字",
+  "themeSurfaceAlpha": "不透明度（越低越透）",
+  "themeSurfaceAlphaDesc": "0.85 左右既保留遮盖力又透出一点背景；低于 0.6 文字容易糊",
+  "themeSurfaceNoBg": "当前没有背景图，这一项暂时看不出效果",
+  "themeLayout": "界面松紧与字体",
+  "themeLayoutDesc": "只作用于卡片与输入框的留白，不改各处细节间距",
+  "themeDensity": "松紧",
+  "themeDensityCompact": "紧凑",
+  "themeDensityNormal": "标准",
+  "themeDensityComfortable": "宽松",
+  "themeDensityHint": "改的是卡片内边距；若某项看起来没变，说明那处留白是单独写死的",
+  "themeFont": "字体",
+  "themeFontDefault": "跟随系统",
+  "themeFontSystem": "系统界面字体",
+  "themeFontMono": "等宽",
+  "themeFontHint": "只使用系统已装的字体；某台设备没装时会自动回退，不会变方框",
+  "themeTabs": "强调色",
+  "themeTabsDesc": "入口卡片的渐变色，以及每个页签自己的强调色",
+  "themeUniformAccent": "统一入口卡片配色",
+  "themeAccentFrom": "渐变起始色",
+  "themeAccentTo": "渐变结束色",
+  "themeOverridden": "已自定义",
+  "themeFollowsPrimary": "跟随主色",
+  "themeBgAlign": "对齐",
+  "themeAlignCenter": "居中",
+  "themeAlignTop": "上",
+  "themeAlignBottom": "下",
+  "themeAlignLeft": "左",
+  "themeAlignRight": "右",
+  "themeAlignTopLeft": "左上",
+  "themeAlignTopRight": "右上",
+  "themeAlignBottomLeft": "左下",
+  "themeAlignBottomRight": "右下",
+  "themeBgScale": "缩放",
+  "themeBgScaleDesc": "1.0 = 原始尺寸；放大可用于「只取画面一角」",
+  "themeAuthor": "作者",
+  "themeDescription": "说明",
+  "themeSkinInfo": "皮肤信息",
+  "themeSkinInfoDesc": "分享给别人时，这两项会跟着皮肤一起走",
+  "themeAuthorHint": "你的呼号或昵称",
+  "themeDescHint": "一句话说明这套皮肤",
+  "themePreviewSwatches": "预览色板",
+  "themePresetGraphite": "石墨",
+  "themePresetSakura": "樱花",
+  "themePresetTerminal": "终端",
+  "themePresetAmber": "琥珀",
+  "sysRecentLabel": "最近收到",
+  "audioWavImportAction": "选择 WAV 文件",
+  "audioWavExportToDownloads": "导出到下载目录",
+  "audioWavSavedTo": "已保存到 {path}",
+  "@audioWavSavedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "audioWavCopyPath": "复制路径",
+  "audioWavPathCopied": "路径已复制",
+  "audioWavCanceled": "已取消（未选择文件）",
+  "audioWavVerifyFailed": "导出前的自检失败：生成的音频解不出本报文（请反馈）",
+  "audioWavMobileHint": "Android 导出到「下载 / APRSlocusAudio」，无需填路径；可拷到电脑给 Direwolf 或电台。",
+  "audioWavPickHint": "桌面端请在下方填写 WAV 路径",
+  "audioTxLevel": "发射电平",
+  "audioTxLevelTip": "发射前系统会把媒体音量拉到最大、并暂停麦克风采集；峰值太低或削顶都会让对端解不出",
+  "audioTxPeak": "峰值 {p}% · {sec}s · 前导 {flags} flag",
+  "@audioTxPeak": {
+    "placeholders": {
+      "p": {
+        "type": "int"
+      },
+      "sec": {
+        "type": "String"
+      },
+      "flags": {
+        "type": "int"
+      }
+    }
+  },
+  "audioTxLevelClip": "波形削顶：请把「输出幅度」调到 0.8 以下（削顶会产生谐波）",
+  "audioTxLevelLow": "电平偏低：对方可能解不出，请调高「输出幅度」与设备音量",
+  "audioWiringHint": "接电台请用音频线，手机扬声器在 2200Hz 衰减很大。可用「导出」的 WAV 先验证音频通路。",
+  "packetLimitRf": "整包 {bytes} 字节 · 射频单帧上限 {max} 字节",
+  "@packetLimitRf": {
+    "placeholders": {
+      "bytes": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "packetLimitIs": "整包 {bytes} 字节 · APRS-IS 单行上限 512 字节",
+  "@packetLimitIs": {
+    "placeholders": {
+      "bytes": {
+        "type": "int"
+      }
+    }
+  },
+  "packetTcpipWarning": "含 TCPIP*：射频上会被自动剔除（那是 APRS-IS 的路径）",
+  "packetSent": "已交给链路发送：{line}",
+  "@packetSent": {
+    "placeholders": {
+      "line": {
+        "type": "String"
+      }
+    }
+  },
+  "packetSendFailed": "未发送：{err}",
+  "@packetSendFailed": {
+    "placeholders": {
+      "err": {
+        "type": "String"
+      }
+    }
+  },
+  "tncSerialBaud": "串口线速 (bd)",
+  "tncSerialBaudTip": "串口线与电台数据口必须同速，否则收不到。常见 9600 / 19200 / 38400 / 115200。",
+  "tncSerialBaudHint": "改完线速后需要重新连接才会生效（点「下发参数」会自动重连一次）",
+  "tncSerialBaudBluetooth": "当前绑的是蓝牙设备：蓝牙 SPP 没有波特率概念，此项不生效",
+  "uiMaterial": "界面材质",
+  "uiMaterialDesc": "让卡片、顶栏与弹窗半透明，并在它们背后做真实模糊",
+  "uiMaterialOff": "关闭（实色）",
+  "uiMaterialOffDesc": "表面实色，与旧版完全一致",
+  "uiMaterialGlass": "磨砂玻璃",
+  "uiMaterialGlassDesc": "更透、模糊更强：像 Windows 11 的亚克力（Acrylic）",
+  "uiMaterialMica": "云母",
+  "uiMaterialMicaDesc": "更实、模糊较轻，带一层主色色调：像 Windows 11 的云母（Mica）",
+  "uiMaterialHint": "材质只作用于应用自己的表面（卡片、顶栏、导航栏、弹窗、地图浮层），不是系统窗口的透明。模糊要占显卡：旧机型上可能不如关闭时顺滑。",
+  "uiMaterialBgHint": "当前主题用了背景图：材质不再另画底色，只把顶栏与浮层做成磨砂。",
+  "uiMaterialPreview": "预览",
+  "uiLayout": "界面布局",
+  "uiLayoutDesc": "2.0 把地图当成整个界面的底：其余页面收进底部可上滑的卡片",
+  "uiLayoutClassic": "经典布局（1.0）",
+  "uiLayoutClassicDesc": "宽屏左侧栏 + 窄屏底部导航，与旧版完全一致",
+  "uiLayoutSheet": "地图为基底（2.0）",
+  "uiLayoutSheetDesc": "地图常驻整屏；台站 / 消息 / 数据包 / 设置装进底部可拖拽卡片，上滑或点把手即可展开",
+  "uiLayoutHint": "切换后立即生效，两种布局的设置各自保留；卡片收起时地图上的按钮会自动上移",
+  "linkNotConnected": "未连接",
+  "linkTapForSettings": "点一下查看服务器设置",
+  "uiMaterialGlassFull": "满血磨砂玻璃",
+  "uiMaterialGlassFullDesc": "最透、最糊，而且小组件也一起糊（工具钮 / 图例 / 小提示都有磨砂）， 观感最重，也最吃显卡",
+  "posAccuracy": "位置精度",
+  "locationStill": "静止",
+  "dataSourceAudioShort": "音频",
+  "historyTracks": "历史轨迹",
+  "historyTracksDesc": "按天记录自己的速度与里程，保存在本机",
+  "historyEmpty": "还没有历史轨迹。开始定位并移动后会自动记录。",
+  "historyTotalDistance": "总里程",
+  "historyMaxSpeed": "最高速度",
+  "historyMovingTime": "移动时长",
+  "historyPoints": "轨迹点",
+  "historyClearDay": "删除这一天的记录",
+  "historyCleared": "已删除该天记录",
+  "historyClearAll": "清空全部历史轨迹",
+  "historyClearAllConfirm": "确定要清空全部历史轨迹吗？此操作无法撤销。",
+  "historyClearedAll": "已清空全部历史轨迹",
+  "sensorAssist": "传感器辅助定位",
+  "sensorAssistDesc": "用加速度计判断是否真的在移动、用指南针补正低速航向，让轨迹打点更准（仅 Android 生效）。",
+  "historyTapDay": "点按某一天可查看地图与回放",
+  "historyPlay": "播放",
+  "historyPause": "暂停",
+  "historyReplay": "重播",
+  "historyFollow": "跟随",
+  "locationCoarse": "网络定位（粗）",
+  "locModeNetHint": "网络/基站定位误差常在几百米。为免地图上的「我」来回跳，只有 GPS 停更 5 分钟后才用它兜底。",
+  "tierMinDist": "移动距离 (米)",
+  "tierMinDistHint": "自上次上报以来移动超过这个距离，就补报一次；0 = 关闭（只按间隔）",
+  "orMoveM": "或移动 {dist} m",
+  "@orMoveM": {
+    "placeholders": {
+      "dist": {
+        "type": "String"
+      }
+    }
+  },
+  "tierMinTurn": "航向变化 (度)",
+  "tierMinTurnHint": "转过这个角度就补报一次（可填 10~180）；0 = 关闭。只在行驶中生效（停着不动时航向是噪声）",
+  "orTurnDeg": "或转 {deg}°",
+  "@orTurnDeg": {
+    "placeholders": {
+      "deg": {
+        "type": "String"
+      }
+    }
+  },
+  "inputTapHint": "点击输入",
+  "callCommentEmpty": "未填写 · 点这里输入",
+  "noticeTitle": "公告",
+  "noticeEmpty": "暂无公告",
+  "noticeLoading": "正在获取…",
+  "noticeReadMore": "查看全文",
+  "noticeCached": "缓存 · {ago}",
+  "@noticeCached": {
+    "placeholders": {
+      "ago": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeOfflineCache": "离线缓存 · {time}（联网后会自动更新）",
+  "@noticeOfflineCache": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "timeJustNow": "刚刚",
+  "refresh": "刷新",
+  "noticeEntryDesc": "查看官网发布的最新公告",
+  "ossLicenseSection": "开源与许可",
+  "creditsSection": "致谢名单",
+  "guideTitle": "功能引导",
+  "guideGotIt": "知道了",
+  "guideShowAgain": "重看本页引导",
+  "guideHomeTitle": "主页 · 地图与台站",
+  "guideHomeBody": "点一个台站看它的轨迹与详情；底部按钮把你的位置发出去（需先连接）。",
+  "guideImmersiveTitle": "沉浸地图",
+  "guideImmersiveBody": "全屏看台站：双指缩放、单指拖动，左下角可切换「跟随自己」，左上角返回。",
+  "guideMessagesTitle": "消息",
+  "guideMessagesBody": "输入呼号即可开聊；右上角能建群组、发广播。收不到回复时，先确认顶部已连接。",
+  "guideDeviceTitle": "设备与数据源",
+  "guideDeviceBody": "选数据从哪来（APRS-IS / TNC / 声卡）以及用哪条链路发射。蓝牙 TNC 要先去「设备」子页配对。",
+  "guideSettingsTitle": "设置",
+  "guideSettingsBody": "八类入口：电台、信标、连接、显示、设备、数据、高级、更新。改完的设置立刻生效，不需要重启。",
+  "guideOfflineMapTitle": "离线地图",
+  "guideOfflineMapBody": "框选一块区域下载瓦片，没网也能看地图。下载可随时暂停，之后接着下。",
+  "guideLogTitle": "系统日志",
+  "guideLogBody": "收发包与链路事件都记在这里。排查问题时先看这儿，右上角可以复制全部日志。",
+  "guideBackupTitle": "备份与恢复",
+  "guideBackupBody": "导出设置文件，换机后一键恢复。瓦片与翻译缓存不在备份内，需要重新下载。",
+  "guideExportAdifTitle": "导出 ADIF",
+  "guideExportAdifBody": "把收到的台站位置导成 ADIF 文件，供日志软件导入。可选时间范围与模式。",
+  "guidePacketsTitle": "数据包",
+  "guidePacketsBody": "原始收发报文列表，用来核对解析结果。点一行可以看到完整内容。",
+  "guideResetRow": "重新查看功能引导",
+  "guideResetTitle": "重新查看功能引导？",
+  "guideResetConfirm": "清空「已看过」记录，各页顶部的小提示卡会再出现一次。",
+  "guideResetButton": "重新显示",
+  "guideResetDone": "功能引导已重置",
+  "guideStationsTitle": "台站列表",
+  "guideStationsBody": "收到的台站都在这里，可搜索、排序、按距离筛选；列表与地图共用同一份筛选条件。",
+  "guideTrackHistoryTitle": "轨迹回放",
+  "guideTrackHistoryBody": "按日期回放某个台站当天走过的路线，拖动时间轴可以看每一段。",
+  "guideThemeTitle": "主题与界面",
+  "guideThemeBody": "换配色、背景图、界面材质与缩放；改完立刻生效，可以在同一页对比。",
+  "guideTranslateTitle": "翻译",
+  "guideTranslateBody": "设置聊天自动翻译的目标语言与接口。没配接口时不会翻译，这里会说明怎么配。",
+  "guideAudioTitle": "声卡 TNC",
+  "guideAudioBody": "用耳机口 / 声卡收发 AFSK 报文：选音频设备、调音量与增益，先「测试音」再连接。",
+  "guideTncDeviceTitle": "蓝牙 TNC",
+  "guideTncDeviceBody": "搜索并配对蓝牙 TNC；配对后回到「链路」页把它选作数据来源。",
+  "guidePkwdwplTitle": "航点 连接器",
+  "guidePkwdwplBody": "通过串口读取电台输出的航点语句（$PKWDWPL / $GPWPL）：选端口与波特率，连上后地图上会出现对方台站。",
+  "guideMoreInSettings": "之后可在「设置 → 重新查看功能引导」里再看",
+  "beaconCoarseFix": "网络定位中 · 暂不自动上报",
+  "beaconCoarseHint": "当前是网络定位（误差常达几百米），自动上报已暂停，GPS 恢复后继续。",
+  "locationGarmin": "佳明 LiveTrack",
+  "hrCardTitle": "心率",
+  "hrCardSubtitle": "蓝牙心率带（标准心率服务），可随信标一起上报",
+  "hrIncludeInBeacon": "信标附带心率",
+  "hrIncludeHint": "开启后在位置备注里加 HR=nn；没有读数时不发 HR=0，避免被当成「心率 0」。",
+  "hrConnected": "已连接 {name}",
+  "hrWaitReading": "等待读数（把心率带贴紧皮肤）",
+  "hrSearch": "搜索心率设备",
+  "hrScanning": "正在搜索…",
+  "hrStopScan": "停止搜索",
+  "hrNoDevice": "没有找到心率设备。确认心率带正在广播（多数胸带贴上电极片就开始广播），并让它离手机近一些。",
+  "hrConnect": "连接",
+  "hrDisconnect": "断开",
+  "hrForget": "忘记该设备",
+  "hrNotSupported": "本机不支持蓝牙心率（该功能在 Android / iOS 版提供）",
+  "hrConflictWithTnc": "这个设备正被 TNC / 航点 的蓝牙链路使用，不能同时当心率带",
+  "hrStrapHint": "支持标准心率服务（0x180D）的胸带 / 臂带都行，如 Polar H10、Garmin HRM。心率走 BLE，与 TNC 不冲突。",
+  "garminCardTitle": "佳明 LiveTrack",
+  "garminCardSubtitle": "把佳明手表的活动实时位置接进来，随信标上报",
+  "garminUrlLabel": "分享链接",
+  "garminPaste": "从剪贴板粘贴",
+  "garminStart": "开始追踪",
+  "garminStop": "停止追踪",
+  "garminRunning": "追踪中",
+  "garminStats": "已转发 {n} 个点 · 最后更新 {t}",
+  "garminBadUrl": "链接格式不对。请粘贴完整的 LiveTrack 分享链接（含 /session/…/token/…）",
+  "garminNoPoints": "还没有取到点。活动可能刚开始，或链接已过期。",
+  "garminError": "抓取失败：{error}",
+  "garminHowTo": "在佳明 Connect App 打开活动 → 分享 → 选「APRSlocus」，链接会自动填入并开始追踪；也可手动粘贴。",
+  "garminSharedToast": "已收到佳明分享链接",
+  "garminOpen": "去设置",
+  "garminWebUnsupported": "Web 版不支持（浏览器的跨域限制），请在 Android / Windows 版使用",
+  "hrForTncNote": "心率带与 TNC 用的是两套蓝牙（BLE / 经典），可以同时连接",
+  "garminUrlHint": "livetrack.garmin.com/session/…/token/…",
+  "beaconGarminSource": "佳明 LiveTrack 上报中",
+  "beaconGarminNext": "佳明上报 · {s} · ❤{hr}",
+  "@beaconGarminNext": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      },
+      "hr": {
+        "type": "String"
+      }
+    }
+  },
+  "posSourceLabel": "位置来源",
+  "hrSourceLabel": "心率来源",
+  "ownSourcePhoneGps": "手机 GPS",
+  "positionBeaconDetail": "位置信标 · 网格 {grid} · {detail}",
+  "beaconAttachedHr": "心率 {hr}",
+  "beaconAttachedNone": "未附带心率",
+  "@positionBeaconDetail": {
+    "placeholders": {
+      "grid": {
+        "type": "String"
+      },
+      "detail": {
+        "type": "String"
+      }
+    }
+  },
+  "@beaconAttachedHr": {
+    "placeholders": {
+      "hr": {
+        "type": "String"
+      }
+    }
+  },
+  "posSourceIdle": "未追踪（未启动定位）",
+  "ownSourceGarminLive": "追踪中（手机 GPS 已让位）",
+  "ownSourceGarminStale": "链接有效，但佳明没有新点（暂时用不到）",
+  "ownSourceHrIdle": "未连接（点一下连接心率带）",
+  "hrLineHr": "心率 {hr}",
+  "@hrLineHr": {
+    "placeholders": {
+      "hr": {
+        "type": "String"
+      }
+    }
+  },
+  "garminShareNoLink": "分享的内容里没有找到佳明 LiveTrack 链接",
+  "hrFromGarmin": "心率来自佳明 LiveTrack（手表）",
+  "sourceMovedHint": "电台链路（TNC、WLAN 电台、声卡）在「设置 → 设备」里启用",
+  "posSourcePrecedence": "同时可用时的优先级：模拟/手动位置 › 外接 GPS 模块 › 佳明（手表有实时数据时）› 手机 GPS",
+  "posSourceUsing": "当前使用：{src}",
+  "posSrcSim": "模拟/手动位置",
+  "posSrcGarmin": "佳明 LiveTrack",
+  "posSrcPhone": "手机 GPS",
+  "posSrcNone": "未定位",
+  "@posSourceUsing": {
+    "placeholders": {
+      "src": {
+        "type": "String"
+      }
+    }
+  },
+  "garminNotStarted": "未开启追踪",
+  "garminAutoFilled": "已自动填入分享链接",
+  "garminLinkOk": "链接有效",
+  "beaconForceCoarse": "强制接受网络定位自动上报",
+  "beaconForceCoarseHint": "默认不开：网络定位误差常达几百米，自动发出去等于误报坐标。没有 GPS 的设备才建议打开。",
+  "beaconCoarseForced": "网络定位（粗）· {s}",
+  "beaconCoarseForcedNote": "正在用网络定位（粗）上报",
+  "@beaconCoarseForced": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      }
+    }
+  },
+  "advancedMenu": "高级设置",
+  "aprsStatus": "独立状态报文",
+  "aprsStatusHint": "这里发一条独立的状态报文（> 开头、不含坐标、不影响位置），与上面备注是两条报文。留空用内置在线帧。",
+  "beaconAltLabel": "高度（米，留空跟随定位）",
+  "beaconAltNone": "随定位自动发送 · 当前没有海拔",
+  "beaconAltTip": "填了用手填海拔，留空跟随定位。发送时按英尺编成 /A=aaaaaa，与 PHG 的天线高度不是一个量。",
+  "beaconAltWillSend": "当前将发出：",
+  "beaconAntHeightLabel": "天线高度（英尺）",
+  "beaconGainLabel": "增益（dB）",
+  "beaconPhgPreview": "报文中将包含：{phg}",
+  "@beaconPhgPreview": {
+    "placeholders": {
+      "phg": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconPhgTip": "功率 / 天线高度 / 增益同属一个 PHG 字段，填一项就一起发出。功率按实际值取最大档，不要虚报。",
+  "phgTitle": "PHG 天线信息",
+  "phgPower": "功率",
+  "phgHeight": "天线高度",
+  "phgGain": "增益",
+  "phgDirection": "方向",
+  "phgOmni": "全向",
+  "beaconPowerLabel": "功率（瓦）",
+  "txButton": "发射",
+  "txPartPosition": "位置报文",
+  "txPartStatus": "状态报文",
+  "txSent": "已发射：{parts}",
+  "@txSent": {
+    "placeholders": {
+      "parts": {
+        "type": "String"
+      }
+    }
+  },
+  "txNoFixKeptStatus": "已发射：{parts}（还没有定位，带 PHG 的位置报文没能发出）",
+  "connStatusSent": "已连接 · 状态报文已发送 ({call})",
+  "connTncStatusSent": "TNC 已连接 · 状态报文已发送 ({arg})",
+  "connAudioStatusSent": "音频已发射 · 状态报文已发送 ({call})",
+  "@txNoFixKeptStatus": {
+    "placeholders": {
+      "parts": {
+        "type": "String"
+      }
+    }
+  },
+  "@connStatusSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@connTncStatusSent": {
+    "placeholders": {
+      "arg": {
+        "type": "String"
+      }
+    }
+  },
+  "@connAudioStatusSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "codeContribution": "贡献代码",
+  "historyCharts": "折线图",
+  "historyChartsShow": "显示折线图",
+  "historyChartsHide": "隐藏折线图",
+  "historyChartHr": "心率",
+  "historyChartSpeed": "速度",
+  "historyChartDist": "里程",
+  "audioOutDevice": "播放设备",
+  "audioInDevice": "采集设备",
+  "audioDeviceDefault": "系统默认",
+  "audioDeviceHint": "设备已保存；重新连接音频链路后生效",
+  "tncTxSerial": "发射串口",
+  "tncTxSerialDefault": "与接收同一个",
+  "tncTxSerialHint": "已保存。默认与接收共用一个口；分开口可避免 Windows 上读写争用同一 COM 口。",
+  "beaconBarStyle": "上报状态栏",
+  "beaconBarClassic": "经典",
+  "beaconBarDetailedOption": "详细",
+  "beaconBarStyleTip": "经典＝一行（状态 + 立即上报）；详细＝多一行判据：当前档位、还差多少秒、距离打点还差多少米、转弯还差多少度，并每秒刷新一次。",
+  "beaconBarTierNetwork": "网络定位固定间隔",
+  "beaconBarTierSmart": "智能档",
+  "beaconBarTierSmartFrom": "智能档 · ≥{speed} km/h",
+  "@beaconBarTierSmartFrom": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarTierFixed": "固定间隔",
+  "beaconBarTimeLeft": "时间 {time}",
+  "@beaconBarTimeLeft": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarDistLeft": "距离 {dist}",
+  "@beaconBarDistLeft": {
+    "placeholders": {
+      "dist": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarTurnLeft": "转弯 {cur}° / {need}°",
+  "@beaconBarTurnLeft": {
+    "placeholders": {
+      "cur": {
+        "type": "String"
+      },
+      "need": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarTurnLowSpeed": "转弯待机 · 需 ≥{speed} km/h",
+  "@beaconBarTurnLowSpeed": {
+    "placeholders": {
+      "speed": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconBarTurnWait": "转弯待机 · {time} 后可判",
+  "@beaconBarTurnWait": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "netSymbol": "网络定位时的台站图标",
+  "netSymbolHint": "纯网络定位的点可能偏几百米到几公里，换一个图标能让别人一眼看出「这是网络标的位」。默认跟随「我的符号」。",
+  "netSymbolFollow": "跟随我的符号",
+  "extGpsStandby": "外置 GPS 优先时手机 GPS 待机",
+  "extGpsStandbyTip": "外置 GPS 在推数据时停掉手机定位省电；外置失效会自动切回手机 GPS。",
+  "sponsorEntry": "赞助与鸣谢",
+  "sponsorEntryDesc": "名单与赞助方式（服务器与地图流量都靠它）",
+  "connectingGitHub": "正在连接 GitHub",
+  "expandNotes": "展开全部",
+  "collapseNotes": "收起",
+  "hrAlarmCard": "心率异常告警",
+  "hrAlarmCardSub": "读数越界时弹警告，可一键拨号或向附近台站求助",
+  "hrAlarmEnabled": "启用异常告警",
+  "hrAlarmEnabledTip": "只提醒，不代替你行动：拨号与发求助都必须你亲手按（误报的代价不对称）。判定用的是实时读数，读数过期时不会报警。",
+  "hrAlarmHighLabel": "上限（bpm）",
+  "hrAlarmHighTip": "读数达到或超过它即告警。取值 80~240。这是「明显不正常」而非运动区间，普通运动心率不该设在 150 以下。",
+  "hrAlarmLowLabel": "下限（bpm）",
+  "hrAlarmLowTip": "读数达到或低于它即告警（取值 20~100）。静息心率偏低的人应向医生确认后再改这个值。",
+  "hrAlarmTelLabel": "紧急号码",
+  "hrAlarmTelTip": "告警时「拨打」用这个号码，默认 120。不同地区/场景可以改成 112 或队友的号码。",
+  "hrAlarmTitle": "心率异常",
+  "hrAlarmBody": "检测到心率 {bpm} bpm，超出设定范围 {low}~{high}。不适请拨打急救电话，或向附近 100 公里内的台站求助。",
+  "@hrAlarmBody": {
+    "placeholders": {
+      "bpm": {
+        "type": "String"
+      },
+      "low": {
+        "type": "String"
+      },
+      "high": {
+        "type": "String"
+      }
+    }
+  },
+  "hrAlarmDismiss": "我没事",
+  "hrAlarmCall": "拨打急救电话",
+  "hrAlarmSendNearby": "向附近台站求助",
+  "hrAlarmNoDialer": "这台设备不能打电话",
+  "hrAlarmNoNearby": "附近 100 公里内没有已知台站",
+  "hrAlarmSendConfirmTitle": "确认发送求助",
+  "hrAlarmSendConfirmBody": "将向最近的 {n} 个台站各发一条消息： {calls} 这些消息会出现在对方的手机上，请确认后再发。",
+  "@hrAlarmSendConfirmBody": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "calls": {
+        "type": "String"
+      }
+    }
+  },
+  "hrAlarmSent": "已向 {n} 个台站发出求助",
+  "@hrAlarmSent": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "hrAlarmNotif": "心率异常 {bpm} bpm",
+  "@hrAlarmNotif": {
+    "placeholders": {
+      "bpm": {
+        "type": "String"
+      }
+    }
+  },
+  "locExtGpsActive": "外置 GPS 供位 · 手机 GPS 已待机",
+  "locExtGpsLost": "外置 GPS 已失效 · 改用手机 GPS",
+  "locPhoneGpsActive": "手机 GPS 已接管",
+  "linkNoServer": "还没填服务器地址 · 点一下去设置里填",
+  "linkNoPasscode": "还没填验证码 · 点一下去设置里填",
+  "lifeGuard": "生命守护",
+  "lifeGuardSubtitle": "心率异常告警与求助入口",
+  "lifeGuardEntryDesc": "心率异常时告警、拨打急救、向附近台站求助",
+  "lifeGuardBeta": "测试功能",
+  "lifeGuardIntroTitle": "这是什么",
+  "lifeGuardIntroBody": "连接心率设备后，读数越过上下限会告警并弹系统通知。告警里可拨打急救电话，或向附近台站求助，两者都需要你亲手按。",
+  "lifeGuardCondTitle": "开启条件",
+  "lifeGuardCondSubtitle": "满足这些条件它才会说话",
+  "lifeGuardCondBody": "条件：开关已开、心率设备在推数据、读数越过上下限、距上次告警超过 3 分钟。读数过期不报警。",
+  "lifeGuardNearbyNote": "「向附近台站求助」只在告警里手动触发：给 100 公里内最近 5 个台站各发一条求助短信，发送前再确认一次。",
+  "lifeGuardMovedHint": "已移到「设置 → 生命守护」",
+  "hrAlarmCurrent": "当前生效",
+  "hrAlarmRangeNote": "上限 80~240、下限 20~100。这是「明显不正常」的线，不是运动区间。",
+  "beaconIncludeSteps": "步数",
+  "stepsTodayLabel": "今日步数",
+  "stepsCount": "{n} 步",
+  "@stepsCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "stepsUnsupported": "这台设备没有计步传感器",
+  "stepsNeedPermission": "需要授权才能读取",
+  "stepsGrant": "授予「身体活动」权限",
+  "stepsGranted": "已授权，开始计步",
+  "stepsDenied": "未授权，步数读不到",
+  "stepsHint": "步数来自手机计步传感器，可随信标发出（STEPS=），对方也是 APRSlocus 就能在排行榜看到你。",
+  "sportRank": "运动排行榜",
+  "sportRankDesc": "今日步数排行（基于信标里的 STEPS=）",
+  "sportRankToday": "今日",
+  "sportRankEmpty": "今天还没收到带步数的 APRSlocus 信标。",
+  "sportRankNote": "排名只统计本机收到的报文，且对方信标里要开着「步数」，所以这是「我听得到的邻居」排行，不是全网。",
+  "sportRankNoSteps": "未附带步数",
+  "sportRankMe": "我",
+  "sportRankEntryDesc": "今日步数排行（只统计本机收到的报文）",
+  "sportRankGateTitle": "要先自己打开才看得到",
+  "sportRankGateSubtitle": "这是一份互相可见的榜单",
+  "sportRankGateBody": "榜单上的数字来自别人主动发出的 STEPS=。这里改成互相可见：你开了上传，才看得到别人的。",
+  "sportRankGateWhatSent": "打开后信标备注里多一个 STEPS=<今天步数>，对方也是 APRSlocus 才看得懂。",
+  "sportRankGateEnable": "打开上传，查看榜单",
+  "downloadAlreadyRunning": "已经有一个下载在进行",
+  "downloadCancel": "取消下载",
+  "downloadCanceled": "已取消下载",
+  "downloadBackgroundHint": "可以离开这一页或把应用切到后台，下载会继续（进度也在通知栏里）。但应用进程被系统结束时会中断。",
+  "notifUpdateDownload": "正在下载更新 {tag} · {pct}%",
+  "@notifUpdateDownload": {
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      },
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "notifUpdateReady": "更新包已下载 · 打开更新页安装",
+  "notifUpdateFailed": "更新包下载失败",
+  "sportRankGateNoSensor": "这台设备没有计步传感器：打开也发不出步数，只是让你能看别人的榜单。",
+  "stepsWaiting": "等待步数数据 · 走几步就会出现",
+  "crashCard": "碰撞与摔倒检测",
+  "crashCardSub": "用手机加速度判断，检测到就提醒（测试）",
+  "crashEnabled": "启用碰撞/摔倒提醒",
+  "crashHowItWorks": "摔倒：先失重（总加速度接近 0）、落地冲击、之后 12 秒几乎不动。碰撞：没有失重，冲击要约两倍灵敏度，再加 12 秒不动。只看单个尖峰会把手放桌上、过减速带都算进去，所以加了这些条件。",
+  "crashNoSensor": "这台设备没有加速度计，检测不了",
+  "crashPending": "检测到冲击，正在观察",
+  "crashFalsePositive": "会误报：过减速带后正好停了 12 秒就满足判据。按「我没事」即可。",
+  "crashAlarmTitle": "检测到疑似碰撞或摔倒",
+  "crashAlarmBody": "检测到强烈冲击后一直没有明显移动（约 12 秒）。如果你没事，按「我没事」；如果无法行动，请拨打急救电话，或向附近 100 公里内的台站求助。这是启发式判断，不是工程级检测。",
+  "crashNotif": "生命守护：检测到疑似碰撞",
+  "icomLanTitle": "WLAN 电台直连",
+  "icomLanEnable": "启用 WLAN 电台直连",
+  "icomLanHost": "电台 IP",
+  "icomLanPort": "控制端口",
+  "icomLanUsername": "用户名（Network User）",
+  "icomLanPassword": "密码（Network User）",
+  "icomLanHint": "在电台 WLAN 设置里开启遥控并设用户名 / 密码，手机与电台上同一网段；音频固定 12000 Hz。",
+  "codeContributionIcomLan": "WLAN 电台直连",
+  "honorCelebrateTitle": "恭喜获得新荣誉",
+  "honorCelebrateOk": "太棒了",
+  "confirmSendToGroup": "确认发送到 {group}？",
+  "@confirmSendToGroup": {
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "confirmInviteMember": "确认邀请 {call} 加入群聊？",
+  "@confirmInviteMember": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "confirmCreateGroup": "确认创建群聊并向 {n} 位成员发出邀请？",
+  "@confirmCreateGroup": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "choosePackage": "选择安装包",
+  "pkgRecommended": "推荐",
+  "choosePackageHint": "64 位包给绝大多数手机（应用内更新也用它）；_armeabi-v7a 是 32 位老机型；_x86_64 只用于模拟器 / Chromebook。",
+  "lifeGuardStrongHint": "告警走高优先级系统通知（响铃 / 震动 / 锁屏横幅），请允许本应用通知并关闭免打扰。",
+  "crashSensitivity": "检测灵敏度",
+  "crashSensGentle": "灵敏",
+  "crashSensStandard": "标准",
+  "crashSensFirm": "抗颠簸",
+  "crashSensHint": "决定多大的冲击才算数：摔倒按阈值，碰撞要求约两倍。骑车颠簸用「抗颠簸」，默认「标准」。",
+  "crashFallAlarmTitle": "检测到疑似摔倒",
+  "crashFallAlarmBody": "手机先自由落体、随后落地冲击，再之后约 12 秒没有明显移动。若你没事按「我没事」；无法行动就拨打急救电话，或向附近 100 公里内的台站求助。这是启发式判断。",
+  "crashKindHint": "摔倒通常先失重、再落地冲击；碰撞没有失重，冲击要约两倍阈值才认。两者处理方式相同。",
+  "stationRetention": "台站保留天数",
+  "stationRetentionTip": "超过这个天数没再听到的台站，会在启动时自动清理。0 = 关闭自动清理（仍可手动清理）。",
+  "pruneOldData": "清理过时台站",
+  "pruneOldDataDesc": "按天数清理长期没再听到的台站，只留下还有用的",
+  "pruneHint": "只清理普通台站；收藏与手动添加的台站会保留。清理不可恢复。",
+  "pruneNone": "没有需要清理的台站",
+  "pruneConfirm": "将清理 {n} 天没有再听到的 {m} 个台站（收藏 / 手动添加的会保留），此操作不可恢复。",
+  "pruneDone": "已清理 {n} 个过时台站",
+  "retentionOff": "未启用自动清理（保留天数为 0）；可手动清理，或先设置保留天数",
+  "@pruneConfirm": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "@pruneDone": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "prunePreview": "将清理 {n} 个",
+  "@prunePreview": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "nDays": "{n} 天",
+  "retentionDaysOff": "关闭（不自动清理）",
+  "pruneWithin": "清理多少天前的台站",
+  "pruneWithinTip": "手动清理使用的天数，与上面的自动清理保留天数相互独立，选几天就只清掉「这么多天没再听到」的普通台站。",
+  "prunePickDays": "请先选择天数",
+  "factoryReset": "清除所有数据并重新初始化",
+  "factoryResetDesc": "连呼号与所有设置一起清除，重新运行首次引导",
+  "factoryResetIntro": "把本应用恢复到「刚安装」的状态：",
+  "factoryResetCallsign": "呼号与 SSID",
+  "factoryResetSettings": "服务器、信标、界面等全部设置",
+  "factoryResetWarn": "此操作不可恢复，且会重新运行首次引导。建议先导出一次备份。",
+  "factoryResetButton": "清除所有数据并重新初始化",
+  "factoryResetConfirm": "将清除呼号、服务器、信标与界面等全部设置，以及台站、消息、日志、轨迹等全部数据，然后重新运行首次引导。此操作不可恢复。",
+  "@nDays": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "reportActions": "上报",
+  "reportNow": "立即上报",
+  "reportAutoStart": "开启自动上报",
+  "reportAutoStop": "停止自动上报",
+  "reportTagAuto": "自动",
+  "reportTagOnce": "单次",
+  "reportStatusAuto": "自动上报中",
+  "reportStatusOnce": "单次上报",
+  "reportToggleHint": "点一下切换：自动上报＝按间隔 / 距离 / 转弯自动发射；单次上报＝只有点「立即上报」才发射（两者都可以随时手动发一次）。",
+  "reportRfEnabledToast": "已开启射频信标并开始自动上报",
+  "reportEnabledToast": "已开启自动上报",
+  "reportDisabledToast": "已停止自动上报，改为仅单次上报",
+  "autoReportEntryHint": "开关随时可在主界面改：地图左下/底部的「自动 / 单次」按钮点一下即切换，旁边「立即上报」立即发一次。",
+  "backupTracks": "包含 {n} 天的历史轨迹",
+  "@backupTracks": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sendPositionBeacon": "发射位置信标",
+  "strategyMap": "策略地图",
+  "strategyMapHint": "与同群队友共享标点、路线与集合点（经 APRS 消息）",
+  "strategyPickGroup": "选择群组",
+  "strategyNeedGroup": "请先加入或选择一个群组",
+  "strategyNoGroup": "先加入一个群组才能使用策略地图",
+  "strategyAddPoint": "标点",
+  "strategyAddLine": "划线",
+  "strategyAddCircle": "画圈",
+  "strategyAddRally": "集合点",
+  "strategyNavigate": "导航",
+  "strategyEditInfo": "编辑信息",
+  "strategyDeleteItem": "删除",
+  "strategyClearAll": "清空图层",
+  "strategyClearConfirm": "清空本群共享的全部标点、路线与集合点？此操作会同步给所有队友。",
+  "strategyLabel": "名称",
+  "strategyLabelHint": "为这个点起个名（可选）",
+  "strategyRadius": "半径（米）",
+  "strategyRadiusHint": "半径（米），例如 800",
+  "strategySend": "共享",
+  "strategyShared": "已共享到群",
+  "strategyEmpty": "图层还是空的，用下方工具放一个标点或集合点。",
+  "strategySnapshot": "同步",
+  "strategyLineHint": "依次点击地图放点（至少 2 个），点「完成」结束",
+  "strategyNeedTwoPoints": "划线至少需要两个点",
+  "strategyItemOf": "由 {call} 共享",
+  "@strategyItemOf": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "strategyPan": "平移",
+  "strategySendFailed": "已显示，但未发送成功（请检查连接）",
+  "strategyTeammates": "队友位置",
+  "strategyTeammateOf": "{call} 的位置",
+  "strategyColor": "颜色",
+  "strategyColorDefault": "默认",
+  "strategySeeInMap": "点击查看策略地图",
+  "strategySharedItem": "{call} 共享了一个{kind}",
+  "@strategyTeammateOf": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@strategySharedItem": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      },
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "strategyRetry": "重发未确认",
+  "strategyRetryAll": "重发全部",
+  "strategyAckPending": "{n} 帧未被确认（射频丢包时点重发）",
+  "strategyAckOk": "队友已确认收到",
+  "strategyRetryNone": "没有未确认的帧",
+  "@strategyAckPending": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "groupRfNotice": "射频模式：群聊与策略帧都按广播发送，队友守听同一频段即可收到。策略帧需队友回执确认，丢包时在策略地图页点重发。",
+  "chatNeedConnect": "未连接服务器，无法发送；请先连接数据来源。",
+  "strategyUpdatedItem": "{call} 更新了{kind}",
+  "strategyDeletedItem": "{call} 删除了{kind}",
+  "strategyClearedMsg": "{call} 清空了共享图层",
+  "@strategyUpdatedItem": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      },
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "@strategyDeletedItem": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      },
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "@strategyClearedMsg": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "sendLocation": "发送位置点",
+  "needFixToSendLocation": "还没有定位，暂时无法发送位置点",
+  "msgLocation": "位置点",
+  "locationTapToView": "点击在地图查看",
+  "locationPickTitle": "选点发送位置点",
+  "locationPickHint": "在地图上点击要发送的坐标",
+  "locationMyPos": "我的位置",
+  "locationSendTo": "发送给 {call}",
+  "@locationSendTo": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "chatMore": "更多",
+  "stationTapToView": "点击查看台站",
+  "locationPickStations": "选择台站",
+  "locationSearchHint": "搜索呼号 / 别名",
+  "locationNoStation": "没有匹配的台站",
+  "locationPrevPage": "上一页",
+  "locationNextPage": "下一页",
+  "shareStation": "分享台站",
+  "shareStationPick": "发送到哪个会话？",
+  "shareStationSent": "已分享 {call}",
+  "locationPageInfo": "第 {n} / {m} 页",
+  "@locationPageInfo": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "m": {
+        "type": "String"
+      }
+    }
+  },
+  "@shareStationSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "packetSource": "来源",
+  "packetSrcLocal": "本机",
+  "packetSrcAprsIs": "APRS-IS",
+  "packetSrcTnc": "TNC",
+  "packetSrcAudio": "声卡",
+  "packetSrcK10": "K10",
+  "packetSrcPkwdwpl": "Kenwood",
+  "audioTxAmplitude": "输出幅度（0.05~1.0）",
+  "audioTxAmplitudeTip": "发射波形幅度。削顶会毁掉频谱，过低对端收不到。默认 0.6，接电台先试 0.5~0.7。",
+  "audioTxSourceRow": "发射来源",
+  "audioTxSourceYes": "是本链路",
+  "audioTxNotSourceWarn": "音频链路已连上，但发射来源不是它：消息与信标会从「{src}」发出。",
+  "@audioTxNotSourceWarn": {
+    "placeholders": {
+      "src": {
+        "type": "String"
+      }
+    }
+  },
+  "audioTxPttHint": "音频链路不按 PTT，只播放 AFSK。要发射需电台自身键控：VOX 或支持 PTT 的数据线。",
+  "updateChannelAliyunHint": "⚠️ 由开发团队付费，请少量使用 🙏",
+  "connectingAliyun": "正在通过阿里云 OSS 检查更新 ☁️",
+  "icomAudioSampleRate": "音频采样率",
+  "icomAudioFmtValue": "12000 Hz (LPCM 16-bit 单声道)",
+  "icomLanHotspotRoutingHint": "连上电台热点后，电台数据会绑定到 Wi-Fi 局域网，移动数据仍用于 APRS-IS 上网。",
+  "posSrcSpp": "外接 GPS 模块",
+  "locationExtGps": "外接 GPS（蓝牙）",
+  "dataSourceNmeaGps": "外接 GPS（蓝牙）",
+  "dataSourceNmeaGpsDesc": "读取 GPS 模组输出的 NMEA 0183 定位语句，作为本机位置来源（只收不发）",
+  "dataSourceNmeaGpsHint": "这条链路供的是本机位置（不是别人的报文）：接上后位置优先用它，模组断流 30 秒后自动交回手机 GPS",
+  "extGpsDeviceTitle": "外接 GPS",
+  "extGpsDeviceDesc": "蓝牙 SPP / 串口上的 NMEA 0183 位置来源",
+  "extGpsBindTitle": "设备与连接",
+  "extGpsBindSubtitle": "扫描已配对设备并绑定（蓝牙权限与其它链路共用）",
+  "extGpsTip": "接上后位置优先用模组（常架在车顶或窗外，比手机与手表准）；拿不到新定位 30 秒后自动交回手机 GPS。",
+  "extGpsReadOnly": "只收不发：模组只输出位置，不参与发射",
+  "extGpsStatTitle": "定位接收",
+  "extGpsStats": "已收定位 {rx} 条",
+  "extGpsStatNoFix": "语句有效但还没定上",
+  "extGpsStatMismatch": "校验和不符",
+  "extGpsStatRejected": "丢弃/无效语句",
+  "extGpsStatIgnored": "其它 NMEA 语句（已忽略）",
+  "extGpsSatellites": "卫星",
+  "extGpsAccuracy": "精度",
+  "extGpsWaitingFix": "已连接，正在搜星（还没有一次可用定位）",
+  "extGpsSilent": "已连接，但没有收到任何语句（查供电 / 是否被别的应用占着）",
+  "extGpsLogEmpty": "暂无外接 GPS 日志",
+  "ownSourceExtGpsLive": "外接模块供位（手机 GPS 已让位）",
+  "deviceInUseByOther": "已被其它链路占用，不能重复绑定",
+  "extGpsStrictChecksum": "严格校验和（不符即丢弃）",
+  "extGpsStrictChecksumTip": "默认开启：校验和不符的 GPS 语句整条丢弃，避免坏字节带偏定位。杂牌模组可关掉。",
+  "beaconSppSource": "外接 GPS 上报中",
+  "beaconSppNext": "外接 GPS 上报 · {s}",
+  "@extGpsStats": {
+    "placeholders": {
+      "rx": {
+        "type": "String"
+      }
+    }
+  },
+  "@beaconSppNext": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      }
+    }
+  },
+  "linkScanAction": "扫描设备",
+  "linkConnectAction": "连接设备",
+  "linkBoundDevice": "已绑定设备",
+  "linkNotBound": "未绑定设备",
+  "linkNoPaired": "未找到设备 · 请先在系统蓝牙设置里配对，或插上 USB 串口线（OTG）",
+  "beaconIncludeSats": "卫星数",
+  "beaconSatsNow": "当前卫星数",
+  "beaconSatsHint": "卫星数来自供位来源（手机 GPS 或外接 GPS 的 GGA）。SAT=nn 是非标准备注，第三方地图只当文字显示；没有值时不发 0。",
+  "extGpsFixTitle": "当前定位",
+  "extGpsFixSubtitle": "模组最近一条定位；坐标与龄期是这页最该看的两个数。",
+  "extGpsFixAge": "最近定位",
+  "extGpsFixType": "定位类型",
+  "extGpsFixType2d": "二维定位（2D）",
+  "extGpsFixType3d": "三维定位（3D）",
+  "extGpsFixTypeNoFix": "未定位（GSA 说还没定上）",
+  "extGpsFixTypeNone": "模组没报（不发 GSA）",
+  "extGpsFixUtc": "模组时间（UTC）",
+  "extGpsFixSource": "触发语句",
+  "extGpsFixRaw": "最近语句",
+  "extGpsFixHint": "精度按 HDOP 估算（≈ HDOP × 5 m），不是实测；定位类型来自 GSA，只发 RMC / GGA 的模组没有这项。",
+  "beaconSatsUnknown": "当前来源没有卫星数：网络定位本来就没有，部分机型也不返回。",
+  "lockMapCenter": "锁定地图中心",
+  "unlockMapCenter": "取消锁定地图中心",
+  "partners": "伙伴",
+  "partnerAprsnetCnDesc": "信标不止，回响不息",
+  "serverMissing": "未配置",
+  "serverMissingWarning": "服务器地址没填 · 连不上 APRS-IS，先填一个服务器地址再连接",
+  "historyExportGpx": "导出 GPX",
+  "gpxRangeTitle": "选择要导出的时间范围",
+  "gpxRangeToday": "今天",
+  "gpxRangeWeek": "最近 7 天",
+  "gpxRangeMonth": "最近 30 天",
+  "gpxRangeYear": "最近 1 年",
+  "gpxRangeCustom": "自定义时间",
+  "gpxRangeEmpty": "这个范围里没有轨迹点。",
+  "gpxExported": "已导出 {days} 天 · {points} 个轨迹点",
+  "gpxExportFailed": "导出失败，请检查存储权限或剩余空间",
+  "gpxSavedTo": "已保存到：{path}",
+  "@gpxExported": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "points": {
+        "type": "String"
+      }
+    }
+  },
+  "@gpxSavedTo": {
+    "placeholders": {
+      "path": {
+        "type": "String"
+      }
+    }
+  },
+  "permCheckTitle": "权限被关掉了",
+  "permCheckLocation": "定位权限没开，地图标不出位置，也不能上报。",
+  "permCheckNotify": "通知权限没开，提醒和生命守护告警都看不到。",
+  "searchHistoryTitle": "最近搜过的",
+  "serverHistoryTitle": "最近连过的服务器",
+  "serverAccountTitle": "账号",
+  "serverAccountHint": "服务器给的账号",
+  "serverPasswordTitle": "口令",
+  "serverPasswordHint": "服务器给的口令",
+  "serverAccountNote": "只有 APRSNETCN 这类服务器要账号和口令，标准 APRS-IS 留空就行。",
+  "acnSyncTitle": "同步 24 小时台站",
+  "acnSyncLast": "上次同步",
+  "acnSyncDone": "服务器上有 {total} 台，新并入 {added} 台",
+  "acnSyncNoAccount": "填了账号和口令才能同步。",
+  "@acnSyncDone": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      },
+      "added": {
+        "type": "String"
+      }
+    }
+  },
+  "stationSource": "来源",
+  "acnCardTitle": "APRSNETCN SERVER",
+  "acnCardSubtitle": "基于 APRSNETCN SERVER 协议的服务器，收发都能走它。",
+  "acnLinkSwitch": "APRSNETCN",
+  "acnLinkStatus": "链路状态",
+  "acnLinkNote": "报文从你在链路卡片上勾选的那条发。这条链路收来的台站会标成来自服务器，也不做网关转递。",
+  "acnAccountNote": "服务器发给白名单呼号的账号口令。留空就只按 passcode 收报文。",
+  "packetSrcAcn": "APRSNETCN",
+  "acnLoginTitle": "登录",
+  "acnLoginOk": "已验证",
+  "acnLoginRejected": "账号或口令不对",
+  "acnSyncNow": "立即同步",
+  "acnSyncing": "同步中…",
+  "acnSyncHint": "按下按钮才拉，连上链路不会自己拉。",
+  "sourceGroupInternet": "互联网链接",
+  "sourceGroupRadio": "电台链路",
+  "acnPageLead": "基于 APRSNETCN SERVER 协议的 APRS-IS 服务器。地址在「设置 → 服务器」里填，收发都走它；两条链路可同时在线。",
+  "acnServerProto": "服务器协议",
+  "acnServerRetention": "位置保留 {hours} 小时",
+  "acnDefaultFilter": "默认订阅",
+  "acnAllPackets": "全部报文",
+  "acnOpenMap": "台站地图",
+  "@acnServerRetention": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "channelsSubtitle": "两台服务器可以同时在线，报文两边各收一份。",
+  "acnOpenSettings": "地址与账号",
+  "acnFilterTitle": "筛选",
+  "acnFilterSubtitle": "半径内的台站，加上你列的呼号。",
+  "acnFilterRadius": "半径（公里）",
+  "acnFilterCalls": "再加上这些呼号",
+  "acnFilterCallsHint": "呼号，按回车加上",
+  "txChannel": "发送渠道",
+  "txChannelHint": "报文只从这一条发。",
+  "translateProviderBili": "B站 Index-Translate",
+  "translateProviderBiliDesc": "免密钥，免费。B 站公开的翻译模型，公共接口不保证一直可用。",
+  "translateBiliUrl": "接口地址",
+  "translateBiliModel": "模型",
+  "translateBiliTip": "公共接口可能限流。自己部署时把地址和模型换成自己的。",
+  "txSourcePick": "用这条链路发送",
+  "acnPasscodeHint": "留空就用 APRS-IS 那条链路的 passcode",
+  "aprsIsServerTitle": "APRS-IS 服务器",
+  "aprsIsServerLead": "地址、端口与 passcode 都填在这里。",
+  "aprsIsCardSubtitle": "登录参数与连接状态",
+  "aprsIsEntryDesc": "地址、端口与 passcode",
+  "txKindPosition": "位置与状态报文",
+  "notifLiveTitle": "实时通知",
+  "notifLiveHint": "开启后，Android 16 会把常驻通知提成状态栏那一小条，iPhone 上显示在灵动岛和锁屏；显示什么在下面选。",
+  "notifTitle": "通知",
+  "notifStyleTitle": "通知显示样式",
+  "notifStylePlain": "普通常驻通知",
+  "notifStylePlainDesc": "通知栏里一条常驻通知，展开看全部文字。",
+  "notifStyleLive": "实时更新",
+  "notifDiag": "通知诊断",
+  "notifDiagDesc": "看这台手机支持不支持实时更新、焦点通知，缺哪一环。",
+  "notifStyleFocus": "小米焦点通知",
+  "notifStyleFocusDesc": "小米、Redmi、POCO 上试小米的焦点通知（超级岛）；没有厂商许可时，照样退回实时更新或普通通知。",
+  "notifLiveTextTitle": "实时更新的文字",
+  "notifLiveTextDefault": "默认",
+  "notifLiveTextCounts": "收发数",
+  "notifLiveTextGrid": "网格",
+  "notifLiveTextCourse": "朝向",
+  "notifLiveTextBeacon": "发射倒计时",
+  "notifLiveOff": "这一档暂时停用：在部分系统上它会把常驻通知弄没。现在按普通常驻通知发。",
+  "notifLiveTextMsgs": "未读消息",
+  "notifLiveTextNear": "附近台站",
+  "notifLiveTextSpeed": "速度",
+  "notifLiveTextAlt": "高度",
+  "notifLiveTextHr": "心率",
+  "notifLiveTextBatt": "电量",
+  "notifLiveTextTrip": "本次里程",
+  "notifLiveNearShort": "{n} 台",
+  "@notifLiveNearShort": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "consentTitle": "上传与发射的单独同意",
+  "consentLead": "开启上传或发射之前，先单独确认下面三件事。",
+  "consentNatureTitle": "信息性质",
+  "consentNatureBody": "你即将上传的内容包含行踪轨迹，属于《个人信息保护法》下的敏感个人信息。",
+  "consentNeedTitle": "必要性",
+  "consentNeedBody": "APRS 功能依赖把位置发到公开网络，不存在不上传就能实现同等功能的替代方式。",
+  "consentImpactTitle": "对个人权益的影响",
+  "consentImpactBody": "数据进入 APRS-IS 后由第三方服务器存储，部分公开服务器对位置的留存可达 180 天或更久。",
+  "consentAgree": "我同意",
+  "consentScopeInternet": "APRS-IS 信标上传",
+  "consentScopeRf": "射频信标发射",
+  "consentScopeIgate": "iGate 转发",
+  "consentAccept": "同意并开启",
+  "consentCancel": "暂不开启",
+  "consentPickOne": "至少勾选一项要开启的功能。",
+  "consentPickAgree": "请先勾选「我同意」。",
+  "consentSection": "单独同意",
+  "consentSectionHint": "关掉一项，对应功能立刻停止发送新数据；已经发出去的收不回。",
+  "consentLogTitle": "同意日志",
+  "consentLogEmpty": "还没有记录。",
+  "consentLogClear": "清除同意日志",
+  "consentLogClearHint": "只清日志，已经作出的同意不受影响。",
+  "consentLogCleared": "同意日志已清除",
+  "consentActGrant": "同意",
+  "consentActRevoke": "撤回",
+  "autoStartTitle": "打开软件时",
+  "autoStartNone": "不做操作",
+  "autoStartConnect": "自动连接",
+  "autoStartReport": "自动上报",
+  "autoStartNoneHint": "打开软件后什么都不做。",
+  "autoStartConnectHint": "打开软件后自动连上服务器，上报仍然要你自己点。",
+  "autoStartReportHint": "打开软件后自动连上服务器，并直接开始上报位置。",
+  "autoStartAskTitle": "要开启吗",
+  "autoStartAskConnect": "以后每次打开软件都会自动连接服务器。",
+  "autoStartAskReport": "以后每次打开软件都会自动连接服务器，并开始上报位置。",
+  "autoStartAskOk": "开启",
+  "autoStartAskCancel": "取消",
+  "mvTitle": "需要更新",
+  "mvBody": "本版本已停止支持。更新到 {min} 或更高版本之后才能继续使用。",
+  "mvCurrent": "当前版本",
+  "mvRequired": "最低版本",
+  "mvReason": "说明",
+  "mvUpdate": "去更新",
+  "mvExit": "退出应用",
+  "mvChecking": "正在检查…",
+  "@mvBody": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      }
+    }
+  },
+  "featureCat": "功能",
+  "featureCatDesc": "自选模块与精简模式",
+  "featureLite": "精简模式",
+  "featureLiteDesc": "只留 APRS 收发，界面换成极简布局。",
+  "featureModules": "模块",
+  "featureLiteBlocks": "精简模式下模块都关着，关掉精简模式再选。",
+  "featureWeather": "天气",
+  "featureTranslate": "翻译",
+  "manualTitle": "使用手册",
+  "ssidCustom": "自定义后缀",
+  "ssidCustomHint": "1–2 位数字或字母",
+  "ssidInvalid": "后缀只能是 1–2 位数字或字母",
+  "ssidUse": "用这个",
+  "icomTxTailLabel": "发射后置延迟 (Post TX Delay, ms)",
+  "cracCertTitle": "操作证书查询",
+  "cracCertName": "姓名",
+  "cracCertNumber": "证书编号",
+  "cracCertId": "身份证件 ID",
+  "cracCertPrivacy": "姓名和证书编号只用于这次查询验证。服务器不收集，软件也不收集，结果只留在本机。",
+  "cracCertQuery": "查询",
+  "cracCertQuerying": "查询中…",
+  "cracCertResult": "查询结果",
+  "cracCertNeedName": "先填姓名",
+  "cracCertNeedKey": "证书编号要填",
+  "cracCertNotFound": "没有查到记录",
+  "cracCertFailed": "查询失败：",
+  "cracCertSaved": "已记到呼号 {call}",
+  "cracCertOtherCall": "这条登记的是 {call}，没记到当前呼号",
+  "cracCertType": "证书类别",
+  "cracCertCall": "呼号",
+  "cracCertPassDate": "通过日期",
+  "cracCertIssueDate": "核发日期",
+  "cracCertRegion": "地点",
+  "cracCertValid": "有效期至",
+  "cracCertBadge": "{type} 类操作证",
+  "@cracCertSaved": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@cracCertOtherCall": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@cracCertBadge": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      }
+    }
+  },
+  "cracCertInfo": "认证信息",
+  "cracCertChecked": "查询时间",
+  "cracCertClear": "清除认证信息",
+  "cracCertClearAsk": "清除后这一页不再显示认证信息，可以重新查。",
+  "cracCertClearDone": "已清除认证信息",
+  "devLockTitle": "开发人员口令",
+  "devLockTip": "已锁定，长按输口令",
+  "devLockWrong": "口令不对",
+  "cracCertVerified": "已认证",
+  "gpsSampleTitle": "GPS 采样间隔",
+  "gpsSampleSec": "{s} 秒",
+  "@gpsSampleSec": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      }
+    }
+  },
+  "historyRecord": "记录历史轨迹",
+  "historyEmptyOff": "记录没开。打开上面的开关才会记。",
+  "cracCertClosed": "暂不开放",
+  "cracCertWhyRequired": "APRS-IS 协议 软件开发者有责任与义务验证软件使用者为业余无线电爱好者",
+  "cracCertEntry": "操作证验证",
+  "cracCertVoluntary": "验证自愿，不验证也能照常用。",
+  "cracCertLocal": "查询由程序直接完成，没有人工审核。结果只回本机，只保留是否通过和证书类别。",
+  "oobeCallInvalid": "呼号格式不对。常见的写法是 BG7LZQ 或 JA1AA。",
+  "oobeSsidInvalid": "后缀只能是一位或两位数字、字母。",
+  "oobeFinishLocal": "完成",
+  "oobeDoneTitle": "配置完成",
+  "oobeDoneLocalNote": "地址留空，现在是纯本地模式。要联网去设置里的服务器。",
+  "oobeDoneConnectNote": "点完成后会连接 {link}。",
+  "oobeDoneSymbolLabel": "符号",
+  "oobeDoneUnset": "未填",
+  "oobeDoneMap": "看台站",
+  "oobeDoneMapDesc": "地图和台站两个页签里是附近的台站。",
+  "oobeDoneBeacon": "发位置",
+  "oobeDoneBeaconDesc": "连上之后，地图页底部有开始上报的按钮。",
+  "oobeDoneManualDesc": "设置里有使用手册。设备怎么接、发不出去怎么查都写在里面。",
+  "@oobeDoneConnectNote": {
+    "placeholders": {
+      "link": {
+        "type": "String"
+      }
+    }
+  },
+  "oobeRestore": "从备份恢复",
+  "trayCloseToTray": "关闭窗口时最小化到托盘",
+  "trayMenuShow": "显示主窗口",
+  "trayMenuHide": "隐藏到托盘",
+  "trayMenuQuit": "退出 APRSLocus",
+  "beaconFuzz": "定位模糊",
+  "beaconFuzzOff": "关",
+  "beaconFuzz200m": "约 200 米",
+  "beaconFuzz2km": "约 2 公里",
+  "beaconFuzz20km": "约 20 公里",
+  "subsTitle": "订阅",
+  "subsLead": "盯住一个台站、一个中继，或者报文里的一个词。命中记在下面。",
+  "subsAdd": "加一条订阅",
+  "subsKindStation": "台站",
+  "subsKindDigi": "中继",
+  "subsKindKeyword": "关键词",
+  "subsFieldStation": "呼号，可省略 SSID",
+  "subsFieldDigi": "中继或网关呼号",
+  "subsFieldKeyword": "报文里出现的词",
+  "subsEmpty": "还没有订阅",
+  "subsEmptyNote": "加一条之后，命中的报文会出现在这里。",
+  "subsHitsTitle": "命中记录",
+  "subsNoHits": "还没有命中。",
+  "subsHitsCount": "{n} 条",
+  "subsClear": "清空",
+  "subsAdded": "已订阅 {v}",
+  "subsExists": "{v} 已经订阅过了",
+  "subsRemoved": "已取消订阅",
+  "subsMenuOn": "订阅这个台站",
+  "subsMenuOff": "取消订阅",
+  "subsCopied": "已复制报文",
+  "@subsHitsCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@subsAdded": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "@subsExists": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "msgSendId": "发送 ID",
+  "msgOtherSsid": "该消息由其他 SSID 接收，可以选用 {to} 或本机 ID 发送。",
+  "@msgOtherSsid": {
+    "placeholders": {
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "beaconIncludeLoad": "电脑 CPU 与内存占用",
+  "myOtherSsidLabel": "我的其他 SSID",
+  "ssidCmdActivate": "激活",
+  "ssidCmdBeacon": "发信标",
+  "ssidCmdStop": "停止上报",
+  "ssidCmdSent": "已发给 {call}：{cmd}",
+  "ssidCmdNoLink": "链路没连上，指令发不出去",
+  "@ssidCmdSent": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      },
+      "cmd": {
+        "type": "String"
+      }
+    }
+  },
+  "msgRecvTitle": "消息接收",
+  "msgRecvSsid": "其他 SSID 的消息也收",
+  "subsRoleTitle": "看它做什么",
+  "subsRoleSource": "自己发出的",
+  "subsRolePath": "经它中继的",
+  "subsPacketTitle": "报文",
+  "subsPacketAll": "全部",
+  "subsPacketBeacon": "信标",
+  "subsPacketMessage": "消息",
+  "subsHitSource": "发出",
+  "subsHitPath": "中继",
+  "myOtherSsidNone": "还没收到同一呼号的其他 SSID",
+  "subsEdit": "修改订阅",
+  "subsNotify": "系统通知",
+  "subsNotifyTitle": "订阅命中 · {value}",
+  "subsNotifyMore": "另有 {n} 条",
+  "@subsNotifyTitle": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "@subsNotifyMore": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "coordFormat": "经纬度格式",
+  "coordFormatDec": "十进制度",
+  "coordFormatDm": "度分",
+  "coordFormatDms": "度分秒",
+  "mapCenterCoord": "中心经纬度",
+  "oobeServerSkip": "跳过，稍后在设置里填",
+  "advChannels": "高级连接通道设置",
+  "codeContributionEncoding": "中文编码兼容",
+  "oobeFeatureTitle": "要哪些功能",
+  "oobeFeatureDesc": "关掉的模块不会出现在设置里。以后想改，设置 → 功能。",
+  "historyOverlay": "历史叠层",
+  "historyOverlayShare": "分享图片",
+  "historyOverlayExport": "导出图片",
+  "historyOverlayExportFailed": "导出图片失败",
+  "historyOverlayEmpty": "还没有可叠加的轨迹。",
+  "historyOverlayAll": "全部显示",
+  "historyOverlaySummary": "{days}/{total} 天 · {km}",
+  "@historyOverlaySummary": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "powerSave": "省电模式",
+  "powerSaveTip": "GPS 每 30 秒取一次位置，地图上的台站动画停下。",
+  "lowBatteryWarn": "电量只剩 {level}%，开省电模式？",
+  "@lowBatteryWarn": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "syncTitle": "云同步",
+  "syncLead": "消息与历史轨迹存到服务器上，换设备再拉回来。",
+  "syncAccount": "账号",
+  "syncPassword": "口令",
+  "syncLogin": "登录",
+  "syncLogout": "退出登录",
+  "syncLoggedIn": "已登录 {call}",
+  "syncNeedLogin": "先登录",
+  "syncMode": "同步方式",
+  "syncModeOff": "关闭",
+  "syncModeManual": "手动",
+  "syncModeAuto": "自动",
+  "syncModeAutoHint": "自动那档启动时拉一次，之后按上面的间隔跑。",
+  "syncMessages": "消息",
+  "syncTracks": "历史轨迹",
+  "syncNow": "立即同步",
+  "syncRunDone": "同步完成",
+  "syncClear": "清空云端数据",
+  "syncClearHint": "服务器上这个呼号的消息、轨迹与备份全部删掉，本机不动。",
+  "syncClearAsk": "确认清空云端数据？",
+  "syncClearDone": "云端数据已清空",
+  "syncPlainHint": "连接是明文 HTTP，口令与内容不加密。",
+  "syncLastAt": "上次同步",
+  "syncNever": "还没同步过",
+  "syncFailed": "同步失败",
+  "syncTrackSummary": "{days} 天 · {points} 个点",
+  "syncMsgSummary": "{n} 条",
+  "syncBackupElsewhere": "云端备份在「备份与恢复」页里上传与取回。",
+  "syncNoWeb": "网页版不能用",
+  "syncBusy": "正在同步",
+  "backupCloud": "云端备份",
+  "backupCloudUpload": "存到云端",
+  "backupCloudRestore": "从云端取回",
+  "backupCloudHint": "云端备份不带历史轨迹，轨迹在「云同步」里单独存。",
+  "backupCloudDone": "已存到云端",
+  "backupCloudEmpty": "云端还没有备份",
+  "backupCloudFailed": "云端操作失败",
+  "@syncLoggedIn": {
+    "placeholders": {
+      "call": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncTrackSummary": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "points": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncMsgSummary": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "syncServer": "服务器",
+  "syncServerNow": "当前地址",
+  "syncServerHint": "换地址要重新登录，旧地址上的数据不搬。",
+  "syncCloudData": "云端数据",
+  "syncAccountHint": "账号就是服务器接入名单里那条，与「APRSNETCN」链路页填的是同一个。",
+  "syncContent": "同步内容",
+  "syncContentHint": "两个都关掉就只登录，不传也不收。",
+  "syncAutoEvery": "自动同步间隔",
+  "syncEveryMin": "{n} 分钟",
+  "syncDevicesTitle": "登录的设备",
+  "syncDeviceThis": "本机",
+  "syncDeviceRemove": "移除",
+  "syncDeviceRemoved": "这台设备已移除，它下次同步要重新登录。",
+  "syncBackups": "云端备份",
+  "syncBackupsCount": "共 {n} 份",
+  "syncDeviceHint": "列表里是登录过这台服务器的设备。移除一台，它下次同步要重新登录。",
+  "@syncEveryMin": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@syncBackupsCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "syncNoServer": "先在上面填 APRSNETCN 服务器地址。",
+  "acnHttpPort": "HTTP 端口",
+  "updatePkgWelcomeTitle": "欢迎更新到 {v}",
+  "updatePkgWelcomeBody": "新版本已经装好了。这次下载的安装包还在「下载」文件夹里，留着可以装到别的设备，删掉能腾出空间。",
+  "updatePkgInDownloads": "在「下载」文件夹",
+  "updatePkgRemember": "以后也这样处理，不再询问",
+  "updatePkgDelete": "删除安装包",
+  "updatePkgKeep": "保留安装包",
+  "updatePkgKept": "安装包留在「下载」文件夹",
+  "updatePkgSigOk": "签名已校验",
+  "updatePkgSigBad": "安装包签名与本机不一致，已经删掉。请从官方渠道重新下载。",
+  "updatePkgSigUnknown": "读不出安装包的签名，已经删掉。请重新下载。",
+  "updatePkgNoFile": "「下载」里找不到这个安装包，请重新下载。",
+  "updatePkgAction": "安装包处理",
+  "updatePkgAfterUpdate": "装上新版后",
+  "updatePkgActionAsk": "每次询问",
+  "updatePkgActionDelete": "自动删除",
+  "updatePkgActionKeep": "一直保留",
+  "@updatePkgWelcomeTitle": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "updatePkgSigChecking": "正在校验签名",
+  "updatePkgSigMismatch": "签名与本机不一致",
+  "updateSigMismatchTitle": "签名不一致，不能直接覆盖安装",
+  "updateSigMismatchHelp": "安装包与手机上 APRSlocus 的签名不同，系统会拒绝安装。2.2.0 起换过签名：旧版本请先在「备份」导出数据，卸载旧版后再装新包。",
+  "updateSigGoBackup": "先去备份",
+  "updatePkgSigUnchecked": "读不出签名",
+  "connectingChannel": "正在连 {name}",
+  "@connectingChannel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "updatePkgWhatsNew": "这一版改了什么",
+  "updatePkgWelcomeHello": "新版本已经装好了。",
+  "updatePkgDeleteTitle": "安装包还要不要留",
+  "powerSaveOn": "省电模式已开启",
+  "powerSaveTurnOff": "关掉省电模式",
+  "powerSaveNotice": "在界面上提示",
+  "msgResend": "消息重发",
+  "msgResendTip": "对方没回执时按下面的间隔重发。",
+  "msgResendGap": "重发间隔",
+  "msgResendTimes": "重发次数",
+  "msgResendSeconds": "每 {n} 秒",
+  "msgResendCount": "{n} 次",
+  "msgResendPlan": "每 {gap} 秒重发 · 最多 {max} 次",
+  "msgResendWaiting": "{s} 秒后重发 · 已重发 {done}/{max} 次",
+  "msgResendFailed": "已重发 {max} 次，未收到回执",
+  "msgResendOk": "重发 {times} 次后收到回执",
+  "@msgResendSeconds": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendPlan": {
+    "placeholders": {
+      "gap": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendWaiting": {
+    "placeholders": {
+      "s": {
+        "type": "String"
+      },
+      "done": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendFailed": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "@msgResendOk": {
+    "placeholders": {
+      "times": {
+        "type": "String"
+      }
+    }
+  },
+  "lowBatteryAsk": "电量低时提示开启",
+  "msgResendTapRetry": "点一下再发",
+  "msgResendNoLink": "现在没有可用的链路，发不出去。",
+  "msgResendStopped": "已取消重发",
+  "rigLinkTitle": "Hamlib（电脑专用）",
+  "rigLinkLead": "通过 rigctld 控制频率、模式与 PTT。本机 rigctld 支持 Windows / Linux / macOS；手机可连局域网里的电脑或树莓派。",
+  "rigConnection": "连接",
+  "rigAddr": "地址",
+  "rigAddrHint": "跑 rigctld 的那台机器",
+  "rigStatus": "状态",
+  "rigFreqMhz": "频率 (MHz)",
+  "rigMode": "模式",
+  "rigControl": "控制",
+  "rigApply": "设置到电台",
+  "rigPttTest": "发射 3 秒",
+  "rigConnectNow": "连接",
+  "rigTxLink": "发报",
+  "rigKeyTxTitle": "发报时按下 PTT",
+  "rigTxMode": "发射模式",
+  "rigTxModeKeep": "不改变",
+  "rigTxFreq": "发报频率",
+  "rigDaemonCard": "本机 rigctld（电脑专用）",
+  "rigDesktopOnlyHint": "手机不能跑本机 rigctld。请填同一局域网内电脑 / 树莓派的地址；高级用户可在 Termux 自跑后填 127.0.0.1。",
+  "rigDaemonSwitch": "由 APRSLocus 启动",
+  "rigDaemonReuse": "复用已运行的 rigctld",
+  "rigDaemonReuseHint": "端口上已有 rigctld 时直接连它，不再起第二个去抢同一个串口；其他程序也应连这个 TCP 端口。",
+  "rigDaemonReused": "运行中（复用已有）",
+  "rigDaemonEnableHint": "打开后才需要型号、串口与波特率；手机/平板不可用。",
+  "rigDaemonModel": "型号编号",
+  "rigDaemonDevice": "串口",
+  "rigDaemonBaud": "波特率",
+  "rigDaemonPickModel": "从列表选择型号",
+  "rigDaemonNoModels": "没读到型号列表：确认本机 rigctld 可用，或直接手填编号。",
+  "rigScanPorts": "扫描串口",
+  "rigNoPorts": "没找到串口，可以手动输入。",
+  "rigDaemonPtt": "PTT 方式",
+  "rigAdvanced": "高级设置（波特率 / PTT / 端口）",
+  "rigDaemonLog": "rigctld 日志",
+  "rigDaemonLogEmpty": "暂无输出",
+  "rigDaemonState": "运行状态",
+  "rigDaemonRunning": "运行中",
+  "rigDaemonStopped": "未运行",
+  "rigDaemonStarting": "正在启动…",
+  "rigDaemonExe": "程序",
+  "rigDaemonRestart": "重启 rigctld",
+  "rigDaemonNoBinary": "没找到 rigctld。装一份 Hamlib，或者改用上面的地址。",
+  "rigDaemonNoModel": "先填型号编号。",
+  "rigDaemonInUse": "TCP 端口被占用，但连接测试失败。确认占用该端口的是 rigctld，或换一个端口。",
+  "rigDaemonExited": "rigctld 起来了又退出，型号或串口不对。",
+  "rigDaemonPortBusy": "串口被其他程序占用（Windows 的 COM 口独占）。请关闭 WSJTX / flrig / HRD 等程序，或让它们连本机 rigctld。",
+  "rigDaemonTimeout": "rigctld 在跑，但端口一直连不上。",
+  "rigDaemonFailed": "rigctld 起不来。",
+  "rigDaemonUnsupported": "这个平台不能自己起 rigctld。",
+  "rigDaemonPort": "端口",
+  "ossHamlib": "Hamlib · 电台控制",
+  "ossAllLicenses": "开源组件与许可",
+  "ossView": "查看",
+  "ossBundledNote": "Windows 安装包内附 Hamlib 的 rigctld，按 GPL-2.0-or-later 分发。",
+  "onAirTitle": "On-Air Friends",
+  "onAirOff": "未开启",
+  "onAirNoFreq": "未设置频率",
+  "onAirNeedServer": "需连接 APRS 服务器",
+  "onAirFriendCount": "{n} 个友台",
+  "onAirLead": "守听频率写进信标备注，开着 On-Air Friends 的人就能看到。",
+  "onAirEnable": "开启 On-Air Friends",
+  "onAirFreq": "守听频率",
+  "onAirMode": "模式",
+  "onAirExtra": "附加参数",
+  "onAirExtraHint": "天线、功率，可以留空",
+  "onAirLegacyCompat": "兼容旧版备注",
+  "onAirLegacyCompatHint": "同时写旧版 OAF: 段，方便 2.1.5 及更早的客户端读取；备注会变长。",
+  "onAirSave": "保存",
+  "onAirSaved": "已保存",
+  "onAirFreqBad": "频率填 145.500 这样",
+  "onAirFriends": "在线友台",
+  "onAirEmpty": "30 分钟内没有收到开着的友台。",
+  "onAirFilterFreq": "按频率筛选",
+  "onAirFilterAll": "全部",
+  "onAirQso": "约通联",
+  "onAirQsoHint": "写一句约通联的话",
+  "onAirQsoSend": "发送",
+  "onAirQsoSent": "已发送",
+  "onAirQsoNoLink": "消息链路没连上，先在「服务器」里连一条。",
+  "onAirTtlNote": "30 分钟内还在信标里才算在线。",
+  "@onAirFriendCount": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "satQso": "卫星 QSO",
+  "satLead": "同步星历后选一颗星，下一次过境会跟着信标发出去。",
+  "satSync": "同步星历",
+  "satSyncOk": "星历已更新",
+  "satSyncFail": "星历没取到，稍后再试",
+  "satSatellite": "卫星",
+  "satNextPass": "下次过境",
+  "satPass": "{pass} · 最高 {el}°",
+  "satNoPass": "24 小时内没有过境",
+  "satNeedSync": "先同步星历",
+  "satEstimate": "过境时间按星历估算，实际可能差几分钟。",
+  "satFriend": "{name} {pass}",
+  "@satPass": {
+    "placeholders": {
+      "pass": {
+        "type": "String"
+      },
+      "el": {
+        "type": "String"
+      }
+    }
+  },
+  "@satFriend": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "pass": {
+        "type": "String"
+      }
+    }
+  },
+  "onAirSameFreq": "{n} 人同频",
+  "@onAirSameFreq": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "mapOnlyOnAir": "只看 On-Air 友台",
+  "satAddTle": "添加卫星",
+  "satTlePaste": "粘贴三行：名称、两行数据",
+  "satTleBad": "TLE 格式不对",
+  "satDelete": "删除",
+  "satCustom": "自定义",
+  "featureModeTitle": "模式与功能",
+  "featureModeDesc": "标准、轻便、精简、APRS 卫星模式与模块开关",
+  "featureModes": "模式",
+  "satMode": "APRS 卫星模式",
+  "satModeDesc": "过境、多普勒与卫星频率；射频路径改用卫星路径（默认 ARISS）。",
+  "satModeOpen": "打开卫星面板",
+  "satElevation": "仰角",
+  "satRange": "距离",
+  "satRangeRate": "距离变化率",
+  "satUplink": "上行频率",
+  "satDownlink": "下行频率",
+  "satDoppler": "多普勒修正",
+  "satPath": "卫星路径",
+  "satPathHint": "卫星模式下，TNC / 音频的射频路径改用此值（ISS APRS 用 ARISS）。",
+  "satCopyDown": "复制下行频率",
+  "satUseAsOnAir": "设为我的守听频率",
+  "satAos": "升起",
+  "satLos": "落下",
+  "satNoPosition": "先等定位，才能算仰角/方位。",
+  "satDopplerHint": "上行按到达卫星时落在标称频率补偿；下行按实际接收频率补偿。",
+  "satCopied": "已复制",
+  "satPoint": "指向卫星",
+  "satPointHint": "按箭头转动手机；仰角是手机要抬起的高度。",
+  "satPointNoCompass": "本机没有指南针，无法显示相对方向。",
+  "satPointBelow": "卫星在地平线下，等下一次过境。",
+  "satPointTurnRight": "向右转",
+  "satPointTurnLeft": "向左转",
+  "satPointAligned": "方向已对准",
+  "satPointElev": "抬头",
+  "satPointTarget": "目标方位",
+  "satMini": "小窗",
+  "satMiniOn": "小窗已开启：切到其他应用也能一键发信标",
+  "satMiniOff": "小窗已关闭",
+  "satMiniPermission": "开启小窗需要「显示在其他应用上层」权限",
+  "satMiniUnsupported": "小窗仅支持 Android",
+  "satMiniTip": "开启后小窗浮在其他应用上，显示过境倒计时、方位/仰角和多普勒频率，并可直接发信标。",
+  "satSent": "已发送",
+  "satCatalog": "卫星目录",
+  "satPasses": "过境列表",
+  "satFavorites": "收藏",
+  "satFavHint": "过境列表只扫描收藏的卫星；点 ☆ 收藏，列表会跟着变。",
+  "satNoFavorites": "还没有收藏卫星：先收藏几颗，过境列表才有内容。",
+  "satFavAprs": "收藏 APRS 卫星",
+  "sat24h": "24 小时",
+  "sat48h": "48 小时",
+  "sat72h": "72 小时",
+  "satAutoDoppler": "自动多普勒",
+  "satAutoDopplerHint": "过境中每 2 秒把多普勒修正后的下行频率写进已连接的电台（需 rigctld）。",
+  "satTransponders": "转发器",
+  "satNoTransponders": "这颗星没有内置转发器；可以手动填写上/下行频率。",
+  "satApply": "应用",
+  "satRigOff": "电台未连接：先在「电台控制」里连上 rigctld",
+  "satHeading": "航向",
+  "satPhonePitch": "手机仰角",
+  "satTone": "亚音",
+  "satTune": "调到电台",
+  "satLinkNeeded": "卫星需要 TNC / 音频射频链路；当前是网络链路。",
+  "satAosNow": "卫星已升起！",
+  "satInPass": "过境中",
+  "satWaitAos": "等待过境",
+  "satPassOver": "过境已结束",
+  "onAirModeCustom": "自定义",
+  "onAirModeCustomHint": "模式，例如 FM",
+  "onAirModeBad": "模式只填字母数字和 + / .",
+  "qsyRequest": "改频请求",
+  "qsySetMine": "设为我的守听频率",
+  "qsySetDone": "已设为守听频率",
+  "qsyAuto": "对方请求自动改频（可以拒绝）",
+  "qsyNow": "对方请求立即改频",
+  "qsyManual": "对方请求手动改频",
+  "oobeAdImport": "从 APRSdroid 导入",
+  "oobeAdImportHint": "已装过 APRSdroid？选择它导出的 .aprs 文件，呼号、后缀、passcode 与服务器一次带过来。",
+  "oobeAdImportOk": "已从 APRSdroid 导入配置",
+  "oobeAdImportBad": "这不是 APRSdroid 导出的配置文件（请选择 .aprs 文件）",
+  "oobeAdImportRead": "读取文件失败，请重新选择",
+  "oobePasscodeAuto": "按呼号自动计算 passcode",
+  "oobePasscodeAutoHint": "APRS-IS passcode 由呼号按公开规则算出，不需要申请。只想接收可留空（-1）。",
+  "oobePasscodeAutoDone": "已按呼号自动填写 passcode",
+  "oobeChinaTitle": "中国大陆操作员（可选）",
+  "oobeChinaDesc": "已考取操作证可在这里验证；成功后会记录到「电台」页并自动填好 passcode。没有证书可跳过（留空 = 只接收）。",
+  "oobeChinaVerify": "验证操作证",
+  "oobeChinaConsent": "同意将姓名与证书编号用于本次查询",
+  "oobeChinaDone": "验证成功，已自动生成并填好 passcode",
+  "oobeChinaOtherCall": "证书登记的呼号与输入不同，已按证书呼号填入",
+  "oobeChinaNeedCall": "请先在上方填写呼号",
+  "settingsSearch": "搜索设置",
+  "settingsSearchEmpty": "没有找到匹配的设置",
+  "settingsResults": "搜索结果",
+  "settingsSectionDaily": "电台与连接",
+  "settingsSectionDisplay": "显示与数据",
+  "settingsSectionFeatures": "功能与扩展",
+  "settingsSectionSystem": "系统与更新",
+  "settingsSectionSupport": "备份与支持",
+  "themeDesc": "配色 · 图标 · 字体",
+  "oobeChinaPrompt": "检测到 B 呼号：验证操作证后，软件会自动生成并填好 APRS-IS passcode，不用自己找。",
+  "oobeChinaVerifyFree": "验证操作证（自动生成 passcode）",
+  "oobeChinaSkipHint": "不验证也能继续；passcode 留空 = 只接收。",
+  "oobeChinaNoService": "当前构建未配置操作证查询服务，暂时无法在线验证；passcode 可留空（只接收），或稍后在「电台」页重试。",
+  "settingsLayoutTitle": "布局",
+  "settingsLayoutList": "列表",
+  "settingsLayoutClassic": "经典卡片",
+  "cracPasscodeGenerated": "已按呼号生成 APRS-IS passcode",
+  "settingsContents": "目录",
+  "msgTxPath": "消息发送路径",
+  "msgTxPathTip": "私聊、群发、位置查询和回执都从这条链路发出。位置/状态报文仍按上面的发射设置发送。",
+  "beaconRateSection": "上报频率",
+  "beaconContentSection": "上报内容",
+  "beaconStatusSection": "运行状态",
+  "chatNew": "新建",
+  "chatSearchHint": "搜索会话或呼号",
+  "chatNoResult": "没有匹配的会话",
+  "telemetryWaiting": "等待遥测数据",
+  "telemetryRawOnly": "未收到参数定义，显示原始值",
+  "telemetryAnalog": "模拟量",
+  "telemetryBits": "数字量",
+  "telemetryProject": "项目",
+  "aprsTelemetry": "遥测",
+  "startTitle": "开始使用",
+  "quickTipsTitle": "常用操作",
+  "tipMapGestures": "地图：点台站看详情；长按台站快速发消息；双指缩放。",
+  "tipChatGestures": "会话：左滑删除；长按进入管理；右上角＋新建会话 / 广播 / 群聊。",
+  "tipMessageActions": "消息：长按气泡复制、翻译或重发；发送失败时点一下气泡可再试。",
+  "tipCopyRaw": "数据包 / 日志：长按任意一条可复制原始报文。",
+  "tipSettingsSearch": "设置：顶部搜索可直接找项；子页右上角目录可跳到指定区块。",
+  "tipBeacon": "发位置：先连接链路并取得定位，再点地图 / 消息页的发送按钮。",
+  "chatEmptyHint": "点右上角＋开始新会话，或从左侧选择已有会话。",
+  "chatNoConvHint": "点右上角＋新建会话、广播或群聊。",
+  "codeContributionK10": "UV-K10 Pro 蓝牙 APRS",
+  "codeContributionsSource": "名单来自 GitHub 仓库 · 联网时自动更新",
+  "quickTexts": "常用文本",
+  "quickTextsHint": "点一下直接发送，长按填入输入框",
+  "quickTextsEmpty": "还没有常用文本，点右侧「管理」添加",
+  "quickTextsManage": "管理常用文本",
+  "quickTextsAddHint": "输入一条常用文本（最多 67 字符）",
+  "miniShowItems": "小窗显示内容",
+  "miniShowItemsHint": "勾选要显示在小窗里的读数；卫星模式下仍会显示过境倒计时与方位/仰角。",
+  "miniStyle": "小窗样式",
+  "miniStyleStandard": "标准",
+  "miniStyleCompact": "紧凑",
+  "miniStyleLarge": "大号",
+  "miniBeaconCountdown": "发射倒计时",
+  "packetLive": "实时刷新中",
+  "packetPaused": "已暂停实时刷新",
+  "packetResume": "恢复实时",
+  "packetCopyFiltered": "复制当前筛选结果",
+  "mapSourcesTitle": "地图数据来源",
+  "mapSourcesDesc": "底图与瓦片来自以下服务，矢量地图由客户端实时渲染；感谢它们让 APRS 台站有地图可看。",
+  "osMapSources": "地图图源",
+  "osMapSourcesDesc": "高德 · 腾讯 · 百度 · 天地图 · OpenStreetMap · CARTO · Esri · OpenTopoMap",
+  "tncFramingText": "电台文本输出（直读）",
+  "tncFramingTextHint": "不是 TNC：直接读电台 PC / GPS 口的两行文本，不组 AX.25。只收不发，报文照常上图、走网关。",
+  "onAirTtlMinutes": "时间范围（分钟）",
+  "onAirMaxKm": "距离范围（km，0 = 不限）",
+  "onAirRangeHint": "只显示范围内的友台；距离按本机定位计算，没有坐标的友台不参与距离过滤。",
+  "gpsAdaptive": "静止时自动降频",
+  "gpsAdaptiveHint": "低速或静止时自动把 GPS 采样降到 5–15 秒，移动后恢复上面选的间隔；省电，也降低发热。",
+  "k10TxSchedule": "计时方式",
+  "k10TxScheduleFollow": "跟随应用计时",
+  "k10TxScheduleIndependent": "独立计时",
+  "k10TxInterval": "独立间隔（秒）",
+  "k10TxFollowHint": "跟随模式：应用自动上报发信标时，K10 同步在射频上发一帧；应用本身已走射频时不会重复发。",
+  "k10TxIndependentHint": "独立模式：K10 按自己的间隔发射，不受应用自动上报开关影响；实际间隔还会取电台配置里的最短信标间隔。",
+  "k10TxFollowNeedsApp": "先在主页开启「自动上报」，跟随计时才有来源。",
+  "k10TxFollowUseIndependent": "应用的发射来源本身是射频，跟随模式会重复发射；请改用独立计时，或换发射来源。",
+  "k10TxDuplicateRf": "应用「射频信标」已开启，再开 K10 独立计时会重复占用信道；请先关闭射频信标。",
+  "k10TxMessage": "短信",
+  "autoPerf": "自动性能模式",
+  "autoPerfHint": "检测到持续掉帧时自动关闭磨砂玻璃与脉冲动画，帧率恢复后自动还原；关掉则始终用当前画质。",
+  "k10GuideTitle": "K10 Pro 使用向导",
+  "k10GuideConnect": "连接电台",
+  "k10GuideConnectHint": "打开机身蓝牙，退出占用电台的原厂 App，再到设备页扫描并连接 K10 Pro。",
+  "k10GuidePrepare": "准备通过电台发短信",
+  "k10GuideReadHint": "在电台打开蓝牙写频页，然后读取配置。",
+  "k10GuideCallCompare": "呼号（App / 电台）",
+  "k10GuideEnableHint": "启用后，本次连接的普通短信通过 K10 Pro 发射。位置发送线路由位置设置决定。",
+  "k10GuideTest": "试发一条短信",
+  "k10GuideTestHint": "让两台电台使用同一 APRS 频率，对方开启 APRS 接收。在消息页填写对方的完整呼号和后缀，先发一条简短英文，例如 hello。",
+  "k10GuidePreamble": "请在电台 APRS 设置中检查发包前导，首次测试可用 300 ms。",
+  "k10GuideNativeReply": "请先关闭电台内置自动回复，再启用 App 自动回执。",
+  "k10GuideHeader": "请检查电台 APRS 设置里的呼号、目的地址和中继路径。",
+  "k10GuideUnavailable": "当前条件下无法启用电台发射，请查看设备页状态。",
+  "k10AdvancedTitle": "高级发射、中继与网关",
+  "k10SmsEnable": "启用本次电台短信",
+  "k10SmsRoute": "经 K10 Pro 射频发送",
+  "k10SmsReady": "电台短信已就绪",
+  "k10SmsSetupHint": "打开使用向导，检查电台连接和短信发送设置。",
+  "k10SmsBytesHint": "射频短信字节数有限，请缩短正文或中继路径。",
+  "k10SmsInvalid": "请检查完整收件呼号和消息格式。",
+  "k10SmsQueued": "正在排队，等待电台发射",
+  "k10SmsAck": "收到对方回执",
+  "k10SmsRouteChanged": "发送线路有变化，请确认后再次发送。",
+  "k10TopoTitle": "K10 Pro 链路拓扑",
+  "k10TopoBle": "蓝牙已连接",
+  "k10TopoUsb": "USB 已连接 · 写频和历史",
+  "k10TopoRf": "附近射频台站",
+  "k10TopoReceiving": "实时接收可用",
+  "k10TopoActivity": "收发活动",
+  "k10TopoRx": "已收到的原生包",
+  "k10TopoTx": "电台已接受的发射",
+  "k10TopoQueue": "待发队列",
+  "k10TopoSubmitting": "正在向电台提交",
+  "k10TopoLastSms": "最近一条电台短信",
+  "k10InteropTitle": "K10 互联",
+  "k10InteropMode": "谁来发信标",
+  "k10ModeRadio": "电台自己发（推荐）",
+  "k10ModeApp": "App 计时（实验）",
+  "k10AutoFeed": "自动同步位置到电台",
+  "k10AutoFeedHint": "电台连上后，每 30 秒把手机定位写进电台（电台屏幕/菜单能看到当前点）；信标仍由电台自己的周期发。",
+  "k10AppModeHint": "App 负责计时与组报文，K10 只当射频输出（仅原厂 8.01.49）；电台自己的定时信标要设为 0。",
+  "rfRelayTitle": "射频中继与反馈",
+  "rfRelayHint": "TNC、声卡/WLAN 和 K10 共用中继规则；一次只选一条射频链路。下行复用上方双向网关开关，断开后需重新开启中继。",
+  "rfK10Arm": "允许本次连接参与公共中继与网关",
+  "rfK10Hint": "中继、白名单和反馈在「设置 → 设备 → 射频中继与反馈」统一配置。K10 需使用 APP 模式、相同呼号，并关闭电台定时信标。",
+  "k10RfExtensionsHint": "实验性射频扩展：仅本次连接生效。设备忙时丢弃，不自动重试。网关下行需要启用全局双向网关，且本机呼号与电台一致。仅原始 AX.25 帧可参与数字中继。",
+  "k10RfDigi": "数字中继（RF → RF）",
+  "k10RfWideLimit": "最大 WIDE 类别 n",
+  "k10RfWideHint": "默认只处理 WIDE1-1；可选择 WIDE2 至 WIDE7。仅在符合当地 APRS 中继规划时提高上限，避免占用信道。",
+  "k10RfGate": "网关下行（APRS-IS → RF）",
+  "k10RfAllowlist": "位置信标呼号白名单（逗号分隔，提交生效）",
+  "k10RfAutoAck": "射频自动 ACK",
+  "k10RfBeaconFeedback": "射频信标接收反馈",
+  "k10RfWaitIngress": "等待射频网关反馈（120 秒）",
+  "k10RfIngress": "检测到射频网关接收",
+  "k10RfNoIngress": "未观察到射频网关反馈（不代表发射失败）",
+  "k10RfWaitAck": "等待消息 ACK（5 分钟）",
+  "k10RfAck": "收到消息 ACK",
+  "k10RfRej": "收到消息 REJ",
+  "k10RfNoAck": "未观察到 ACK（不代表发送失败）",
+  "k10RfTxAccepted": "链路已接受发射请求（非送达确认）",
+  "k10RfTxUnconfirmed": "发射未确认，请检查电台与连接",
+  "rfDigiConfirmTitle": "开启射频中继？",
+  "rfDigiConfirmBody": "会把收到的其他台站报文原样转发到射频，占用本地信道；请确认符合当地法规与你的执照范围。只在本次连接有效。",
+  "rfForwardCallsHint": "例如 N0CALL, BG7LZQ-9（留空 = 不转发下行信标）",
+  "rfBlockMode": "先切到「App 计时」模式",
+  "rfBlockLink": "先连接电台",
+  "rfBlockConsent": "缺少「射频发射」授权",
+  "rfBlockNoSnapshot": "先到「电台 APRS 设置」读取配置",
+  "rfBlockFirmware": "仅支持原厂 8.01.49",
+  "rfBlockStale": "配置已过期，重新读取",
+  "rfBlockInterval": "电台定时信标需设为 0",
+  "rfBlockCall": "电台呼号与 App 不一致",
+  "rfBlockUncertain": "上次发射结果不确定，重连后再试",
+  "clockMode": "时钟模式",
+  "clockModeDesc": "横屏信息板：呼号、UTC 时间与传播",
+  "clockLayout": "布局",
+  "clockLayoutClassic": "经典双栏",
+  "clockLayoutMinimal": "极简大字",
+  "clockLayoutRetro": "复古面板",
+  "clockStyle": "风格",
+  "clockStyleDark": "深空黑",
+  "clockStyleAmber": "琥珀荧光",
+  "clockShowSeconds": "显示秒",
+  "clockShowLocal": "显示本地时间",
+  "clockShowDate": "显示日期",
+  "clockShowGrid": "显示网格",
+  "clockShowBands": "显示波段条件",
+  "clockShowStats": "显示收包统计",
+  "clockApply": "应用",
+  "clockLayoutHamclock": "HamClock 仪表盘",
+  "clockBoardMode": "仪表盘模式",
+  "clockBoardStandard": "标准",
+  "clockBoardContest": "竞赛",
+  "clockBoardPropagation": "传播",
+  "viewOnAprsTv": "在 APRS.tv 上查看",
+  "viewOnOtherMaps": "在其他地图上查看",
+  "mapGoogle": "Google 地图",
+  "mapOsm": "OpenStreetMap",
+  "mapAmap": "高德地图",
+  "mapBaidu": "百度地图",
+  "featureLight": "轻便模式",
+  "featureLightDesc": "地图常驻、页签更简；比标准模式少掉可拖拽面板、浮层与悬浮导航。",
+  "featureLightBlocks": "轻便模式下模块都关着，换回标准或经典模式再选。"
 }

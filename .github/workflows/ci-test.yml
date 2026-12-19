@@ -22,11 +22,1112 @@ jobs:
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
-          channel: stable
+          flutter-version: 3.47.9
           cache: true
 
       - name: Install dependencies
         run: flutter pub get
+
+      - name: Check Linux packaging
+        run: python3 tool/check_linux_packaging.py
+
+      # 备份白名单与代码里真实读写的偏好键必须一致。
+      # 「新增偏好忘了归入备份分组」不会让编译失败、也不会让测试失败，
+      # 只会在用户换机那天丢一项设置，所以放在 CI 里每次推都查。
+      - name: Check backup preference keys
+        run: python3 tool/check_backup_keys.py
+
+      - name: Check preference key single writer
+        run: python3 tool/check_pref_keys.py
+
+      # 桌面三平台的插件注册表（windows/linux/macos 的 generated_plugin_* 和
+      # GeneratedPluginRegistrant.swift）**只由 `flutter create` 重写**，
+      # pub get 与 build 都不碰它们。于是新加一个原生插件后：分析过、CI 绿，
+      # 装出来的程序里那个插件却没注册 —— 方法通道抛 MissingPluginException，
+      # 被功能自己的 try/catch 咽掉，表现成「一点反应都没有」
+      # （2.1.33 的系统托盘就是这么没的）。
+      - name: Check desktop plugin registrants
+        run: python3 tool/check_plugin_registrants.py
+
+      # Android 资源的静态检查：ResId 对不上、布局引用了不存在的 drawable、
+      # `setInt("方法名")` 在目标控件上不存在、**小组件尺寸声明不合法**等。
+      # 这些**全都是只在装机时才发作**的问题（白块、默认尺寸落不下来），
+      # 所以必须在 CI 里拦 —— 以前它只在我手动跑，于是 v1.6.133 的
+      # 「minResizeHeight 比 minHeight 还大 → 4×2 不能用了」就是这样漏出去的。
+      - name: Check Android resources
+        run: python3 tool/check_android_res_ids.py
+
+      # 材质覆盖：半透明的「壳」表面（顶栏/面板/浮层/对话框）必须套了材质壳。
+      # 漏一个面板不会让编译或测试失败，只在**开着材质**时才看得出来 ——
+      # 表现是「半透明但没有模糊」，底下的地图瓦片直接透出来，看着像坏了。
+      # v1.6.138 就是这样漏了两个浮动面板与十来个底部面板/对话框。
+      - name: Check material coverage
+        run: python3 tool/check_material_coverage.py
+
+      # 跨层导入：用了 C / MaterialSurface / SettingsRow2 这类名字，就必须导入定义
+      # 它的那个文件。漏一个只在 analyze/编译时报 undefined —— 而本机跑不了
+      # analyze，于是每漏一个就白等一轮 CI。同一个坑已经撞过两次
+      # （state.dart 缺 theme.dart、五个页面缺 material.dart），这条把它变成
+      # CI 里一眼就能看出来的错误。
+      - name: Check cross-layer imports
+        run: python3 tool/check_cross_imports.py
+
+      # State 里用到的 `widget.X` 必须在同文件有声明。第三次踩同一类坑之后加的：
+      # 用跨块正则改注释时把中间的字段声明一起吞掉了，而
+      # `this.topInset = 0,` 与 `widget.topInset` 都还在 —— 代码读起来完全正常，
+      # 只有 analyze 报 undefined_getter。本机跑不了 analyze，所以本机查。
+      - name: Check widget members
+        run: python3 tool/check_widget_members.py
+
+      # 层依赖：UI 层与 domain 层不得直接依赖上帝对象 AppState（lib/state.dart）。
+      # 迁移期白名单见 tool/layer_rules_allow.txt，只减不增。
+      - name: Check layer rules
+        run: python3 tool/check_layer_rules.py
+
+      # 源码零手写注释：注释只允许作为 ignore: 等指令存在。
+      - name: Check Dart comments
+        run: python3 tool/check_dart_comments.py
+
+      # 防御性写法（空 catch / ?? null）按 baseline 计数，新增即失败。
+      - name: Check defensive baseline
+        run: python3 tool/check_agent_hygiene.py
+
+      # `const Padding(... color: C.blue)` 会报 invalid_constant（C 的字段是非常量）。
+      # 仓库里早就踩过（station_detail.dart 留着注释），我写 2.0 连接按钮时又踩了
+      # 一次。这种判据完全确定，本机几秒可查，没必要再等一轮 CI。
+      - name: Check const colors
+        run: python3 tool/check_const_colors.py
+
+      # l10n 一致性：arb（真源）↔ 提交进 git 的 gen-l10n 产物。
+      # CI 里 `generate: true` 会按 arb 重新生成产物，于是「产物没 regen」
+      # 会被掩盖 —— 但本机开发时它报 undefined_getter。这条按**未生成产物**
+      # 的视角校验，把「我这有错、CI 却绿」这种最耗人的错位挡在 CI。
+      - name: Check l10n sync
+        run: python3 tool/check_l10n_sync.py
+
+      # 用户协议正文有**两份手工副本**（App 打包一份、官网在线一份），必须逐字节一致；
+      # 而且三语条款号必须一致 —— 只加在中文里，用户切一次语言就是两份不同的协议。
+      # 这两条都"不报错但错"，所以钉在这里。
+      - name: Check terms
+        run: python3 tool/check_terms.py
+
+      # 远程限制名单是**手写的 JSON**，写坏的三种方式（条目两项都空 / 小写呼号 /
+      # JSON 语法坏）在应用里**都不报错**，只是"名单没生效" —— 所以钉在这里，
+      # 连"应用到底从哪里取这份文件"一起核对。
+      - name: Check blacklist
+        run: python3 tool/check_blacklist.py
+
+      # 官网最低版本文件：手写 JSON，写坏只在「该拦不拦」或「把所有人拦住」上发作。
+      # 并核对应用取址一致、minVersion 不高于当前发布版（写高了就把最新版用户也挡在外）。
+      - name: Check min version
+        run: python3 tool/check_min_version.py
+
+      # 强提醒：也是手写 JSON，写坏在应用里**不报错**，只是「该弹不弹」或「旧公告
+      # 一直糊在人脸上」。格式、语言文案、截止日期与应用取址一起核对。
+      - name: Check strong notice
+        run: python3 tool/check_strong_notice.py
+
+      # 智能体授权名单（白名单）与限制名单对称、方向相反：写坏的后果是**授权过的人
+      # 被挡在门外**，或 `call` 手滑成 `*` 把智能体对**所有人**开放。这两种在应用里
+      # 都不会报错，所以同样钉在这里，连"应用从哪取这份文件 / 申请邮箱"一起核对。
+      - name: Check agent allowlist
+        run: python3 tool/check_agent_allow.py
+
+      # 智能体对话循环的三条安全线：流式请求必须带 `stream: true`（不带就每轮白
+      # 发一次同样的请求 → 回复慢一倍）、单个工具抛异常不得带走整轮（否则看起来
+      # 就是「调完工具突然没下文」）、轮次用尽必须有收尾请求 + 兜底文案。
+      # 这三件事编译与 analyze 都不报错，坏了只有在真机上用起来才看得见。
+      - name: Check agent loop
+        run: python3 tool/check_agent_loop.py
+
+      # 打点质量层的**接线**检查：算法写好了但忘了在某条路径上调用，
+      # 编译与 analyze 都不会报错 —— 功能只是悄悄不生效。
+      - name: Check position quality wiring
+        run: python3 tool/check_pos_quality.py
+
+      # 帧成本：面板展开/拖动时不产出多余帧，且不把磨砂弄坏。
+      # 这几条优化「不做某件事」—— 编译与测试都不会失败，只有真机看得出来，
+      # 所以钉在这里（含「不许把地图换成 Offstage」这条：磨砂背后必须有内容）。
+      - name: Check frame cost
+        run: python3 tool/check_frame_cost.py
+
+      # 蓝牙心率带 + 佳明 LiveTrack：全是「只有真机才看得出来」的接线 ——
+      # CCCD 不写收不到心率、经典蓝牙发现会打断 TNC 的 SPP 链路、singleTop 不重写
+      # onNewIntent 会丢第二次分享、不解析 Next.js 的 trackPoints 就一个点都拿不到。
+      # 本机编不了 Android / 也连不上心率带，只能把判据钉在这里。
+      - name: Check heart rate & Garmin LiveTrack wiring
+        run: python3 tool/check_hr_garmin.py
+
+      # 2.0 横屏布局：竖条/面板不许压住地图贴左控件、右侧工具列在矮横屏
+      # 不许被裁掉、底部让位不许重复计安全区、收起时的竖条卡不许被撑成通高。
+      # 这几条**全都能正常编译、也能通过 analyze**，只在真机横屏才看得出来，
+      # 而且手机横屏是「矮」的那一维，问题最明显 —— 所以钉在 CI。
+      - name: Check landscape layout
+        run: python3 tool/check_landscape_layout.py
+
+      # 轨迹采样 + 信标打点：GPS 采样率（1s 级）、落点判据里的「最大间隔保底」、
+      # 信标点（只记已发送/可清空/地图有图层）、智能信标的「定时或距离」。
+      # 这几条**全都能正常编译、也能通过 analyze**，只在真机上看得出差别
+      # （轨迹过疏、拐弯被拉直、清空后剩孤点），所以钉在 CI。
+      - name: Check beacon & track sampling
+        run: python3 tool/check_beacon_track.py
+
+      # 公告横幅：官网 6 个语言文件齐备、开关关闭时不联网、MD 走 GFM、
+      # 链接交给系统浏览器、相对地址补全、开关落盘并进备份。
+      # 这几条都能正常编译、也能通过 analyze，只在真机上表现成
+      # 「某些语言看不到公告」「关了还在请求」「链接点了没反应」。
+      - name: Check notice banner
+        run: python3 tool/check_notice.py
+
+      # 交互接线：自绘小按钮的命中区（DecoratedBox 不吸收点击 → 只有图标能点）、
+      # 外壳对三种跨页请求（在地图查看 / 在地图选点 / 展开面板）的处理位置、
+      # 未连接横幅（要排除只读模式、要占顶部让位量）。
+      # 这些**编译与 analyze 全绿**，只有在真机上按下去才知道不对。
+      - name: Check UI wiring
+        run: python3 tool/check_ui_wiring.py
+
+      # 转场底：那份底的判据必须是「转场是否进行中」（status），不能是「值到没到 1」。
+      # 按值判断在**推入**时是对的、只在**弹出**那一帧漏 —— 而漏出来的表现是
+      # 底下那一页整帧透出（「公告横幅怎么显示在设置子页？退出动画会闪一下」）。
+      # 它依赖三个前提同时成立，本机很难复现，所以写死成检查。
+      - name: Check transition backdrop
+        run: python3 tool/check_transition_backdrop.py
+
+      # Release 说明的提取：**直接跑 build-release.yml 里那段 awk**，断言它把
+      # 该版本的中英两个条目都取到了、且没混入相邻版本。
+      # 那段 awk 一改错不会让任何东西失败 —— 只是打 tag 后 Release 页少半篇，
+      # 而那时 Release 已经发出去了。v1.6.78~v1.6.153 就是这么一直只有中文的。
+      - name: Check release notes extraction
+        run: python3 tool/check_release_notes.py
+
+      # 安卓分架构打包的接线：`--split-per-abi` + 三个包的命名 + 「64 位沿用原名」
+      # 这条不变量（应用内更新取资产列表里第一个 `.apk`，而 GitHub 按名字升序返回）。
+      # 破坏它不会有任何东西失败 —— CI 全绿、Release 正常，只有「应用内更新」
+      # 默默下到 32 位包（装不上）。所以把这条不变量在这里算一遍并钉住。
+      - name: Check release assets (split per ABI)
+        run: python3 tool/check_release_assets.py
+
+      # 阿里云 OSS 更新渠道：客户端登记 / 选择器 / 费用提示 / 流水线上传 / 索引生成器
+      # 四处约定任何一处漏了都**不报错**，只表现成「更新页少了这个渠道」或
+      # 「选了却 403」。顺带钉死一条安全约定：访问密钥只能来自 GitHub Secrets，
+      # 明文一旦进仓库（公开仓库）就是泄露。
+      - name: Check Aliyun OSS update channel
+        run: python3 tool/check_oss_channel.py
+
+      # 暗色模式表面色：弹窗/底部面板/卡片不许用写死的 Colors.white。
+      # 深色模式是运行时换调色板（C.white 会变成深色），而 Colors.white 是编译期
+      # 常量 —— 一旦有人顺手写它，深色下那张弹窗就是一块刺眼白板在发亮，
+      # 浅色模式却完全正常。它能编译、能过 analyze、能过所有其它检查器，
+      # 只有切到深色模式肉眼才看得出来（用户报的「更新页等页面不兼容暗黑模式」）。
+      - name: Check dark-mode surface colors
+        run: python3 tool/check_dark_mode.py
+
+      # iOS 打包：真跑一遍 tool/make_ipa.py（造一个忠实的最小 Runner.app），断言封出来的
+      # .ipa 结构对（Payload 顶层 / Info.plist / 执行位 / 符号链接），并断言
+      # build-release.yml 里 .ipa 真的挂进了 Release。
+      # 「.app 是**目录**、action-gh-release 静默跳过」这个 bug 让 v1.6.175~177 的
+      # Release 一个 iOS 资产都没有，而整条流水线全绿 —— 这种错必须在这里拦住。
+      - name: Check IPA packaging
+        run: python3 tool/check_ipa_packaging.py
+
+      # 官网静态页里内嵌的 JS（docs/ 下 98 段 <script>）是手写维护的，
+      # 最容易犯、也最不容易被发现的错是「往对象数组里手加一条，忘了给上一条补逗号」：
+      # 它不会少一条，而是**整个 <script> 解析失败 → 页面整块空白**，
+      # 而 HTML 结构、括号个数、命名全是对的 —— check_site.py 那条
+      # 「js braces/parens balanced」只数括号，数不出逗号。
+      # docs/member-card.html 从 v2.0.4 起就踩了这个（追加 BH7GZB 时漏了
+      # BG2EFX 那条末尾的逗号），会员卡页一个人都不显示，一路带到 v2.0.5 才发现。
+      - name: Check embedded JS in site pages
+        run: python3 tool/check_embedded_js.py
+
+      # 自己位置「静止防抖」的算法回归（纯 Python，1:1 移植自 pos_quality.dart）。
+      # 断言的是可数的量：静止不许反复横跳、单点 200m 漂移不许漏出去、
+      # **步行/开车不许被平滑**（加了滞后就是 bug），并校验 Dart 常量与仿真一致。
+      # 这几条都是「本机跑不了 analyze/真机」时唯一能提前拦住的办法。
+      - name: Check self-fix debounce (algorithm regression)
+        run: python3 tool/sim_selffix.py --check
+
+      # 「转弯打点」的航向过滤层（纯 Python，1:1 移植自 lib/turn_dot.dart）。
+      # 断言：**航向干净时逐点直通**（不可能把本来就准的场景改坏）、直路上不再被
+      # 野值凭空触发补点、含噪声时不多花信道且平均弦高不退化、门的取值有两侧依据、
+      # 以及「连续丢帧不设上限会永久失明」。
+      - name: Check turn-based beaconing (algorithm regression)
+        run: python3 tool/sim_turn_dot.py --check
+
+      # 碰撞/摔倒检测的算法回归（纯 Python，1:1 移植自 MotionManager.kt /
+      # MotionPlugin.swift），并校验 Android↔iOS↔仿真三处常量一致。
+      # 核心断言：**把手机放在桌上稍微使劲不许触发**（v2.0.28 的误报 —— 旧判据
+      # 「冲击 + 静止」恰好被放手机满足，且失重判据误用了去重力的线性模）、
+      # 真摔倒/车祸仍要报、失重后才有摔倒、冷却与启动宽限期仍生效。
+      # 这些编译/analyze 全绿、只有真机摔一下才知道，只能靠它在本机与 CI 提前拦。
+      - name: Check crash/fall detection (algorithm regression)
+        run: python3 tool/sim_crash.py --check
+
+      # 台站保留/清理（数据维护，issue #33）：判据与 lib/state.dart 一致，
+      # 并断言「收藏/手动/自己永不被清、恰好卡阈值保留、保留天数 0 时不清」。
+      - name: Check station retention/prune (algorithm regression)
+        run: python3 tool/sim_prune.py --check
+
+      # 数据维护改版：保留天数移入本页、手动清理独立天数（不再复用保留天数）、
+      # 「清除所有数据并重新初始化（恢复出厂）」清呼号+设置并重跑 OOBE。
+      # 这些改动大多在 UI/状态里，编译/analyze 全绿也看不出「参数又被复用回去」，
+      # 靠它把判据钉死。
+      - name: Check data-maintenance rework / factory reset (algorithm regression)
+        run: python3 tool/sim_factory_reset.py --check
+
+      # 自定义状态帧自愈：状态报文是「CONNECT + 自定义」一对，自定义那帧若写失败，
+      # aprs.fi 会一直停在 CONNECT 上、且每轮保活又续一次。断言「丢帧后下一拍补
+      # 自定义帧（不再发 CONNECT）、连败重试到成功、空文本清标记」。
+      - name: Check custom status self-heal (algorithm regression)
+        run: python3 tool/sim_status_selfheal.py --check
+
+      # 第三方包（DTI `}`）解包：这类报文**只有真机收得到**才知道是坑。
+      # 欧洲的 iGate / 中继大量用 `}` 把**整条报文**再包一层，不解包时内层的
+      # `:收件人:文本` 会落到默认类型「位置」—— 数据包页把消息标成位置，
+      # 消息页一条也收不到（用户 v1.6.174 报的就是这个，本机没有任何环境能复现）。
+      # 它编译得过、analyze 也全绿，所以只能靠这个测试守住「按内层走」：
+      # 类型、发信台、消息列表、内层台站上台。
+      # 「强制接受网络定位自动上报」（v1.6.177）动到的是一条**既有约定**
+      # （v1.6.163：粗定位不自动上报），所以三条边界必须钉住：默认仍然不发、
+      # 打开后真的能发、打开的当下界面看得出「发的是网络定位」。
+      # 第三条最容易漏 —— 混进普通倒计时的话编译/测试/界面全都「正常」，
+      # 而用户看到的是一个绿色倒计时，发出去的却是偏几百米的坐标。
+      - name: Test coarse-fix beacon override
+        run: flutter test test/beacon_coarse_force_test.dart
+
+      # 「连接后由用户手动确认才开始上报」（v2.0.36）：新闸 beaconArmed 每次连接
+      # 复位、不持久化 —— 这几条错了不会编译失败、analyze 也全绿，只会表现成
+      # 「连上就自动把位置发出去」，正是用户要求去掉的行为，所以钉在 CI。
+      - name: Test manual report confirmation
+        run: flutter test test/report_confirm_test.dart
+
+      # 通知拓扑：persist() 不再顺带通知；每个 setter 一次状态变更只广播一次。
+      # 双发会让全树监听点多重建一次，少发会让 UI 不刷新 —— 两者编译/analyze 都不报。
+      - name: Test notify once per setter
+        run: flutter test test/notify_once_test.dart
+
+      # 高频路径（定位/台站变更）全局通知按 100ms 合并；域信号独立触发。
+      - name: Test coalesced notify and domain signals
+        run: flutter test test/notify_coalesce_test.dart
+
+      # 偏好写盘缓存：值未变的键不重复写平台通道，变化/清除后必须写回。
+      - name: Test pref write cache
+        run: flutter test test/pref_write_cache_test.dart
+
+      # 持久化单一写入者与销毁落盘：dispose 前的防抖改动不丢；协调器与容器不再各写一份键。
+      - name: Test persistence single writer
+        run: flutter test test/persistence_single_writer_test.dart
+
+      # P3 拆分前的行为锁定：连接状态序列、来源回退、15 键往返、错误码、设备绑定。
+      # 拆分后只许改装配/构造，断言不得改弱；防止绞杀式重构中行为悄悄漂移。
+      - name: Test link behavior lock
+        run: flutter test test/link_behavior_lock_test.dart
+
+      # P3 WP2：各 link 适配器把具体链路映射成 LinkSession/能力端口。
+      # 事件映射（rf 标志、frame/line 分流）或状态序列错了编译与 analyze 都不报，
+      # 只在真机收包时表现为「包丢/来源标错」。
+      - name: Test link adapters
+        run: flutter test test/link_adapters_test.dart
+
+      # P3 WP3-a：输入历史从 orchestrator 拆成单一 owner 服务。
+      # 历史键的两个 writer 若回归 orchestrator 会破坏单 writer 与落盘正确性。
+      - name: Test input history store
+        run: flutter test test/input_history_store_test.dart
+
+      # P3 WP3-b：来源路由从 orchestrator 拆成单一 owner 服务。
+      # 来源回退/路径格式/旧键归一化错了编译与 analyze 都不报，只表现为发错链路。
+      - name: Test link source router
+        run: flutter test test/link_source_router_test.dart
+
+      # P3 WP3-c：发送链路拆成单一 owner 服务。
+      # 错误码/帧格式/计数副作用错了编译与 analyze 都不报，只表现为发错链路或漏计数。
+      - name: Test packet tx service
+        run: flutter test test/packet_tx_service_test.dart
+
+      # P3 WP4-1：外接 GPS 链路拆成单一 owner 服务。
+      # 入库/首帧日志/重连分支错了编译与 analyze 都不报，只表现为定位不入库或多连。
+      - name: Test NmeaGps link service
+        run: flutter test test/nmea_gps_link_service_test.dart
+
+      - name: Test Box link service
+        run: flutter test test/box_link_service_test.dart
+
+      - name: Test Pkwdwpl link service
+        run: flutter test test/pkwdwpl_link_service_test.dart
+
+      - name: Test Tnc link service
+        run: flutter test test/tnc_link_service_test.dart
+
+      - name: Test Audio link service
+        run: flutter test test/audio_link_service_test.dart
+
+      - name: Test Acn link service
+        run: flutter test test/acn_link_service_test.dart
+
+      - name: Test AprsIs link service
+        run: flutter test test/aprs_is_link_service_test.dart
+
+      - name: Test K10 link service
+        run: flutter test test/k10_link_service_test.dart
+
+      - name: Test link registry
+        run: flutter test test/link_registry_test.dart
+
+      - name: Test link session controller
+        run: flutter test test/link_session_controller_test.dart
+
+      - name: Test persistence coordinator
+        run: flutter test test/persistence_coordinator_test.dart
+
+      - name: Test secure credential store
+        run: flutter test test/secure_credential_store_test.dart
+
+      # 启动冒烟：App 能正常挂载并渲染首屏，无运行时异常。
+      - name: Test app startup smoke
+        run: flutter test test/app_startup_test.dart
+
+      - name: Test command pattern
+        run: flutter test test/command_test.dart
+
+      - name: Test packets view model
+        run: flutter test test/packets_view_model_test.dart
+
+      - name: Test stations view model
+        run: flutter test test/stations_view_model_test.dart
+
+      - name: Test my panel view model
+        run: flutter test test/my_panel_view_model_test.dart
+
+      - name: Test device overview view model
+        run: flutter test test/device_overview_view_model_test.dart
+
+      - name: Test rig link view model
+        run: flutter test test/rig_link_view_model_test.dart
+
+      - name: Test data source view model
+        run: flutter test test/data_source_view_model_test.dart
+
+      - name: Test immersive map view model
+        run: flutter test test/immersive_map_view_model_test.dart
+
+      - name: Test strategy map view model
+        run: flutter test test/strategy_map_view_model_test.dart
+
+      - name: Test onair view model
+        run: flutter test test/onair_view_model_test.dart
+
+      - name: Test map view model
+        run: flutter test test/map_view_model_test.dart
+
+      - name: Test settings view model
+        run: flutter test test/settings_view_model_test.dart
+
+      - name: Test satellite mode view model
+        run: flutter test test/satellite_mode_view_model_test.dart
+
+      - name: Test sat overlay view model
+        run: flutter test test/sat_overlay_view_model_test.dart
+
+      - name: Test satellite shell view model
+        run: flutter test test/satellite_shell_view_model_test.dart
+
+      - name: Test home page view model
+        run: flutter test test/home_page_view_model_test.dart
+
+      - name: Test home shell view model
+        run: flutter test test/home_shell_view_model_test.dart
+
+      - name: Test light and lite shell view models
+        run: flutter test test/light_lite_shell_view_model_test.dart
+
+      - name: Test tier 1 gate view models
+        run: flutter test test/tier1_gate_view_models_test.dart
+
+      - name: Test tier 1 system and settings view models
+        run: flutter test test/tier1_system_settings_view_models_test.dart
+
+      - name: Test tier 1 health and device view models
+        run: flutter test test/tier1_health_device_view_models_test.dart
+
+      - name: Test tier 2 map tracker sub view models
+        run: flutter test test/tier2_map_tracker_sub_view_models_test.dart
+
+      - name: Test tier 2 devices view models
+        run: flutter test test/tier2_devices_view_models_test.dart
+
+      - name: Test tier 2 k10 cards view models
+        run: flutter test test/tier2_k10_cards_view_models_test.dart
+
+      - name: Test tier 3 map theme tracker view models
+        run: flutter test test/tier3_map_theme_tracker_view_models_test.dart
+
+      - name: Test tier 3 devices view models
+        run: flutter test test/tier3_devices_view_models_test.dart
+
+      - name: Test tier 3 update agent backup clock view models
+        run: flutter test test/tier3_update_agent_backup_clock_view_models_test.dart
+
+      - name: Test tier 4 weather stats groups view models
+        run: flutter test test/tier4_weather_stats_groups_view_models_test.dart
+
+      - name: Test tier 4 device widgets view models
+        run: flutter test test/tier4_device_widgets_view_models_test.dart
+
+      - name: Test tier 4 core widgets view models
+        run: flutter test test/tier4_core_widgets_view_models_test.dart
+
+      - name: Test station coordinator ports
+        run: flutter test test/station_ports_test.dart
+
+      - name: Test messaging coordinator ports
+        run: flutter test test/messaging_ports_test.dart
+
+      - name: Test satellite coordinator ports
+        run: flutter test test/satellite_ports_test.dart
+
+      - name: Test strong notice page
+        run: flutter test test/strong_notice_page_test.dart
+
+      # 引导与日志端口解耦：GuideRepository / LogStore 通过 provider 注入，
+      # 卡片关闭与日志刷新依赖监听，不再读取 AppState。
+      - name: Test guide and log ports
+        run: flutter test test/guide_log_ports_test.dart
+
+      # 云同步 host 端口与备份仓库解耦：CloudSyncService 通过 CloudSyncHost 注入，
+      # 卡片与备份页走 provider；漏接线或 dispose 后仍通知会在这里被拦住。
+      - name: Test cloud sync host ports
+        run: flutter test test/cloud_sync_host_test.dart
+
+      # 更新下载器宿主端口：AppUpdateDownloaderHost 把 AppState 的 l10n、
+      # 通知附加文案与安装包记录映射给 UpdateDownloader；映射错会导致下载状态乱码/丢记录。
+      - name: Test update downloader host ports
+        run: flutter test test/update_downloader_host_test.dart
+
+      # 「打开软件时」三档（2026-10-20）：默认不做操作、自动连接不放行上报、
+      # 自动上报要过单独同意。错了同样编译能过、analyze 全绿，只会表现成
+      # 「一开机就把位置发出去」—— 那是替用户做决定，所以钉在 CI。
+      - name: Test auto start on launch
+        run: flutter test test/auto_start_test.dart
+
+      # 上传/发射的「单独同意」（用户协议 V2.0 附件一）：三个功能项分别记、
+      # 签完才能开、撤回即停、日志可单独清。这几条错了**编译能过、analyze 也全绿**，
+      # 只会表现成「签了没用」或「撤回了还在发」——后者是拿协议当装饰，
+      # 所以钉在 CI。
+      - name: Test transmit consent
+        run: flutter test test/transmit_consent_test.dart
+
+      # 常驻前台服务通知的去重（用户报「反复弹出待确认上报」）：通知文字没变时不能再
+      # 重复 notify()，但服务重启后必须重发一次。这两条错了**编译能过、analyze 也全绿**，
+      # 只会表现成「偶发多弹一次」或「文字永远不更新」，只能靠 CI 钉住。
+      - name: Test foreground notification dedupe
+        run: flutter test test/notification_dedupe_test.dart
+
+      # 通知文案下沉：快照 → 纯函数文案 → sink，覆盖链路/计数/信标/实时短文案与 Live Activity 结束时间。
+      - name: Test notification text builder
+        run: flutter test test/notification_text_builder_test.dart
+
+      # P1-c 调度去轮询：Clock/TimerFactory 注入下各服务按单次 deadline/re-arm 与生命周期暂停恢复，
+      # 不依赖真实时间；错了编译与 analyze 都不会报，只会在后台乱发/停摆。
+      - name: Test timer services
+        run: flutter test test/timer_services_test.dart
+
+      # 报文字节的 UTF-8 / GBK 自动识别：旧实现把字节喂给 16 位编码的 `gbk`，
+      # GBK 中文一直是乱码（`ÄãºÃ`），却没有任何测试发现。
+      - name: Test APRS text decoding (UTF-8 / GBK)
+        run: flutter test test/text_decode_test.dart
+
+      # 外置 GPS 供位时，手机定位只能「待机」不能停服务（用户报的「断开外置 GPS
+      # 后自动上报停了、手动上报只有报文没有位置」）：停了前台服务就丢掉后台生存
+      # 能力，连接静默断、定时器停摆。这属于「编译能过、analyze 也全绿」的那类。
+      - name: Test external GPS standby handoff
+        run: flutter test test/ext_gps_standby_test.dart
+
+      # 地形/等高线图层（v2.0.37）：Esri 地形瓦片是 z/y/x 坐标顺序、且必须判成
+      # WGS-84。这两点写错了**编译能过、analyze 也全绿**，只会表现成「取到别的
+      # 一张图」或「整图偏出 500m」，所以钉在 CI。
+      - name: Test terrain layers
+        run: flutter test test/terrain_layers_test.dart
+
+      # 天地图图层（v2.0.38）：WGS-84（误判成 GCJ 会整图偏 500m）、注记层映射
+      # （vec→cva/img→cia/ter→cta，漏了就是「有图无地名」）、底图与注记缓存键
+      # 必须分开 —— 这些写错了编译能过、analyze 也全绿，只能靠测试钉住。
+      - name: Test Tianditu layers
+        run: flutter test test/tianditu_layers_test.dart
+
+      - name: Test third-party packet unwrapping
+        run: flutter test test/third_party_packet_test.dart
+
+      # 信标报文的**第三方兼容性**：格式错了不会编译失败、analyze 也全绿，
+      # 只会让 aprs.fi 里少东西 —— 属于「测试没跑就必然漏」的那一类。
+      # v2.0.4 就是活教材：数据扩展被空格分隔（`000/000 PHG2130 /A=000033`），
+      # 用户实测 aprslib 解出来 `phg` 完全缺失、`PHG2130` 落进 comment 当文字。
+      # 这个文件当时不在 CI 里，所以没有任何环节能拦住它。
+      - name: Test beacon packet format (third-party compatibility)
+        run: flutter test test/beacon_format_test.dart
+
+      # APRSNETCN 24 小时台站接口的解析层：时间是不带偏移的北京时间，坐标或
+      # 时间缺一条就该整台丢掉。这两条写错了编译能过、analyze 也全绿，只会让
+      # 「多久前听到」差几个小时、地图上多出一片 0,0 的假台站。
+      - name: Test APRSNETCN station parsing
+        run: flutter test test/aprsnetcn_test.dart
+
+      # 24 小时台站是分页拉的（用户报「每次同步只能 2000 人」）：接口一页给不完，
+      # 拿到不满一页才停。写成只请一次编译能过、analyze 也全绿，只会表现成
+      # 地图上少一大半人，所以用本地服务钉住翻页的 offset。
+      - name: Test APRSNETCN station paging
+        run: flutter test test/acn_stations_page_test.dart
+
+      # 百度瓦片投影/编号数学：官方参考向量锁定（BD-09 坐标 + 多项式平面投影 +
+      # 瓦片 y 朝北 + 每级瓦片数不是 2^z）。这些**编译能过、analyze 也全绿**，
+      # 只有把标记画到与瓦片错开的位置才看得出来，所以钉在 CI。
+      - name: Test Baidu tile projection math
+        run: flutter test test/baidu_proj_test.dart
+
+      # 「新获荣誉庆祝」的判定边界：没有新增不弹、一次新增多枚只弹展示顺序最
+      # 靠前的一枚、未定义的 key 跳过。这几条错了不会编译失败、analyze 也全绿，
+      # 只会表现成「每次启动都弹」「一次弹好几遍」或弹出无名徽章。
+      - name: Test honor celebration detection
+        run: flutter test test/honor_celebration_test.dart
+
+      # 「升级后今日步数归零」（issue #22-2）：步数此前只存内存、从不落盘，
+      # 升级/冷启动就先回到 0。这属于「analyze 全绿、构建全过」但用户直接看得见
+      # 的错，所以和上面几条一样钉在 CI。
+      - name: Test steps persistence
+        run: flutter test test/steps_persist_test.dart
+
+      # 经纬度显示格式（用户要求「可以按度分、度分秒显示」）：进位（59.9996′ →
+      # 下一度）、半球取舍、经度先规整 —— 三种错都编译能过、analyze 全绿，
+      # 只表现成「读数是 60 分」「南纬写成 N」。
+      - name: Test coordinate format
+        run: flutter test test/coord_format_test.dart
+
+      # 电台控制（Hamlib rigctld）的协议客户端：用本机假 daemon 钉住回包格式，
+      # CI 里没有真 daemon 也没有电台。
+      - name: Test rig control (rigctld)
+        run: flutter test test/rig_link_test.dart
+
+      # 音频链路与电台控制是一体的：先按键、再播、播完放开。顺序反了对方只听到
+      # 后半截；放不开则 PTT 一直压着载波。这两种错 analyze 与编译都看不见。
+      - name: Test rig PTT with audio TX
+        run: flutter test test/rig_tx_link_test.dart
+
+      # 本机 rigctld（安装包自带那份）的命令行：型号、串口、波特率、端口。
+      - name: Test rig daemon args
+        run: flutter test test/rig_daemon_test.dart
+
+      # On-Air Friends：守听信息的编码 / 解析、频率归一、在线友台的挑选。
+      - name: Test on-air friends
+        run: flutter test test/onair_test.dart
+
+      # 地图右侧工具列的分列算式（列数、封顶、贴底控件让位、裁剪下边距）：
+      # 用户报过两次「控件被重排 / 浮层挡在一起」，那种错编译与 analyze 都看不见。
+      - name: Test map toolbar layout
+        run: flutter test test/map_toolbar_test.dart
+
+      # 官网下发的更新渠道清单：坏数据要退回内置那份，且内置那份必须与官网
+      # docs/assets/update_channels.json 逐条对齐（对不上时拉不到官网就没渠道）。
+      - name: Test update channels
+        run: flutter test test/update_channels_test.dart
+
+      # 强提醒的解析与「这一次该不该弹」（语言退化 / 过期 / 已弹过 / every）。
+      - name: Test strong notice
+        run: flutter test test/strong_notice_test.dart
+
+      # 强提醒正文的行首标记排版（【】小标题 / - 条目 / ` ` 等宽）。
+      - name: Test strong notice layout
+        run: flutter test test/strong_notice_layout_test.dart
+
+      # 「高级连接通道设置」开关（用户要求「位置默认全部都发、消息保留勾选」）：
+      # 关着时位置发给所有已启用且连上的可发射链路、消息那条链路不动。
+      # 三条错都编译能过、analyze 全绿：
+      #   ① 列表里夹进没连上的链路（每次信标一条 not-connected）；
+      #   ② 一条都没连上时返回空列表（发送静默什么都不做）；
+      #   ③ 切开关顺手把消息链路也改了。
+      - name: Test advanced channel switch
+        run: flutter test test/adv_channels_test.dart
+
+      # 台站排序「能记忆」（用户要求）：排序原来只活在台站页的 State 里，退出面板
+      # 就回到按呼号排。它同样编译能过、analyze 全绿，只表现成「怎么又变回去了」；
+      # 脏值回落与落盘读回也一并钉住。
+      - name: Test stations sort persistence
+        run: flutter test test/stations_sort_persist_test.dart
+
+      # 自选模块与精简模式：偏好里存「关掉的模块」（默认全开）、精简模式不改写
+      # 用户自己的选择、脏 id 被过滤。三种错都编译能过，只表现成「入口又冒出来了」
+      # 或「我调好的模块全丢了」。
+      - name: Test feature toggles
+        run: flutter test test/features_test.dart
+
+      # 呼号后缀能自己输入（含字母后缀）：老的数字后缀要迁移、脏字符串不能拼进
+      # 呼号发出去、-0 与无后缀是一回事 —— 三种错都编译能过。
+      - name: Test ssid input
+        run: flutter test test/ssid_test.dart
+
+      # 发射来源分两条（用户要求）：位置与状态报文一条、消息一条。选消息那条不该
+      # 把位置那条带走，只读链路不能被选，旧配置的 dataSource 要跟着带过去 ——
+      # 这些都编译能过、analyze 全绿，只表现成「消息怎么从别的链路发出去了」。
+      - name: Test tx source split
+        run: flutter test test/tx_source_split_test.dart
+
+      # 输入框历史（用户要求）：数据包页搜索词与服务器地址要有「最近用过的」。
+      # 上限失效、两个框串了历史、清空没落盘，这些都编译能过、analyze 全绿，
+      # 只表现成「历史怎么空了」或「服务器里怎么出现搜索词」。
+      - name: Test input history
+        run: flutter test test/input_history_test.dart
+
+      # 台站筛选「能记忆」（用户要求）：它原来只活在台站面板的 State 里，关掉
+      # 应用就回到「全部」。任一条错都不会编译报错，只表现成「筛选怎么又没了」。
+      - name: Test station filter persistence
+        run: flutter test test/station_filter_persist_test.dart
+
+      # 地图图层筛选「能记忆」（用户要求）：关掉的台站类型与「套用台站面板筛选」
+      # 原来都不落盘，重启就全显示出来。存的是类型名字，脏名字必须被丢掉。
+      - name: Test map filter persistence
+        run: flutter test test/map_filter_persist_test.dart
+
+      # 地图「锁定地图中心」三态的记忆（用户要求）：它原来只活在地图页的 State 里，
+      # 冷启动就回到「关」。三档之外的值必须夹回 0..2，不能造出第三态。
+      - name: Test map follow mode persistence
+        run: flutter test test/map_follow_mode_persist_test.dart
+
+      # GPS 采样间隔（用户要求「用户可自调 GPS 采样率」）：偏好 → 定位服务 →
+      # 原生三段都得接上，少一段就变成「能选但不生效」，而界面上看不出来。
+      - name: Test GPS sampling interval
+        run: flutter test test/gps_sampling_persist_test.dart
+
+      # 省电模式：开了就得真的把采样拉长、关掉就得回到用户那一档；
+      # 低电量提醒按 20/10/5 三档各提一次，充电中与已开省电时不提。
+      - name: Test power saving
+        run: flutter test test/power_save_test.dart
+
+      # 历史轨迹导出 GPX（用户要求）：GPX 是**给别人读的文件**，时间少个 Z、
+      # 海拔补个 0、断档不断段，在这里都不会报错 —— 只有导进 Strava / Garmin /
+      # Google Earth 之后才看得见。所以把这几条意图逐字钉在 CI。
+      - name: Test GPX export
+        run: flutter test test/gpx_test.dart
+
+      # 云同步：消息的云端 id（两台设备要对得上，否则同步一次每条变两条）、
+      # 上传字段名（与服务端的列一一对应）与同步地址的拼接。
+      - name: Test cloud sync
+        run: flutter test test/cloud_sync_test.dart
+
+      # 云同步是可选模块：关掉之后一个请求都不发；同步内容与自动间隔也在这里钉住。
+      - name: Test cloud sync optional module
+        run: flutter test test/cloud_sync_optional_test.dart
+
+      # 订阅：呼号省略 SSID / 通配前缀 / 中继路径 / 关键词四种判据，错了不会
+      # 编译失败，只会表现成「订阅了却一条也不来」或「全世界的包都来」。
+      - name: Test subscriptions
+        run: flutter test test/subscriptions_test.dart
+
+      # 订阅命中要弹系统通知（用户：「订阅通过系统通知提示啊」）。这里钉住
+      # 「命中会弹 / 30 秒内不刷屏 / 关掉开关不弹」。错了不会编译失败，只会
+      # 表现成「订阅了却没有提醒」或「手机一直响」。
+      - name: Test subscription notifications
+        run: flutter test test/subs_notify_test.dart
+
+      # 订阅仓库脱离 AppState：增删改、命中限流与压条数、持久化键名/往返、
+      # 重置与销毁守卫都走 SubscriptionHost 端口验证，错了只会表现为订阅不提醒或设置丢失。
+      - name: Test subscription repository
+        run: flutter test test/subscription_repository_test.dart
+
+      # 设置页卡片逐条进场（用户：「设置页引入线性动画」，选的是卡片淡入上移）。
+      # 错了不会编译失败，只会表现成「设置页空白」或「只在开机时播一次」。
+      - name: Test settings entrance animation
+        run: flutter test test/entrance_test.dart
+
+      # 消息接收身份：发给我另一个 SSID 的消息必须收下（以前直接丢掉），
+      # 且发送身份默认仍是本机 ID。这条错了不会编译失败，只会「对方说发了，我没收到」。
+      - name: Test message SSID reception
+        run: flutter test test/msg_ssid_test.dart
+
+      # 弱信号下的轨迹：颗数与精度两条判据、弱信号门限必须宽于正常门限。
+      # 错了只会表现成「轨迹一坨」或「轨迹缺一大段」。
+      - name: Test weak-fix track gating
+        run: flutter test test/pos_quality_weak_test.dart
+
+      # 「我的其他 SSID」远程指令：格式解析，以及「只执行同呼号发来的」这条边界。
+      # 边界错了就是任何人都能拿一条报文把你的上报关掉。
+      - name: Test other-SSID remote commands
+        run: flutter test test/ssid_command_test.dart
+
+      # 备份/恢复（含 v2.0.39 的历史轨迹拼入）：导出/导入错了不会编译失败、
+      # analyze 也全绿，只会在用户换机那天才发现「少了东西」。轨迹载荷尤其
+      # 不能落进偏好白名单，否则一份伪造 JSON 就能改任意偏好。
+      - name: Test backup & restore
+        run: flutter test test/backup_test.dart
+
+      # 智能体工具层：模型与 AppState 之间唯一的写入通道。权限闸门、参数越界
+      # 校验、字符串数字兼容、`_val` 的 null 归一 —— 这几条错了都不会编译失败、
+      # analyze 也全绿，只会让智能体「悄悄改错设置」或「拿 NULL 去搜台站」。
+      - name: Test agent tools
+        run: flutter test test/agent_tools_test.dart
+
+      # 智能体逐字回复的流式解析：`tool_calls` 是**分片**下发的（id/name 在首片、
+      # arguments 是逐段拼的 JSON 片段），拼错了不会编译失败、analyze 也全绿，
+      # 只会表现成「工具参数丢了一半」或「调用与结果配不上对」。用模拟流钉住。
+      - name: Test agent streaming (SSE) parsing
+        run: flutter test test/agent_stream_test.dart
+
+      # WLAN 电台文案本地化：phaseLabel / 型号描述在 net 层写死中文，界面必须
+      # 翻回 l10n 键。翻错了切到非中文界面才暴露，锁在测试里。
+      - name: Test Icom WLAN localization
+        run: flutter test test/icom_l10n_test.dart
+
+      # 黄岩岛隐藏台站彩蛋：关键词命中面 / 合成台站坐标 / 介绍网页 HTML 与
+      # 6 语言文案完整性。只有主动搜索才触发，编译与分析都拦不住这类漏翻/漏注入。
+      - name: Test Huangyan Island easter egg
+        run: flutter test test/huangyan_island_test.dart
+
+      # 智能体授权名单（白名单）：解析/命中/通配符边界。这份逻辑"命中才放"，
+      # 写坏不会报错、只会静默拒绝（或放行所有人），所以用测试钉住。
+      - name: Test agent allowlist
+        run: flutter test test/agent_allow_test.dart
+
+      # 官网最低版本的解析与判定：该拦不拦（版本号写坏、JSON 坏掉）与不该拦偏拦
+      # 都编译得过、analyze 全绿，只在用户手上才看得出，所以钉在 CI。
+      - name: Test min version gate
+        run: flutter test test/min_version_test.dart
+
+      # 智能体「需授权」这道闸在 AppState 上的行为：点开关未授权不许真开、拉不到
+      # 名单判未授权、备份/旧版本带进来的 enabled=true 要兜底关掉。驱动真实方法。
+      - name: Test agent authorization gate
+        run: flutter test test/agent_auth_state_test.dart
+
+      # 合规闸门页面解耦：6 个闸门页（数据告知/智能体告知/同意/黑名单/最低版本/
+      # 智能体授权）改从 GateRepository provider 读取；漏注册会抛
+      # ProviderNotFoundException，按钮回调接错则点了没反应，所以用 fake 驱动验证。
+      - name: Test gate repository ports
+        run: flutter test test/gate_repository_test.dart
+
+      # 智能体界面解耦：AgentOverlay 改从 AgentHost provider 监听消息/发送/执行工具，
+      # AgentSettingsPage 改从 GateRepository 读写授权开关；漏注册会抛
+      # ProviderNotFoundException，监听/开关接错则浮层不工作或点了没反应。
+      - name: Test agent host ports
+        run: flutter test test/agent_host_test.dart
+
+      # 应用生命周期端口解耦：DesktopTrayHost 与 GuideCenterPage 改从
+      # AppLifecycleRepository provider 读取托盘配置/退出/重启向导；漏注册会抛
+      # ProviderNotFoundException，回调接错则点了没反应，所以用 fake 驱动验证。
+      - name: Test app lifecycle repository ports
+        run: flutter test test/app_lifecycle_repository_test.dart
+
+      # 健康端口解耦：LifeGuardPage 与 HrSettingsCard 改从 HealthRepository
+      # provider 读取心率/佳明状态与告警开关；漏注册会抛 ProviderNotFoundException，
+      # 开关回调接错则点了没反应，所以用 fake 驱动验证。
+      - name: Test health repository ports
+        run: flutter test test/health_repository_test.dart
+
+      # 地图设置端口解耦：TrackHistoryPage / TrackDayPage / TrackOverlayPage 改从
+      # MapSettingsRepository provider 读取底图/缓存/离线与轨迹记录开关；漏注册会抛
+      # ProviderNotFoundException，开关回调接错则点了没反应，所以用 fake 驱动验证。
+      - name: Test map settings repository ports
+        run: flutter test test/map_settings_repository_test.dart
+
+      # 主题端口解耦：ThemePage 改从 AppThemeRepository provider 读写深色模式、
+      # 应用并持久化主题；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test app theme repository ports
+        run: flutter test test/theme_repository_test.dart
+
+      # 天气组件解耦：WeatherBadge 改从 PositionRepository provider 读取定位状态；
+      # 漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证可正常构建。
+      - name: Test weather badge
+        run: flutter test test/weather_badge_test.dart
+
+      # 公告横幅与 K10 历史端口解耦：NoticeBanner / K10HistoryPage 改从
+      # NoticeRepository / K10Repository provider 读取状态；漏注册会抛
+      # ProviderNotFoundException，所以用 fake 驱动验证可正常构建。
+      - name: Test notice and K10 ports
+        run: flutter test test/notice_k10_ports_test.dart
+
+      # 链路测试卡端口解耦：LinkTestCard 改从 LinkTestRepository provider 读取
+      # 音频/TNC 链路与测试帧发送；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test link test repository ports
+        run: flutter test test/link_test_repository_test.dart
+
+      # 设备快捷胶囊端口解耦：deviceQuickChips 改从 DeviceLinksRepository provider 读取
+      # 各链路开关与实例；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test device quick chip ports
+        run: flutter test test/device_quick_chip_test.dart
+
+      # 跟踪组面板端口解耦：showTrackGroupPicker 改从 TrackGroupRepository provider
+      # 读取群组、台站与呼号；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test track group repository ports
+        run: flutter test test/track_group_repository_test.dart
+
+      # 日志仓库实现：LogStore 直接实现 LogRepository，提供日志读写与清空。
+      - name: Test log repository implementation
+        run: flutter test test/log_repository_impl_test.dart
+
+      # 定位服务剥离：LocationRepositoryImpl 独立管理位置状态、模拟定位与外置定位。
+      - name: Test location repository implementation
+        run: flutter test test/location_repository_impl_test.dart
+
+      # 主题仓库实现抽取：AppThemeRepositoryImpl 独立管理深色模式并应用主题回调。
+      - name: Test app theme repository implementation
+        run: flutter test test/app_theme_repository_impl_test.dart
+
+      # 链路测试仓库实现抽取：LinkTestRepositoryImpl 独立生成测试帧并处理发送回调。
+      - name: Test link test repository implementation
+        run: flutter test test/link_test_repository_impl_test.dart
+
+      # ADIF 导出仓库实现抽取：AdifExportRepositoryImpl 独立管理导出选项与持久化回调。
+      - name: Test ADIF export repository implementation
+        run: flutter test test/adif_export_repository_impl_test.dart
+
+      # 时钟模式仓库实现抽取：ClockModeRepositoryImpl 独立管理时钟配置与持久化回调。
+      - name: Test clock mode repository implementation
+        run: flutter test test/clock_mode_repository_impl_test.dart
+
+      # 省电仓库实现抽取：PowerSaveRepositoryImpl 独立管理省电开关与通知回调。
+      - name: Test power save repository implementation
+        run: flutter test test/power_save_repository_impl_test.dart
+
+      # 地图设置仓库实现抽取：MapSettingsRepositoryImpl 独立管理地图类型与缓存/轨迹开关。
+      - name: Test map settings repository implementation
+        run: flutter test test/map_settings_repository_impl_test.dart
+
+      # 公告仓库实现抽取：NoticeRepositoryImpl 独立管理横幅、公告身份与关闭状态。
+      - name: Test notice repository implementation
+        run: flutter test test/notice_repository_impl_test.dart
+
+      # 引导仓库实现抽取：GuideRepositoryImpl 独立管理已读集合与通知。
+      - name: Test guide repository implementation
+        run: flutter test test/guide_repository_impl_test.dart
+
+      # 台站详情端口解耦：StationDetail 改从 StationDetailRepository provider
+      # 读取台站详情数据；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test station detail repository ports
+        run: flutter test test/station_detail_repository_test.dart
+
+      # 公共组件端口解耦：ReportActions/PowerSaveHint 改用 BeaconRepository 与
+      # PowerSaveRepository 窄接口；验证控件只靠窄接口即可构建。
+      - name: Test beacon and power save widgets
+        run: flutter test test/beacon_power_widgets_test.dart
+
+      # 运动排行页端口解耦：SportRankPage 改从 SportRankRepository provider
+      # 读取步数与排行；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test sport rank repository ports
+        run: flutter test test/sport_rank_repository_test.dart
+
+      # 心率告警端口解耦：HrAlarmWatcher 改从 HrAlarmRepository provider
+      # 读取告警状态与附近台站；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test heart rate alarm repository ports
+        run: flutter test test/hr_alarm_repository_test.dart
+
+      # APRS-IS 卡片与页面端口解耦：AprsIsCards/AprsIsServerPage 改从 AprsIsRepository provider
+      # 读取服务器配置与连接状态；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test APRS-IS repository ports
+        run: flutter test test/aprs_is_repository_test.dart
+
+      # ACN 卡片与链接页端口解耦：AcnCards/AcnLinkPage 改从 AcnRepository provider
+      # 读取 ACN 配置与同步状态；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test ACN repository ports
+        run: flutter test test/acn_repository_test.dart
+
+      # 台站统计面板端口解耦：StationStatsPanel 改从 StationStatsRepository provider
+      # 读取统计与台站；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test station stats repository ports
+        run: flutter test test/stats_panel_test.dart
+
+      # 位置选择页端口解耦：LocationPickerPage/StationPickerSheet 改从
+      # LocationPickerRepository provider 读取地图与台站；漏注册会抛 ProviderNotFoundException。
+      - name: Test location picker repository ports
+        run: flutter test test/location_picker_repository_test.dart
+
+      # 音频设置页端口解耦：AudioSettingsPage 改从 AudioDeviceRepository provider
+      # 读取音频链路与数据源；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test audio device page ports
+        run: flutter test test/audio_device_page_test.dart
+
+      # TNC 设备页端口解耦：TncDevicePage 改从 TncDeviceRepository provider
+      # 读取 TNC 链路与设备控制；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test TNC device page ports
+        run: flutter test test/tnc_device_page_test.dart
+
+      # IC-705 设备页端口解耦：Ic705DevicePage 改从 Ic705DeviceRepository provider
+      # 读取音频链路与来源控制；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test IC-705 device page ports
+        run: flutter test test/ic705_device_page_test.dart
+
+      # BOX 设备页端口解耦：BoxDevicePage 改从 BoxDeviceRepository provider
+      # 读取链路、位置与设备控制；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test BOX device page ports
+        run: flutter test test/box_device_page_test.dart
+
+      # K10 设备页端口解耦：K10DevicePage 改从 K10DeviceRepository provider
+      # 读取链路、模式与设备控制；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test K10 device page ports
+        run: flutter test test/k10_device_page_test.dart
+
+      # PKWDWPL 设备页端口解耦：PkwdwplDevicePage 改从 DeviceControlRepository 与
+      # DeviceLinksRepository provider 读取控制/链路；漏注册会抛 ProviderNotFoundException。
+      - name: Test PKWDWPL device page ports
+        run: flutter test test/pkwdwpl_device_page_test.dart
+
+      # 功能设置页端口解耦：FeaturePage 改从 FeatureSettingsRepository provider
+      # 读取模式与模块开关；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test feature settings repository ports
+        run: flutter test test/feature_page_test.dart
+
+      # 时钟模式页端口解耦：ClockModePage 改从 ClockModeRepository provider
+      # 读取时钟配置与统计；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test clock mode repository ports
+        run: flutter test test/clock_mode_repository_test.dart
+
+      # K10 使用页端口解耦：K10TopologyPage 改从 K10UsageRepository provider
+      # 读取 K10 链路与路由状态；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test K10 usage repository ports
+        run: flutter test test/k10_usage_repository_test.dart
+
+      # ADIF 导出页端口解耦：ExportAdifPage 改从 AdifExportRepository provider
+      # 读取导出选项、消息、群组与台站；漏注册会抛 ProviderNotFoundException，所以用 fake 驱动验证。
+      - name: Test ADIF export repository ports
+        run: flutter test test/adif_export_repository_test.dart
+
+      # 外接 GPS 页端口解耦：ExtGpsDevicePage 改从 DeviceControlRepository 与
+      # DeviceLinksRepository provider 读取控制/链路；漏注册会抛
+      # ProviderNotFoundException，所以用 fake 驱动验证可正常构建。
+      - name: Test external GPS device page ports
+        run: flutter test test/ext_gps_device_page_test.dart
+
+      # 电台热点路由（issue #35）：Android 网络通道的解析/请求/释放/诊断，以及
+      # UDP 套接字按 Wi-Fi IPv4 绑定。这些只有在真机连电台热点时才看得出，
+      # 编译与 analyze 全绿，所以把通道契约与绑定行为钉在 CI。
+      - name: Test IC-705 hotspot network routing
+        run: flutter test test/icom_lan_android_network_test.dart test/icom_lan_udp_channel_test.dart
+
+      # WLAN 发射后置延迟：WLAN 下电台在报尾发完前就松 PTT，对方收不全。
+      # 延迟、夹取与序列化都是纯逻辑，错了不会编译失败，只表现为「填了没用」。
+      - name: Test IC-705 post-TX delay
+        run: flutter test test/icom_lan_post_tx_delay_test.dart
+
+      # 首次引导的 APRS-IS passcode 与 APRSdroid 导入：算错会被服务器踢成
+      # 只读，导入解析错会把别人的呼号/passcode 填进来。
+      - name: Test APRSdroid import and passcode
+        run: flutter test test/aprsdroid_import_test.dart
+
+      # APRS 遥测：T# 采样、PARM/UNIT/EQNS/BITS 定义与二次换算。
+      - name: Test APRS telemetry
+        run: flutter test test/aprs_telemetry_test.dart
+
+      # 设置子页的区块跳转/搜索定位：按标题文本 scroll，回归时表现为
+      # 「点了搜索命中，打开子页却停在顶部」。
+      - name: Test settings section jump
+        run: flutter test test/settings_shell_test.dart
+      - name: Test TNC framing (KISS / raw AX.25 HDLC)
+        run: flutter test test/tnc_framing_test.dart
+      - name: Test K10 read-only APRS link
+        run: flutter test test/k10_test.dart
+      # 行式文本 APRS（电台 PC/GPS 口两行输出）→ TNC2
+      - name: Test text APRS framing
+        run: flutter test test/text_aprs_framing_test.dart
+
+      - name: Test K10 APRS settings and CPS readback
+        run: flutter test test/k10_aprs_settings_test.dart
+      # 数据包历史 SQLite：落盘/重启可见/倒序/回收（桌面用 FFI，CI 走 Linux）。
+      - name: Test packet history storage
+        run: flutter test test/packet_store_test.dart
+      - name: Test shared RF relay policies
+        run: flutter test test/rf_relay_test.dart
+      - name: Test shared RF relay state and consent
+        run: flutter test test/rf_relay_state_test.dart
+      - name: Test RF relay localizations
+        run: flutter test test/rf_relay_localizations_test.dart
+      - name: Test raw audio transmission path
+        run: flutter test test/audio_tx_path_test.dart
+      - name: Test audio backend config
+        run: flutter test test/audio_config_test.dart
+      - name: Test rigctld reuse
+        run: flutter test test/rig_daemon_reuse_test.dart
+      - name: Test RF ToCall override
+        run: flutter test test/rf_to_call_test.dart
+      - name: Test OvitalMap bridge
+        run: flutter test test/ovital_test.dart
+
+      # 灵动岛（Live Activity）的 Dart 侧：去重与非 iOS 平台的拦截都会「静默
+      # 正常」，只在真机上表现为刷屏限流或每次都失败，所以用 mock 通道钉住。
+      - name: Test live activity channel
+        run: flutter test test/live_activity_test.dart
+
+      # 外接 GPS（蓝牙 SPP / NMEA 0183）的解析与装配：度分换算、XOR 校验、
+      # talker 不区分（GP/GN/BD）、状态位与质量位（V / 0 只能算 noFix 不能算失败）、
+      # 多条语句合并成一条定位。这几件全是「编译能过、analyze 全绿」的纯逻辑，
+      # 而错了的表现是「位置偏到另一个城市」或「一直显示未定位」——
+      # 本机没有模块可接，只能靠这份测试钉住。
+      - name: Test external GPS NMEA parsing
+        run: flutter test test/nmea_test.dart
+
+      # 外接 GPS 链路（lib/nmea_gps.dart）：字节流分帧、语句 → 定位的上抛、
+      # 丢弃/忽略/未定位**分别**计数（混在一起会让「还没定上」看着像线路故障）、
+      # 静默 10s 与定位新鲜期 30s（靠注入时钟拨表，不用 sleep）、配置与设备持久化、
+      # 只读守卫。这几件的错法分别是「永远显示未定位」「统计一片红看不出真问题」
+      # 「模组拔了还以为在供位」，都不报编译错，只能靠这份测试钉住。
+      - name: Test external GPS link
+        run: flutter test test/nmea_gps_test.dart
+
+      # 消息重发：编号必须沿用、次数用完要停、回执到了要取消、断线期间不计次。
+      # 四件都是「编译能过、analyze 全绿」的纯逻辑，错了的表现是射频上同一句
+      # 话发两遍、或者没信号时一直重发把频道刷满。
+      - name: Test message resend
+        run: flutter test test/msg_resend_test.dart
+
+      # 安装标识的空中宣告：第一次连上服务器时报一次、只报一次、正文不超
+      # 状态字段上限；错了的表现是「压根没报」或「每帧保活都带着一串十六进制」。
+      - name: Test install mark
+        run: flutter test test/install_mark_test.dart
+
+      - name: Test embed box
+        run: flutter test test/embed_box_test.dart
+
+      # 卫星 QSO：TLE 解析、星下点、过境时间与 `OAS:` 声明的编解码。
+      # 算式错的表现是过境时间差几个小时，而这种错只有固定样本能钉住。
+      - name: Test satellite pass
+        run: flutter test test/satellite_test.dart test/satellite_mode_test.dart
+
+      # 自适应 GPS 采样：静止/慢速降频的档位与迟滞（错了只会表现为耗电、
+      # 发热或定位迟钝，编译与 analyze 都拦不住）。
+      - name: Test adaptive GPS sampling
+        run: flutter test test/gps_adaptive_test.dart
+
+      # 自动性能模式：按真实帧耗时进出降级（判据错了只会表现为「乱关模糊」）。
+      - name: Test automatic performance mode
+        run: flutter test test/perf_guard_test.dart
+
+      # 关于页「代码贡献」名单来自 GitHub contributors 接口：过滤机器人、坏 JSON
+      # 回退内置快照、6 小时节流。错了不会编译失败，只会表现成「名单里混进 bot」
+      # 「关于页空白」或「关于页反复打接口被限流」，所以钉在 CI。
+      - name: Test contributors feed
+        run: flutter test test/contributors_test.dart
+
+      # 聊天「常用文本」：默认值 / trim / 去重 / 67 字符截断 / 条数上限 /
+      # 从偏好读回时的清洗。存坏了不会编译失败，只会「加进去的句子变样」。
+      - name: Test chat quick texts
+        run: flutter test test/quick_texts_test.dart
+
+      # 悬浮小窗的显示内容/样式设置：默认值、固定顺序、脏数据清洗。错了只会
+      # 表现成「勾了不显示 / 顺序乱跳 / 重启变回去」，编译与 analyze 都拦不住。
+      - name: Test satellite mini window prefs
+        run: flutter test test/sat_mini_test.dart
+
+      # 数据包页的过滤（类型 / 来源 / 搜索）：三个条件叠加。错了只会表现成
+      # 「明明有却搜不到」或「选了来源还混着别的」，编译与 analyze 都拦不住。
+      - name: Test packet filtering
+        run: flutter test test/packet_filter_test.dart
+
+      # Windows 串口的纯逻辑：COM 路径规范化与 Win32 错误码翻译（不碰 kernel32）。
+      # 错了不会编译失败，只会表现成「COM10 打不开」或用户只看到一句连接失败。
+      - name: Test Windows serial helpers
+        run: flutter test test/serial_win32_test.dart
+
+      - name: Test messages view model
+        run: flutter test test/messages_view_model_test.dart
+
+      - name: Test tracker view model
+        run: flutter test test/tracker_view_model_test.dart
+
+      - name: Test oobe view model
+        run: flutter test test/oobe_view_model_test.dart
 
       - name: Analyze (tolerate known vector_map false positive)
         shell: bash
@@ -41,11 +1142,22 @@ jobs:
           known_lines=$(grep -c "Future<Directory> Function()" /tmp/analyze.log || true)
           other_errors=$(grep -v "Future<Directory> Function()" /tmp/analyze.log | grep -c "error •" || true)
           cat /tmp/analyze.log
+          if [ "$other_errors" -gt 0 ]; then
+            # 逐条打成**注解**（annotations 公开可读）：这样没有仓库日志权限时
+            # 也能从 check-runs API 直接看到是哪几条错误，不必翻 job 日志。
+            grep "error •" /tmp/analyze.log | grep -v "Future<Directory> Function()" \
+              | while IFS= read -r line; do echo "::error::$line"; done
+          fi
           if [ "$code" -ne 0 ] && [ "$other_errors" -gt 0 ]; then
             echo "analyze 发现除已知误报外的错误"
             exit 1
           fi
           echo "analyze ok (忽略 $known_lines 处 vector_map 已知误报)"
+
+  build-linux:
+    name: Build Linux DEB
+    uses: ./.github/workflows/linux-build.yml
+    secrets: inherit
 
   build-windows:
     name: Build Windows
@@ -57,20 +1169,44 @@ jobs:
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
-          channel: stable
+          flutter-version: 3.47.9
           cache: true
 
       - name: Install dependencies
         run: flutter pub get
 
       - name: Build Windows (Release)
-        run: flutter build windows --release --dart-define=QWEATHER_KEY=${{ secrets.QWEATHER_KEY }} --dart-define=QWEATHER_HOST=${{ secrets.QWEATHER_HOST || 'pf4ewvjfqj.re.qweatherapi.com' }}
+        run: flutter build windows --release --dart-define=QWEATHER_KEY=${{ secrets.QWEATHER_KEY }} --dart-define=QWEATHER_HOST=${{ secrets.QWEATHER_HOST || 'pf4ewvjfqj.re.qweatherapi.com' }} --dart-define=TIANDITU_KEY=${{ secrets.TIANDITU_KEY }}
 
-      - name: Upload Windows build
+      # 安装包里带着 hamlib 的 rigctld（电台控制用）。这一步跟发版那条 workflow
+      # 走同一个脚本，CI 才能先撞上「脚本坏了 / 下载不到 / 校验不对」。
+      - name: Bundle Hamlib rigctld
+        shell: pwsh
+        run: pwsh tool/bundle_hamlib.ps1
+
+      # 只上传 Release/*.exe 会得到一个**跑不起来**的产物：那只是 Flutter 的启动器
+      # （约 123 KB），缺少 flutter_windows.dll 与 data/ 目录，双击无反应。
+      # 正式发版用 Inno Setup 打成自足的单文件安装器，这里照搬同一套做法。
+      - name: Setup Inno Setup
+        shell: pwsh
+        run: |
+          choco install innosetup -y --no-progress
+          echo "ISCC=$(Get-Command ISCC.exe | Select-Object -ExpandProperty Source)" | Out-File $env:GITHUB_ENV -Append
+
+      - name: Build Installer
+        shell: pwsh
+        run: |
+          # Inno 的 AppVersion 用纯数字版本；文件名保留完整版本串以便区分 fork
+          $full = (Select-String -Path pubspec.yaml -Pattern '^version: (\S+)').Matches[0].Groups[1].Value.Split('+')[0]
+          $num  = ($full -split '-')[0]
+          & "$env:ISCC" "/DMyAppVersion=$num" "/DMyOutBase=APRSLocus_Setup_$full" installer.iss
+
+      - name: Upload Installer
         uses: actions/upload-artifact@v4
         with:
           name: APRSLocus-Windows
-          path: build/windows/x64/runner/Release/*.exe
+          path: output/*.exe
+          if-no-files-found: error
 
   build-android:
     name: Build Android APK
@@ -82,7 +1218,7 @@ jobs:
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
-          channel: stable
+          flutter-version: 3.47.9
           cache: true
 
       - name: Setup Java
@@ -95,10 +1231,55 @@ jobs:
         run: flutter pub get
 
       - name: Build APK (Release, debug 签名)
-        run: flutter build apk --release --dart-define=QWEATHER_KEY=${{ secrets.QWEATHER_KEY }} --dart-define=QWEATHER_HOST=${{ secrets.QWEATHER_HOST || 'pf4ewvjfqj.re.qweatherapi.com' }}
+        run: flutter build apk --release --dart-define=QWEATHER_KEY=${{ secrets.QWEATHER_KEY }} --dart-define=QWEATHER_HOST=${{ secrets.QWEATHER_HOST || 'pf4ewvjfqj.re.qweatherapi.com' }} --dart-define=TIANDITU_KEY=${{ secrets.TIANDITU_KEY }}
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: APRSLocus-Android
           path: build/app/outputs/flutter-apk/app-release.apk
+
+  # iOS 走的是**真机流程**（真编、真封 .ipa），与分析 job 里那条
+  # `check_ipa_packaging.py` 是两件事：后者验的是「封包代码与发版接线对不对」，
+  # 它跑在 Linux 上、用的是造出来的样本；这里验的是「macOS 上真编出来的
+  # Runner.app 能不能封成 .ipa」。
+  #
+  # 为什么要在**打 tag 之前**跑：iOS 的 .ipa 是发版产物之一，而发版只在打 tag 时发生。
+  # 若只在发版时才知道封不出来，就得删 tag / 删 Release 重打（v1.6.1、v1.6.3 的教训）。
+  # 仓库是公开仓库，macOS runner 不花额度，所以这笔「提前发现」是白得的。
+  build-ios:
+    name: Build iOS (IPA)
+    runs-on: macos-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.47.9
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Build iOS (Release, no codesign)
+        run: flutter build ios --release --dart-define=QWEATHER_KEY=${{ secrets.QWEATHER_KEY }} --dart-define=QWEATHER_HOST=${{ secrets.QWEATHER_HOST || 'pf4ewvjfqj.re.qweatherapi.com' }} --dart-define=TIANDITU_KEY=${{ secrets.TIANDITU_KEY }} --no-codesign
+
+      - name: Package IPA (unsigned)
+        shell: bash
+        run: |
+          set -euo pipefail
+          # 取完整版本串（含 fork 后缀）。原先的 sed 用 [0-9.]+ 会把
+          # 2.0.50-QINGLING 截成 2.0.50，导致测试版与上游正式版文件名相同。
+          ver=$(grep -E '^version:' pubspec.yaml | head -1 | awk '{print $2}' | cut -d+ -f1)
+          ipa="build/ios/ipa/APRSLocus_${ver}_unsigned.ipa"
+          python3 tool/make_ipa.py build/ios/iphoneos -o "$ipa"
+          test -s "$ipa"
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: APRSLocus-iOS
+          path: build/ios/ipa/*.ipa
+          if-no-files-found: error

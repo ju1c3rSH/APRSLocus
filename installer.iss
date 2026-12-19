@@ -19,7 +19,10 @@ DefaultGroupName={#MyAppName}
 DisableProgramGroupPage=yes
 UninstallDisplayIcon={app}\{#MyAppExeName}
 OutputDir=output
-OutputBaseFilename=APRSLocus_Setup_{#MyAppVersion}
+#ifndef MyOutBase
+#define MyOutBase "APRSLocus_Setup_" + MyAppVersion
+#endif
+OutputBaseFilename={#MyOutBase}
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
@@ -37,8 +40,16 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 [Files]
 Source: "build\windows\x64\runner\Release\aprslocus.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "build\windows\x64\runner\Release\flutter_windows.dll"; DestDir: "{app}"; Flags: ignoreversion
-Source: "build\windows\x64\runner\Release\url_launcher_windows_plugin.dll"; DestDir: "{app}"; Flags: ignoreversion
+Source: "build\windows\x64\runner\Release\aprslocus_audio.dll"; DestDir: "{app}"; Flags: ignoreversion
+; 插件的原生 DLL 一律按通配符收：Flutter 的插件 DLL 都叫 *_plugin.dll。
+; 逐个列名字漏一个，装好的程序就缺插件——轻则该功能没反应（托盘那次就是这样），
+; 重则启动器直接报找不到 DLL。
+Source: "build\windows\x64\runner\Release\*_plugin.dll"; DestDir: "{app}"; Flags: ignoreversion
 Source: "build\windows\x64\runner\Release\data\*"; DestDir: "{app}\data"; Flags: ignoreversion recursesubdirs createallsubdirs
+; hamlib 的 rigctld 与它要的 DLL（电台控制用）：由 CI 从 Hamlib 官方 w64 包
+; 取来放在 Release/hamlib 下。应用按「exe 旁边的 hamlib\rigctld.exe」找它，
+; 所以这一条的目标目录必须是 {app}\hamlib。
+Source: "build\windows\x64\runner\Release\hamlib\*"; DestDir: "{app}\hamlib"; Flags: ignoreversion skipifsourcedoesntexist recursesubdirs createallsubdirs
 
 [Icons]
 Name: "{autoprograms}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"

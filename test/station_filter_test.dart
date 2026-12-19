@@ -1,7 +1,10 @@
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:aprslocus/models.dart';
-import 'package:aprslocus/state.dart';
+import 'package:aprslocus/model/station.dart';
+import 'package:aprslocus/model/station_filter.dart';
+import 'package:aprslocus/domain/station/station_filter_matcher.dart';
+
+import 'helpers/test_app_container.dart';
 
 Station _mk(
   String call, {
@@ -9,6 +12,7 @@ Station _mk(
   TypeGroup? tg,
   String? comment,
   String? toCall,
+  Map<String, String>? aprslocus,
   double? speed,
   DateTime? heard,
 }) {
@@ -20,10 +24,10 @@ Station _mk(
     speed: speed,
     comment: comment,
     toCall: toCall,
+    aprslocus: aprslocus,
     lastHeard: heard ?? DateTime.now(),
     status: status,
   );
-  // typeGroup 由 symbol 推导（见 Station.typeGroup），按需覆盖符号
   switch (tg) {
     case TypeGroup.mobile:
       s.symbol = '>';
@@ -46,23 +50,21 @@ Station _mk(
 void main() {
   group('接收范围（未选国家 = 不限制）', () {
     test('未选择任何国家时，所有台站可见', () {
-      final st = AppState();
-      expect(st.receiveCountries, isEmpty);
+      final st = TestAppContainer().container;
+      expect(st.stationCoordinator.receiveCountries, isEmpty);
       for (final c in ['BG7PGW-9', 'RS0ISS', 'N0CALL-7', 'JA1XXX', 'VK2ABC']) {
-        expect(st.stationAllowedFor(_mk(c)), isTrue,
+        expect(st.stationCoordinator.stationAllowedFor(_mk(c)), isTrue,
             reason: '$c 在未选择国家时应可见');
       }
     });
 
     test('选择了国家时，仅匹配前缀的台站可见（+ 收藏/手动始终可见）', () {
-      final st = AppState();
-      // 直接写入列表，避免 persist()/prefs 依赖
-      st.receiveCountries.add('CN'); // 中国前缀 'B'
-      expect(st.stationAllowedFor(_mk('BG7PGW-9')), isTrue);
-      expect(st.stationAllowedFor(_mk('N0CALL-7')), isFalse);
-      // 收藏台站不受接收范围限制
+      final st = TestAppContainer().container;
+      st.stationCoordinator.receiveCountries.add('CN');
+      expect(st.stationCoordinator.stationAllowedFor(_mk('BG7PGW-9')), isTrue);
+      expect(st.stationCoordinator.stationAllowedFor(_mk('N0CALL-7')), isFalse);
       final fav = _mk('N0CALL-7')..favorite = true;
-      expect(st.stationAllowedFor(fav), isTrue);
+      expect(st.stationCoordinator.stationAllowedFor(fav), isTrue);
     });
   });
 
@@ -80,14 +82,12 @@ void main() {
       expect(f.matches(_mk('NA1SS')), isTrue);
       expect(f.matches(_mk('OR4ISS')), isTrue);
       expect(f.matches(_mk('BG7PGW-9')), isFalse);
-      // ARISS 字样对象台也算
       expect(f.matches(_mk('XX1YY', comment: 'ARISS contact')), isTrue);
     });
 
     test('状态筛选：离线不计入 online', () {
       const f = StationFilter(status: 'online');
       expect(f.matches(_mk('A1AAA', status: St.online)), isTrue);
-      // 6 分钟前上报 → 有效状态离线
       expect(
         f.matches(_mk('A1AAA',
             status: St.online,
@@ -105,7 +105,6 @@ void main() {
       expect(app.matches(_mk('A1AAA', comment: 'APRSlocus v1.6.61')), isTrue);
       expect(app.matches(_mk('A1AAA', comment: 'hello')), isFalse);
 
-      // 型号：需与识别出的设备显示名一致（此处无设备库 → 不命中）
       expect(const StationFilter(model: 'APRSdroid').matches(_mk('A1AAA')),
           isFalse);
     });
@@ -124,11 +123,6 @@ void main() {
   _moreTests();
 }
 
-// ─────────────────────────────────────────────────────────────────────────────
-// 「筛选把台站全挡掉」的回归保护。
-// 背景：App 刚启动时从磁盘恢复的台站 lastHeard 都是旧的，有效状态即为离线，
-// 此时点「在线」筛选会一个都不剩 —— 这是**正确**行为（不该误报成 bug），
-// 但界面必须能说明原因并可一键清除，所以这里固定住 List/Filter 的契约。
 void main2() {}
 
 void _moreTests() {
@@ -139,17 +133,15 @@ void _moreTests() {
           lat: 39.9,
           lng: 116.4,
           lastHeard: DateTime.now().subtract(const Duration(hours: 3)),
-          status: St.online, // 原始状态是在线，但 effectiveStatus 已离线
+          status: St.online,
         );
 
     test('过期台站的有效状态为离线 → 「在线」筛选应得空结果', () {
       final list = [stale('BG7PGW-9'), stale('BA1AAA-1')];
       const online = StationFilter(status: 'online');
       expect(list.where(online.matches), isEmpty);
-      // 清空筛选后应恢复全部
       const none = StationFilter();
       expect(list.where(none.matches).length, 2);
-      // 且「已启用筛选」判定为真（空状态据此切到筛选提示）
       expect(online.isEmpty, isFalse);
       expect(none.isEmpty, isTrue);
     });
@@ -159,6 +151,42 @@ void _moreTests() {
       const f = StationFilter(status: 'online', type: 'mobile');
       expect(list.where(f.matches), isEmpty);
       expect(f.key, 'online|mobile|all|all|all');
+    });
+  });
+
+  group('APRSlocus 同款软件识别', () {
+    const f = StationFilter(app: 'aprslocus');
+
+    test('toCall=APALOC 应命中（备注为空，模拟 v1.6.80 后的真实报文）', () {
+      final s = _mk('BA1AAA-7', toCall: 'APALOC');
+      expect(s.isAprslocusStation, isTrue);
+      expect(f.matches(s), isTrue);
+    });
+
+    test('aprslocus 字段存在应命中（toCall 丢失时兜底）', () {
+      final s = _mk('BA1AAA-7', aprslocus: {'软件': 'APRSlocus'});
+      expect(s.isAprslocusStation, isTrue);
+      expect(f.matches(s), isTrue);
+    });
+
+    test('旧版备注关键字仍兼容', () {
+      final s = _mk('BA1AAA-7', comment: 'APRSlocus v1.6.57');
+      expect(s.isAprslocusStation, isTrue);
+    });
+
+    test('普通台站不应被误命中', () {
+      final s = _mk('BG7PGW-9', toCall: 'APRS', comment: '在路上');
+      expect(s.isAprslocusStation, isFalse);
+      expect(f.matches(s), isFalse);
+    });
+
+    test('筛选与 Station 判定同源（不会再各自漂移）', () {
+      final ok = _mk('BA1AAA-7', toCall: 'APALOC');
+      final no = _mk('BG7PGW-9', toCall: 'APRS');
+      for (final s in [ok, no]) {
+        expect(f.matches(s), s.isAprslocusStation,
+            reason: '${s.call}: 筛选判定须与 Station 判定一致');
+      }
     });
   });
 }

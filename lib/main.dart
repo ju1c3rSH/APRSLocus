@@ -1,3 +1,10 @@
 import 'package:flutter/material.dart';
-import 'app.dart';
-void main() => runApp(const App());
+
+import 'app/app_root.dart';
+import 'app/main_application.dart';
+
+void main() async {
+  final application = MainApplication.instance;
+  await application.bootstrap();
+  runApp(AppRoot(application: application));
+}
