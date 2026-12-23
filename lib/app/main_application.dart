@@ -9,15 +9,19 @@ import '../domain/contracts/device_directory.dart';
 import '../domain/contracts/key_value_store.dart';
 import '../data/contracts/packet_dao.dart';
 import '../data/contracts/station_dao.dart';
+import '../data/contracts/message_dao.dart';
 import '../domain/contracts/packet_repository.dart';
 import '../domain/contracts/station_storage_repository.dart';
+import '../domain/contracts/message_storage_repository.dart';
 import '../domain/contracts/theme_asset_store.dart';
 import '../data/platform/theme_asset_store.dart';
 import '../data/repositories/packet_repository_impl.dart';
+import '../data/repositories/message_storage_repository_impl.dart';
 import '../data/repositories/satellite_settings_repository.dart';
 import '../data/repositories/station_storage_repository_impl.dart';
 import '../data/sources/device_registry.dart';
 import '../data/sources/packet_dao_factory.dart';
+import '../data/sources/message_dao_factory.dart';
 import '../data/sources/preferences_dao.dart';
 import '../data/sources/shared_preferences_store.dart';
 import '../data/sources/station_dao_factory.dart';
@@ -36,6 +40,8 @@ class MainApplication {
   PacketRepository? _packetRepository;
   StationDao? _stationDao;
   StationStorageRepository? _stationStorageRepository;
+  MessageDao? _messageDao;
+  MessageStorageRepository? _messageStorageRepository;
   DeviceDirectory? _deviceDirectory;
   AppContainer? _state;
 
@@ -65,12 +71,18 @@ class MainApplication {
   StationStorageRepository get stationStorageRepository =>
       _stationStorageRepository ??= StationStorageRepositoryImpl(stationDao);
 
+  MessageDao get messageDao => _messageDao ??= createMessageDao();
+
+  MessageStorageRepository get messageStorageRepository =>
+      _messageStorageRepository ??= MessageStorageRepositoryImpl(messageDao);
+
   DeviceDirectory get deviceDirectory => _deviceDirectory ??= AprsDevice.instance;
 
   AppContainer get state =>
       _state ??= AppContainer(
         packetRepository: packetRepository,
         stationStorageRepository: stationStorageRepository,
+        messageStorageRepository: messageStorageRepository,
         preferencesDao: preferencesDao,
         satelliteSettings: satelliteSettings,
       );
@@ -83,6 +95,10 @@ class MainApplication {
         Provider<StationDao>.value(value: stationDao),
         Provider<StationStorageRepository>.value(
           value: stationStorageRepository,
+        ),
+        Provider<MessageDao>.value(value: messageDao),
+        Provider<MessageStorageRepository>.value(
+          value: messageStorageRepository,
         ),
         InheritedProvider<DeviceDirectory>.value(value: deviceDirectory),
       ];
@@ -120,6 +136,7 @@ class MainApplication {
       }
       await packetRepository.close();
       await stationStorageRepository.close();
+      await messageStorageRepository.close();
       await TrackLogStore.instance.close();
       state?.dispose();
       _state = null;
